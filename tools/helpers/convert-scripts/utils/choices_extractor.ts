@@ -51,6 +51,7 @@ export function updateGameJsonWithChoices(gameJsonPath: string, choices: Record<
   
   try {
     const gameJson = JSON.parse(fs.readFileSync(gameJsonPath, 'utf-8'))
+    delete gameJson.choices
     gameJson.choices = choices
     fs.writeFileSync(gameJsonPath, JSON.stringify(gameJson, null, 2) + '\n')
   } catch (e) {

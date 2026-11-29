@@ -1,5 +1,240 @@
 {
   "scripts-dir": "./scenes",
+  "images": {
+    "words": {
+      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`",
+      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fin`",
+      "pd_fin": "#000000$b`[right][noline][font=serif]Fin`",
+      "pd_genshi": "#000000$b`[right][noline][font=serif][u]한화/환시 동맹`",
+      "pd_tea": "#000000$t`[left][noline][noline][font=serif][u]월차`",
+      "pd_one_a": "#000000$c`[center][noline][font=serif]1일째/1`",
+      "pd_one_b": "#000000$c`[center][noline][font=serif]2일째/2`",
+      "pd_two": "#000000$c`[center][noline][font=serif]2일째`",
+      "pd_three": "#000000$c`[center][noline][font=serif]3일째`"
+    }
+  },
+  "scenario": {
+    "days": [
+      "[i]1[sup]st[/sup] day | 10월 21일 (목)",
+      "[i]2[sup]nd[/sup] day | 10월 22일 (금)",
+      "[i]3[sup]rd[/sup] day | 10월 23일 (토)",
+      "[i]4[sup]th[/sup] day | 10월 24일 (일)",
+      "[i]5[sup]th[/sup] day | 10월 25일 (월)",
+      "[i]6[sup]th[/sup] day | 10월 26일 (화)",
+      "[i]7[sup]th[/sup] day | 10월 27일 (수)",
+      "[i]8[sup]th[/sup] day | 10월 28일 (목)",
+      "[i]9[sup]th[/sup] day | 10월 29일 (금)",
+      "[i]10[sup]th[/sup] day | 10월 30일 (토)",
+      "[i]11[sup]th[/sup] day | 10월 31일 (일)",
+      "[i]12[sup]th[/sup] day | 11월 1일 (월)",
+      "[i]13[sup]th[/sup] day | 11월 2일 (화)"
+    ],
+    "routes": {
+      "aki": {
+        "03a": "[b][i]3 / 반전충동 III",
+        "03b": "[b][i]3 / 어두운 입술 자국",
+        "04a": "[b][i]4 / 어두운 상처 자국 I",
+        "05a": "[b][i]5 / 고요한 꿈",
+        "06a": "[b][i]6 / 가라앉은 꿈",
+        "07a": "[b][i]7 / 어두운 상처 자국 II",
+        "08a": "[b][i]8 / 낮잠의 꿈",
+        "09a": "[b][i]9 / 피를 먹는 귀신",
+        "10a": "[b][i]10 / 열대야",
+        "11a": "[b][i]11 / 망원경",
+        "12a": "[b][i]12 / 어느 종국",
+        "13a": "[b][i]따사한 낮잠",
+        "13b": "[b][i]머나먼 개개비"
+      },
+      "ark": {
+        "01a": "[b][i]1 / 반전충동 I",
+        "02a": "[b][i]2 / 반전충동 II",
+        "03a": "[b][i]3 / 검은 짐승 I",
+        "04a": "[b][i]4 / 검은 짐승 II",
+        "05a": "[b][i]5 / 푸른빛 허물",
+        "06a": "[b][i]6 / 직사의 눈 I",
+        "07a": "[b][i]7 / 직사의 눈 II",
+        "08a": "[b][i]8 / 죽음.",
+        "09a": "[b][i]9 / 주홍빛 홍월 I",
+        "10a": "[b][i]10 / 주홍빛 홍월 II",
+        "11a": "[b][i]11 / 마가츠요루",
+        "11b": "[b][i]크림",
+        "12a": "[b][i]12 / 달세계",
+        "13a": "[b][i]월희",
+        "13b": "[b][i]여명의 달"
+      },
+      "cel": {
+        "05a": "[b][i]5 / 주홍빛 잔재",
+        "06a": "[b][i]6 / 하늘의 활 I",
+        "07a": "[b][i]7 / 하늘의 활 II",
+        "08a": "[b][i]8 / (죽음).",
+        "09a": "[b][i]9 / 매미허물",
+        "09b": "[b][i]9 / 현병월",
+        "10a": "[b][i]10 / 주홍빛 잔재 II",
+        "11a": "[b][i]11 / 신기루",
+        "11b": "[b][i]11 / 불면증",
+        "12a": "[b][i]12 / 불면증",
+        "13a": "[b][i]태양",
+        "13b": "[b][i]백일의 벽천"
+      },
+      "his": {
+        "04a": "[b][i]4 / 요람의 뜰",
+        "05a": "[b][i]5 / 살인귀 (殺人鬼) I",
+        "06a": "[b][i]6 / 살인귀 (殺人鬼) II",
+        "07a": "[b][i]7 / 비치는 손톱 자국",
+        "07b": "[b][i]7 / 살인귀 (殺人貴)",
+        "08a": "[b][i]8 / 「죽음」.",
+        "09a": "[b][i]9 / 불타는 몸 I",
+        "10a": "[b][i]10 / 불타는 몸 II",
+        "11a": "[b][i]11 / 불타는 몸 III",
+        "12a": "[b][i]12 / 백일몽",
+        "13a": "[b][i]13 / 금색 고치",
+        "14a": "[b][i]한낮의 달",
+        "14b": "[b][i]햇볕의 꿈"
+      },
+      "koha": {
+        "05a": "[b][i]5 / 카인 (Cain) I",
+        "06a": "[b][i]6 / 카인 (Cain) II",
+        "06b": "[b][i]6 / 미래시 미래사 (未来視 未来死)",
+        "07a": "[b][i]7 / 봉마의 갈림길 I",
+        "08a": "[b][i]8 / 봉마의 갈림길 II",
+        "09a": "[b][i]9 / 오리가미 (折紙)",
+        "10a": "[b][i]10 / 오리가미 (檻髪)",
+        "11a": "[b][i]11 / 일곱 밤 (나나츠요루)",
+        "12a": "[b][i]햇볕의 꿈"
+      },
+      "others": {
+        "pro": "[b][i]프롤로그",
+        "epi": "[i]에필로그"
+      }
+    },
+    "scenes": {
+      "openning": "[b][i]프롤로그 - Glass Moon",
+      "eclipse": "[b][i]에필로그",
+      "ending": "[b][i]크레딧"
+    },
+    "dead-end": "Dead end",
+    "osiete": "시에루 선생님의 수업"
+  },
+  "credits": [
+    {
+      "center": [
+        "[center][font=serif]Planning / [left=15]Takeuchi Takashi",
+        "[center][font=serif][hide]Planning / [/][left=15]Nasu Kinoko"
+      ]
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif]Creator / Scenario Writer / Scenario Programmer /",
+        "[right][font=serif]Nasu Kinoko"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Scenario Programming Assistant/[hide]OKSG",
+        "[right][font=serif]OKSG"
+      ]
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif]Character Design / Original Artist / CG /",
+        "[right][font=serif]Takeuchi Takashi"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]CG Assistant / [hide]Fumicchi",
+        "[right][font=serif]Fumicchi"
+      ]
+    },
+    {
+      "center": [
+        "[center][font=serif]Background / [left=15]",
+        "[center][font=serif][hide]Background / [/][left=15]Kuki Mamoru",
+        "[center][font=serif][hide]Background / [/][left=15]Takeuchi Takashi"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif]Programming / Scenery /",
+        "[center][font=serif]Seibei"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif]Composer / Arranger / Sound Effects",
+        "[center][font=serif]KEITA HAGA"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Special Thanks / [left=8/]",
+        "[right][font=serif][left=8]Takahashi Naoki",
+        "[right][font=serif][left=8]B46"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Special Thanks / [left=8/]",
+        "[right][font=serif][left=8]OKSG",
+        "[right][font=serif][left=8]SUBTLE",
+        "[right][font=serif][left=8]Kirihara Kojima",
+        "[right][font=serif][left=8]Hayashi Youko",
+        "[right][font=serif][size=80%](Titles Omitted)"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Playtesters /[left=3/][left=12]Uetsugi Hiroyoshi",
+        "[right][font=serif][left=12]EDF Sakata",
+        "[right][font=serif][left=12]K-1",
+        "[right][font=serif][left=12]Shiten",
+        "[right][font=serif][left=12]Derocchi",
+        "[right][font=serif][left=12]NOCKy"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Playtesters /[left=3/][left=12]B46",
+        "[right][font=serif][left=12]Mikage",
+        "[right][font=serif][left=12]Yamaguchi Tarou",
+        "[right][font=serif][left=12]Yamazaki Seiji",
+        "",
+        ""
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Playtesters /[left=15]",
+        "[right][font=serif]ALL TYPE-MOON STAFF",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "center": "[center][font=serif]Game Director /[left=3/]Nasu Kinoko"
+    },
+    {
+      "center": "[center][font=serif]Production Director /[left=3/]Takeuchi Takashi"
+    },
+    {
+      "center": "[center][font=serif][left=5/]Produced by /[left=3/]TYPE-MOON"
+    },
+    {
+      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON All right reserved.",
+      "delay": 21500,
+      "bg": "#ffffff"
+    }
+  ],
+  "plus_disc_scenario": {
+    "pd_alliance": "Alliance of Illusionary Eyes",
+    "pd_geccha": "Geccha",
+    "pd_geccha2": "Geccha 2",
+    "pd_experiment": "Kinoko's Masterpiece Experimental Theater"
+  },
   "choices": {
     "f20": [
       "１．홈룸까지　앞으로　몇　분．지금은　교실로직행해야　한다．",
@@ -462,240 +697,5 @@
       "１．……살아　남을，수밖에　없다．",
       "２．……난，못해．"
     ]
-  },
-  "images": {
-    "words": {
-      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`",
-      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fin`",
-      "pd_fin": "#000000$b`[right][noline][font=serif]Fin`",
-      "pd_genshi": "#000000$b`[right][noline][font=serif][u]한화/환시 동맹`",
-      "pd_tea": "#000000$t`[left][noline][noline][font=serif][u]월차`",
-      "pd_one_a": "#000000$c`[center][noline][font=serif]1일째/1`",
-      "pd_one_b": "#000000$c`[center][noline][font=serif]2일째/2`",
-      "pd_two": "#000000$c`[center][noline][font=serif]2일째`",
-      "pd_three": "#000000$c`[center][noline][font=serif]3일째`"
-    }
-  },
-  "scenario": {
-    "days": [
-      "[i]1[sup]st[/sup] day | 10월 21일 (목)",
-      "[i]2[sup]nd[/sup] day | 10월 22일 (금)",
-      "[i]3[sup]rd[/sup] day | 10월 23일 (토)",
-      "[i]4[sup]th[/sup] day | 10월 24일 (일)",
-      "[i]5[sup]th[/sup] day | 10월 25일 (월)",
-      "[i]6[sup]th[/sup] day | 10월 26일 (화)",
-      "[i]7[sup]th[/sup] day | 10월 27일 (수)",
-      "[i]8[sup]th[/sup] day | 10월 28일 (목)",
-      "[i]9[sup]th[/sup] day | 10월 29일 (금)",
-      "[i]10[sup]th[/sup] day | 10월 30일 (토)",
-      "[i]11[sup]th[/sup] day | 10월 31일 (일)",
-      "[i]12[sup]th[/sup] day | 11월 1일 (월)",
-      "[i]13[sup]th[/sup] day | 11월 2일 (화)"
-    ],
-    "routes": {
-      "aki": {
-        "03a": "[b][i]3 / 반전충동 III",
-        "03b": "[b][i]3 / 어두운 입술 자국",
-        "04a": "[b][i]4 / 어두운 상처 자국 I",
-        "05a": "[b][i]5 / 고요한 꿈",
-        "06a": "[b][i]6 / 가라앉은 꿈",
-        "07a": "[b][i]7 / 어두운 상처 자국 II",
-        "08a": "[b][i]8 / 낮잠의 꿈",
-        "09a": "[b][i]9 / 피를 먹는 귀신",
-        "10a": "[b][i]10 / 열대야",
-        "11a": "[b][i]11 / 망원경",
-        "12a": "[b][i]12 / 어느 종국",
-        "13a": "[b][i]따사한 낮잠",
-        "13b": "[b][i]머나먼 개개비"
-      },
-      "ark": {
-        "01a": "[b][i]1 / 반전충동 I",
-        "02a": "[b][i]2 / 반전충동 II",
-        "03a": "[b][i]3 / 검은 짐승 I",
-        "04a": "[b][i]4 / 검은 짐승 II",
-        "05a": "[b][i]5 / 푸른빛 허물",
-        "06a": "[b][i]6 / 직사의 눈 I",
-        "07a": "[b][i]7 / 직사의 눈 II",
-        "08a": "[b][i]8 / 죽음.",
-        "09a": "[b][i]9 / 주홍빛 홍월 I",
-        "10a": "[b][i]10 / 주홍빛 홍월 II",
-        "11a": "[b][i]11 / 마가츠요루",
-        "11b": "[b][i]크림",
-        "12a": "[b][i]12 / 달세계",
-        "13a": "[b][i]월희",
-        "13b": "[b][i]여명의 달"
-      },
-      "cel": {
-        "05a": "[b][i]5 / 주홍빛 잔재",
-        "06a": "[b][i]6 / 하늘의 활 I",
-        "07a": "[b][i]7 / 하늘의 활 II",
-        "08a": "[b][i]8 / (죽음).",
-        "09a": "[b][i]9 / 매미허물",
-        "09b": "[b][i]9 / 현병월",
-        "10a": "[b][i]10 / 주홍빛 잔재 II",
-        "11a": "[b][i]11 / 신기루",
-        "11b": "[b][i]11 / 불면증",
-        "12a": "[b][i]12 / 불면증",
-        "13a": "[b][i]태양",
-        "13b": "[b][i]백일의 벽천"
-      },
-      "his": {
-        "04a": "[b][i]4 / 요람의 뜰",
-        "05a": "[b][i]5 / 살인귀 (殺人鬼) I",
-        "06a": "[b][i]6 / 살인귀 (殺人鬼) II",
-        "07a": "[b][i]7 / 비치는 손톱 자국",
-        "07b": "[b][i]7 / 살인귀 (殺人貴)",
-        "08a": "[b][i]8 / 「죽음」.",
-        "09a": "[b][i]9 / 불타는 몸 I",
-        "10a": "[b][i]10 / 불타는 몸 II",
-        "11a": "[b][i]11 / 불타는 몸 III",
-        "12a": "[b][i]12 / 백일몽",
-        "13a": "[b][i]13 / 금색 고치",
-        "14a": "[b][i]한낮의 달",
-        "14b": "[b][i]햇볕의 꿈"
-      },
-      "koha": {
-        "05a": "[b][i]5 / 카인 (Cain) I",
-        "06a": "[b][i]6 / 카인 (Cain) II",
-        "06b": "[b][i]6 / 미래시 미래사 (未来視 未来死)",
-        "07a": "[b][i]7 / 봉마의 갈림길 I",
-        "08a": "[b][i]8 / 봉마의 갈림길 II",
-        "09a": "[b][i]9 / 오리가미 (折紙)",
-        "10a": "[b][i]10 / 오리가미 (檻髪)",
-        "11a": "[b][i]11 / 일곱 밤 (나나츠요루)",
-        "12a": "[b][i]햇볕의 꿈"
-      },
-      "others": {
-        "pro": "[b][i]프롤로그",
-        "epi": "[i]에필로그"
-      }
-    },
-    "scenes": {
-      "openning": "[b][i]프롤로그 - Glass Moon",
-      "eclipse": "[b][i]에필로그",
-      "ending": "[b][i]크레딧"
-    },
-    "dead-end": "Dead end",
-    "osiete": "시에루 선생님의 수업"
-  },
-  "credits": [
-    {
-      "center": [
-        "[center][font=serif]Planning / [left=15]Takeuchi Takashi",
-        "[center][font=serif][hide]Planning / [/][left=15]Nasu Kinoko"
-      ]
-    },
-    {
-      "center": [
-        "",
-        "[right][font=serif]Creator / Scenario Writer / Scenario Programmer /",
-        "[right][font=serif]Nasu Kinoko"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Scenario Programming Assistant/[hide]OKSG",
-        "[right][font=serif]OKSG"
-      ]
-    },
-    {
-      "center": [
-        "",
-        "[right][font=serif]Character Design / Original Artist / CG /",
-        "[right][font=serif]Takeuchi Takashi"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]CG Assistant / [hide]Fumicchi",
-        "[right][font=serif]Fumicchi"
-      ]
-    },
-    {
-      "center": [
-        "[center][font=serif]Background / [left=15]",
-        "[center][font=serif][hide]Background / [/][left=15]Kuki Mamoru",
-        "[center][font=serif][hide]Background / [/][left=15]Takeuchi Takashi"
-      ]
-    },
-    {
-      "top": [
-        "[left][font=serif]Programming / Scenery /",
-        "[center][font=serif]Seibei"
-      ]
-    },
-    {
-      "top": [
-        "[left][font=serif]Composer / Arranger / Sound Effects",
-        "[center][font=serif]KEITA HAGA"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Special Thanks / [left=8/]",
-        "[right][font=serif][left=8]Takahashi Naoki",
-        "[right][font=serif][left=8]B46"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Special Thanks / [left=8/]",
-        "[right][font=serif][left=8]OKSG",
-        "[right][font=serif][left=8]SUBTLE",
-        "[right][font=serif][left=8]Kirihara Kojima",
-        "[right][font=serif][left=8]Hayashi Youko",
-        "[right][font=serif][size=80%](Titles Omitted)"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Playtesters /[left=3/][left=12]Uetsugi Hiroyoshi",
-        "[right][font=serif][left=12]EDF Sakata",
-        "[right][font=serif][left=12]K-1",
-        "[right][font=serif][left=12]Shiten",
-        "[right][font=serif][left=12]Derocchi",
-        "[right][font=serif][left=12]NOCKy"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Playtesters /[left=3/][left=12]B46",
-        "[right][font=serif][left=12]Mikage",
-        "[right][font=serif][left=12]Yamaguchi Tarou",
-        "[right][font=serif][left=12]Yamazaki Seiji",
-        "",
-        ""
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Playtesters /[left=15]",
-        "[right][font=serif]ALL TYPE-MOON STAFF",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "center": "[center][font=serif]Game Director /[left=3/]Nasu Kinoko"
-    },
-    {
-      "center": "[center][font=serif]Production Director /[left=3/]Takeuchi Takashi"
-    },
-    {
-      "center": "[center][font=serif][left=5/]Produced by /[left=3/]TYPE-MOON"
-    },
-    {
-      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON All right reserved.",
-      "delay": 21500,
-      "bg": "#ffffff"
-    }
-  ],
-  "plus_disc_scenario": {
-    "pd_alliance": "Alliance of Illusionary Eyes",
-    "pd_geccha": "Geccha",
-    "pd_geccha2": "Geccha 2",
-    "pd_experiment": "Kinoko's Masterpiece Experimental Theater"
   }
 }

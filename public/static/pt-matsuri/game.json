@@ -1,5 +1,243 @@
 {
   "scripts-dir": "./scenes",
+  "images": {
+    "words": {
+      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`",
+      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fim`",
+      "pd_fin": "#000000$b`[right][noline][font=serif]Fim`",
+      "pd_genshi": "#000000$b`[right][noline][font=serif][u]História Curta/Aliança de Olhos Ilusórios`",
+      "pd_tea": "#000000$t`[left][noline][noline][font=serif][u]Chá da Lua`",
+      "pd_one_a": "#000000$c`[center][noline][font=serif]Primeiro Dia/1`",
+      "pd_one_b": "#000000$c`[center][noline][font=serif]Primeiro Dia/2`",
+      "pd_two": "#000000$c`[center][noline][font=serif]Segundo Dia`",
+      "pd_three": "#000000$c`[center][noline][font=serif]Terceiro Dia`"
+    },
+    "dir": {
+      "tachi/osiete": "./"
+    }
+  },
+  "scenario": {
+    "days": [
+      "[i]1[sup]°[/sup] dia | 21 de Outubro (Qui.)",
+      "[i]2[sup]°[/sup] dia | 22 de Outubro (Sex.)",
+      "[i]3[sup]°[/sup] dia | 23 de Outubro (Sáb.)",
+      "[i]4[sup]°[/sup] dia | 24 de Outubro (Seg.)",
+      "[i]5[sup]°[/sup] dia | 25 de Outubro (Ter.)",
+      "[i]6[sup]°[/sup] dia | 26 de Outubro (Qua.)",
+      "[i]7[sup]°[/sup] dia | 27 de Outubro (Qui.)",
+      "[i]8[sup]°[/sup] dia | 28 de Outubro (Sex.)",
+      "[i]9[sup]°[/sup] dia | 29 de Outubro (Sáb.)",
+      "[i]10[sup]°[/sup] dia | 30 de Outubro (Sat.)",
+      "[i]11[sup]°[/sup] dia | 31 de Outubro (Dom.)",
+      "[i]12[sup]°[/sup] dia | 1° de Novembro 2 (Seg.)",
+      "[i]13[sup]°[/sup] dia | 1° de Novembro 2 (Ter.)"
+    ],
+    "routes": {
+      "aki": {
+        "03a": "[b][i]3 / Ímpeto de Inversão III",
+        "03b": "[b][i]3 / Marca do Beijo Negro",
+        "04a": "[b][i]4 / Cicatriz Negra I",
+        "05a": "[b][i]5 / Sonho Sereno",
+        "06a": "[b][i]6 / Sonho Profundo",
+        "07a": "[b][i]7 / Cicatriz Profunda II",
+        "08a": "[b][i]8 / Sonho Vespertino",
+        "09a": "[b][i]9 / Demôno Sanguinário",
+        "10a": "[b][i]10 / Noite Sufocante",
+        "11a": "[b][i]11 / Telescópio",
+        "12a": "[b][i]12 / Finale",
+        "13a": "[b][i]Cochilo en Tarde Quente",
+        "13b": "[b][i]O Canto de Rouxinol Distante"
+      },
+      "ark": {
+        "01a": "[b][i]1 / Ímpeto de Inversão I",
+        "02a": "[b][i]2 / Ímpeto de Inversão II",
+        "03a": "[b][i]3 / A Besta Negra I",
+        "04a": "[b][i]4 / A Besta Negra II",
+        "05a": "[b][i]5 / Cicatriz Melancólica do Pecado",
+        "06a": "[b][i]6 / Olhos que Veem a Morte I",
+        "07a": "[b][i]7 / Olhos que Veem a Morte II",
+        "08a": "[b][i]8 / Morte",
+        "09a": "[b][i]9 / Lua Vermelho Escarlate I",
+        "10a": "[b][i]10 / Lua Vermelho Escarlate II",
+        "11a": "[b][i]11 / Noite de Selvageria",
+        "11b": "[b][i]Creme",
+        "12a": "[b][i]12 / O mUndo da Lua",
+        "13a": "[b][i]Tsukihime",
+        "13b": "[b][i]Lua da Alvorada"
+      },
+      "cel": {
+        "05a": "[b][i]5 / Resíduo Vermelho I",
+        "06a": "[b][i]6 / Arco no Céu I",
+        "07a": "[b][i]7 / Arco no Céu II",
+        "08a": "[b][i]8 / (Morte)",
+        "09a": "[b][i]9 / Crisálidas Abandonadas",
+        "09b": "[b][i]9 / NLE",
+        "10a": "[b][i]10 / Resíduo Vermelho II",
+        "11a": "[b][i]11 / Miragem (I)",
+        "11b": "[b][i]11 / Insônia",
+        "12a": "[b][i]12 / Basseira sem Fim",
+        "13a": "[b][i]Céu Azul",
+        "13b": "[b][i]Sol"
+      },
+      "his": {
+        "04a": "[b][i]4 / Jardim do Início",
+        "05a": "[b][i]5 / Assassino I",
+        "06a": "[b][i]6 / Assassino II",
+        "07a": "[b][i]7 / Arranhão Imperceptível",
+        "07b": "[b][i]7 / Pshikopata",
+        "08a": "[b][i]8 / “Morte”",
+        "09a": "[b][i]9 / Corpo em Chamas I",
+        "10a": "[b][i]10 / Corpo em Chamas II",
+        "11a": "[b][i]11 / Corpo em Chamas III",
+        "12a": "[b][i]12 / Devaneio",
+        "13a": "[b][i]13 / Casulo Dourado",
+        "14a": "[b][i]Lua ao Meio-dia",
+        "14b": "[b][i]Sonhos Ensolarados"
+      },
+      "koha": {
+        "05a": "[b][i]5 / Caim I",
+        "06a": "[b][i]6 / Caim II",
+        "06b": "[b][i]6 / Vislumbre do Futuro, Vislumbre do Morte",
+        "07a": "[b][i]7 / O Mal à Espreita I",
+        "08a": "[b][i]8 / O Mal à Espreita II",
+        "09a": "[b][i]9 / Origami",
+        "10a": "[b][i]10 / Mechas de Cabelo",
+        "11a": "[b][i]11 / Nanaya",
+        "12a": "[b][i]SONHOS ENSOLARADOS"
+      },
+      "others": {
+        "pro": "[b][i]prólogo",
+        "epi": "[i]epílogo"
+      }
+    },
+    "scenes": {
+      "openning": "[b][i]Prologue - Glass Moon",
+      "eclipse": "[b][i]Epílogo",
+      "ending": "[b][i]Credits"
+    },
+    "dead-end": "Dead end",
+    "osiete": "Ensine-me, Ciel-sensei!"
+  },
+  "credits": [
+    {
+      "center": [
+        "[center][font=serif]Planejamento / [left=15]Takeuchi Takashi",
+        "[center][font=serif][hide]Planejamento / [/][left=15]Nasu Kinoko"
+      ]
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif]Criador / Escritor de Cenário / Programador de Cenário /",
+        "[right][font=serif]Nasu Kinoko"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Assistente de Programação de Cenário/[hide]OKSG",
+        "[right][font=serif]OKSG"
+      ]
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif]Design de Personagens / Artista Original / CG /",
+        "[right][font=serif]Takeuchi Takashi"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Assistante de CG / [hide]Fumicchi",
+        "[right][font=serif]Fumicchi"
+      ]
+    },
+    {
+      "center": [
+        "[center][font=serif]Planos de Fundo / [left=15]",
+        "[center][font=serif][hide]Planos de Fundo / [/][left=15]Kuki Mamoru",
+        "[center][font=serif][hide]Planos de Fundo / [/][left=15]Takeuchi Takashi"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif]Programação / Cenário /",
+        "[center][font=serif]Seibei"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif]Compositor / Arranjos Musicais / Efeitos Sonoros",
+        "[center][font=serif]KEITA HAGA"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Agradecimentos Especiais / [left=8/]",
+        "[right][font=serif][left=8]Takahashi Naoki",
+        "[right][font=serif][left=8]B46"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Agradecimentos Especiais / [left=8/]",
+        "[right][font=serif][left=8]OKSG",
+        "[right][font=serif][left=8]SUBTLE",
+        "[right][font=serif][left=8]Kirihara Kojima",
+        "[right][font=serif][left=8]Hayashi Youko",
+        "[right][font=serif][size=80%](Titles Omitted)"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Grupo de Testes /[left=3/][left=12]Uetsugi Hiroyoshi",
+        "[right][font=serif][left=12]EDF Sakata",
+        "[right][font=serif][left=12]K-1",
+        "[right][font=serif][left=12]Shiten",
+        "[right][font=serif][left=12]Derocchi",
+        "[right][font=serif][left=12]NOCKy"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Grupo de Testes /[left=3/][left=12]B46",
+        "[right][font=serif][left=12]Mikage",
+        "[right][font=serif][left=12]Yamaguchi Tarou",
+        "[right][font=serif][left=12]Yamazaki Seiji",
+        "",
+        ""
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Grupo de Testes /[left=15]",
+        "[right][font=serif]TODA A EQUIPE DA TYPE-MOON",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "center": "[center][font=serif]Director do jogo /[left=3/]Nasu Kinoko"
+    },
+    {
+      "center": "[center][font=serif]Director de Produção /[left=3/]Takeuchi Takashi"
+    },
+    {
+      "center": "[center][font=serif][left=5/]Produzido por /[left=3/]TYPE-MOON"
+    },
+    {
+      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON Todos os direitos reservados.",
+      "delay": 21500,
+      "bg": "#ffffff"
+    }
+  ],
+  "plus_disc_scenario": {
+    "pd_alliance": "Aliança dos Olhos Ilusórios",
+    "pd_geccha": "Geccha",
+    "pd_geccha2": "Geccha 2",
+    "pd_experiment": "Teatro experimental:Obra-prima de Kinoko"
+  },
   "choices": {
     "f20": [
       "1. Faltam apenas alguns minutos para a aula começar. Preciso ir para a sala imediatamente.",
@@ -462,243 +700,5 @@
       "1. …… Eu tenho que viver",
       "2. …… Eu não posso fazer isso."
     ]
-  },
-  "images": {
-    "words": {
-      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`",
-      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fim`",
-      "pd_fin": "#000000$b`[right][noline][font=serif]Fim`",
-      "pd_genshi": "#000000$b`[right][noline][font=serif][u]História Curta/Aliança de Olhos Ilusórios`",
-      "pd_tea": "#000000$t`[left][noline][noline][font=serif][u]Chá da Lua`",
-      "pd_one_a": "#000000$c`[center][noline][font=serif]Primeiro Dia/1`",
-      "pd_one_b": "#000000$c`[center][noline][font=serif]Primeiro Dia/2`",
-      "pd_two": "#000000$c`[center][noline][font=serif]Segundo Dia`",
-      "pd_three": "#000000$c`[center][noline][font=serif]Terceiro Dia`"
-    },
-    "dir": {
-      "tachi/osiete": "./"
-    }
-  },
-  "scenario": {
-    "days": [
-      "[i]1[sup]°[/sup] dia | 21 de Outubro (Qui.)",
-      "[i]2[sup]°[/sup] dia | 22 de Outubro (Sex.)",
-      "[i]3[sup]°[/sup] dia | 23 de Outubro (Sáb.)",
-      "[i]4[sup]°[/sup] dia | 24 de Outubro (Seg.)",
-      "[i]5[sup]°[/sup] dia | 25 de Outubro (Ter.)",
-      "[i]6[sup]°[/sup] dia | 26 de Outubro (Qua.)",
-      "[i]7[sup]°[/sup] dia | 27 de Outubro (Qui.)",
-      "[i]8[sup]°[/sup] dia | 28 de Outubro (Sex.)",
-      "[i]9[sup]°[/sup] dia | 29 de Outubro (Sáb.)",
-      "[i]10[sup]°[/sup] dia | 30 de Outubro (Sat.)",
-      "[i]11[sup]°[/sup] dia | 31 de Outubro (Dom.)",
-      "[i]12[sup]°[/sup] dia | 1° de Novembro 2 (Seg.)",
-      "[i]13[sup]°[/sup] dia | 1° de Novembro 2 (Ter.)"
-    ],
-    "routes": {
-      "aki": {
-        "03a": "[b][i]3 / Ímpeto de Inversão III",
-        "03b": "[b][i]3 / Marca do Beijo Negro",
-        "04a": "[b][i]4 / Cicatriz Negra I",
-        "05a": "[b][i]5 / Sonho Sereno",
-        "06a": "[b][i]6 / Sonho Profundo",
-        "07a": "[b][i]7 / Cicatriz Profunda II",
-        "08a": "[b][i]8 / Sonho Vespertino",
-        "09a": "[b][i]9 / Demôno Sanguinário",
-        "10a": "[b][i]10 / Noite Sufocante",
-        "11a": "[b][i]11 / Telescópio",
-        "12a": "[b][i]12 / Finale",
-        "13a": "[b][i]Cochilo en Tarde Quente",
-        "13b": "[b][i]O Canto de Rouxinol Distante"
-      },
-      "ark": {
-        "01a": "[b][i]1 / Ímpeto de Inversão I",
-        "02a": "[b][i]2 / Ímpeto de Inversão II",
-        "03a": "[b][i]3 / A Besta Negra I",
-        "04a": "[b][i]4 / A Besta Negra II",
-        "05a": "[b][i]5 / Cicatriz Melancólica do Pecado",
-        "06a": "[b][i]6 / Olhos que Veem a Morte I",
-        "07a": "[b][i]7 / Olhos que Veem a Morte II",
-        "08a": "[b][i]8 / Morte",
-        "09a": "[b][i]9 / Lua Vermelho Escarlate I",
-        "10a": "[b][i]10 / Lua Vermelho Escarlate II",
-        "11a": "[b][i]11 / Noite de Selvageria",
-        "11b": "[b][i]Creme",
-        "12a": "[b][i]12 / O mUndo da Lua",
-        "13a": "[b][i]Tsukihime",
-        "13b": "[b][i]Lua da Alvorada"
-      },
-      "cel": {
-        "05a": "[b][i]5 / Resíduo Vermelho I",
-        "06a": "[b][i]6 / Arco no Céu I",
-        "07a": "[b][i]7 / Arco no Céu II",
-        "08a": "[b][i]8 / (Morte)",
-        "09a": "[b][i]9 / Crisálidas Abandonadas",
-        "09b": "[b][i]9 / NLE",
-        "10a": "[b][i]10 / Resíduo Vermelho II",
-        "11a": "[b][i]11 / Miragem (I)",
-        "11b": "[b][i]11 / Insônia",
-        "12a": "[b][i]12 / Basseira sem Fim",
-        "13a": "[b][i]Céu Azul",
-        "13b": "[b][i]Sol"
-      },
-      "his": {
-        "04a": "[b][i]4 / Jardim do Início",
-        "05a": "[b][i]5 / Assassino I",
-        "06a": "[b][i]6 / Assassino II",
-        "07a": "[b][i]7 / Arranhão Imperceptível",
-        "07b": "[b][i]7 / Pshikopata",
-        "08a": "[b][i]8 / “Morte”",
-        "09a": "[b][i]9 / Corpo em Chamas I",
-        "10a": "[b][i]10 / Corpo em Chamas II",
-        "11a": "[b][i]11 / Corpo em Chamas III",
-        "12a": "[b][i]12 / Devaneio",
-        "13a": "[b][i]13 / Casulo Dourado",
-        "14a": "[b][i]Lua ao Meio-dia",
-        "14b": "[b][i]Sonhos Ensolarados"
-      },
-      "koha": {
-        "05a": "[b][i]5 / Caim I",
-        "06a": "[b][i]6 / Caim II",
-        "06b": "[b][i]6 / Vislumbre do Futuro, Vislumbre do Morte",
-        "07a": "[b][i]7 / O Mal à Espreita I",
-        "08a": "[b][i]8 / O Mal à Espreita II",
-        "09a": "[b][i]9 / Origami",
-        "10a": "[b][i]10 / Mechas de Cabelo",
-        "11a": "[b][i]11 / Nanaya",
-        "12a": "[b][i]SONHOS ENSOLARADOS"
-      },
-      "others": {
-        "pro": "[b][i]prólogo",
-        "epi": "[i]epílogo"
-      }
-    },
-    "scenes": {
-      "openning": "[b][i]Prologue - Glass Moon",
-      "eclipse": "[b][i]Epílogo",
-      "ending": "[b][i]Credits"
-    },
-    "dead-end": "Dead end",
-    "osiete": "Ensine-me, Ciel-sensei!"
-  },
-  "credits": [
-    {
-      "center": [
-        "[center][font=serif]Planejamento / [left=15]Takeuchi Takashi",
-        "[center][font=serif][hide]Planejamento / [/][left=15]Nasu Kinoko"
-      ]
-    },
-    {
-      "center": [
-        "",
-        "[right][font=serif]Criador / Escritor de Cenário / Programador de Cenário /",
-        "[right][font=serif]Nasu Kinoko"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Assistente de Programação de Cenário/[hide]OKSG",
-        "[right][font=serif]OKSG"
-      ]
-    },
-    {
-      "center": [
-        "",
-        "[right][font=serif]Design de Personagens / Artista Original / CG /",
-        "[right][font=serif]Takeuchi Takashi"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Assistante de CG / [hide]Fumicchi",
-        "[right][font=serif]Fumicchi"
-      ]
-    },
-    {
-      "center": [
-        "[center][font=serif]Planos de Fundo / [left=15]",
-        "[center][font=serif][hide]Planos de Fundo / [/][left=15]Kuki Mamoru",
-        "[center][font=serif][hide]Planos de Fundo / [/][left=15]Takeuchi Takashi"
-      ]
-    },
-    {
-      "top": [
-        "[left][font=serif]Programação / Cenário /",
-        "[center][font=serif]Seibei"
-      ]
-    },
-    {
-      "top": [
-        "[left][font=serif]Compositor / Arranjos Musicais / Efeitos Sonoros",
-        "[center][font=serif]KEITA HAGA"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Agradecimentos Especiais / [left=8/]",
-        "[right][font=serif][left=8]Takahashi Naoki",
-        "[right][font=serif][left=8]B46"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Agradecimentos Especiais / [left=8/]",
-        "[right][font=serif][left=8]OKSG",
-        "[right][font=serif][left=8]SUBTLE",
-        "[right][font=serif][left=8]Kirihara Kojima",
-        "[right][font=serif][left=8]Hayashi Youko",
-        "[right][font=serif][size=80%](Titles Omitted)"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Grupo de Testes /[left=3/][left=12]Uetsugi Hiroyoshi",
-        "[right][font=serif][left=12]EDF Sakata",
-        "[right][font=serif][left=12]K-1",
-        "[right][font=serif][left=12]Shiten",
-        "[right][font=serif][left=12]Derocchi",
-        "[right][font=serif][left=12]NOCKy"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Grupo de Testes /[left=3/][left=12]B46",
-        "[right][font=serif][left=12]Mikage",
-        "[right][font=serif][left=12]Yamaguchi Tarou",
-        "[right][font=serif][left=12]Yamazaki Seiji",
-        "",
-        ""
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Grupo de Testes /[left=15]",
-        "[right][font=serif]TODA A EQUIPE DA TYPE-MOON",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "center": "[center][font=serif]Director do jogo /[left=3/]Nasu Kinoko"
-    },
-    {
-      "center": "[center][font=serif]Director de Produção /[left=3/]Takeuchi Takashi"
-    },
-    {
-      "center": "[center][font=serif][left=5/]Produzido por /[left=3/]TYPE-MOON"
-    },
-    {
-      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON Todos os direitos reservados.",
-      "delay": 21500,
-      "bg": "#ffffff"
-    }
-  ],
-  "plus_disc_scenario": {
-    "pd_alliance": "Aliança dos Olhos Ilusórios",
-    "pd_geccha": "Geccha",
-    "pd_geccha2": "Geccha 2",
-    "pd_experiment": "Teatro experimental:Obra-prima de Kinoko"
   }
 }

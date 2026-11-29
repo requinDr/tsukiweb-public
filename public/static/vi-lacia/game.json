@@ -1,5 +1,248 @@
 {
   "scripts-dir": "./scenes",
+  "images": {
+    "words": {
+      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`",
+      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fin`",
+      "pd_fin": "#000000$b`[right][noline][font=serif]Fin`",
+      "pd_genshi": "#000000$b`[right][noline][font=serif][u]Ngoại truyện / Đồng Minh Ảo Thị`",
+      "pd_tea": "#000000$t`[left][noline][noline][font=serif][u]          Nguyệt Trà`",
+      "pd_one_a": "#000000$c`[center][noline][font=serif]Ngày thứ nhất / 1`",
+      "pd_one_b": "#000000$c`[center][noline][font=serif]Ngày thứ nhất / 2`",
+      "pd_two": "#000000$c`[center][noline][font=serif]Ngày thứ hai`",
+      "pd_three": "#000000$c`[center][noline][font=serif]Ngày thứ ba`"
+    }
+  },
+  "scenario": {
+    "days": [
+      "[i]Ngày 1 | 21 tháng 10 (Thứ 5)",
+      "[i]Ngày 2 | 22 tháng 10 (Thứ 6)",
+      "[i]Ngày 3 | 23 tháng 10 (Thứ 7)",
+      "[i]Ngày 4 | 24 tháng 10 (Chủ nhật)",
+      "[i]Ngày 5 | 25 tháng 10 (Thứ 2)",
+      "[i]Ngày 6 | 26 tháng 10 (Thứ 3)",
+      "[i]Ngày 7 | 27 tháng 10 (Thứ 4)",
+      "[i]Ngày 8 | 28 tháng 10 (Thứ 5)",
+      "[i]Ngày 9 | 29 tháng 10 (Thứ 6)",
+      "[i]Ngày 10 | 30 tháng 10 (Thứ 7)",
+      "[i]Ngày 11 | 31 tháng 10 (Chủ nhật)",
+      "[i]Ngày 12 | 1 tháng 11 (Thứ 2)",
+      "[i]Ngày 13 | 2 tháng 11 (Thứ 3)"
+    ],
+    "routes": {
+      "aki": {
+        "03a": "[b][i]3 / Xung động phản chuyển III",
+        "03b": "[b][i]3 / Dấu môi tăm tối",
+        "04a": "[b][i]4 / Vết sẹo u tối I",
+        "05a": "[b][i]5 / Tĩnh mộng",
+        "06a": "[b][i]6 / Trầm mộng",
+        "07a": "[b][i]7 / Vết sẹo u tối II",
+        "08a": "[b][i]8 / Giấc mộng trưa",
+        "09a": "[b][i]9 / Quỷ hút máu",
+        "10a": "[b][i]10 / Đêm nhiệt đới",
+        "11a": "[b][i]11 / Kính viễn vọng",
+        "12a": "[b][i]12 / Một màn hạ màn",
+        "13a": "[b][i]Giấc ngủ trưa êm ấm",
+        "13b": "[b][i]Tiếng chim chích lau phương xa"
+      },
+      "ark": {
+        "01a": "[b][i]1 / Xung động phản chuyển I",
+        "02a": "[b][i]2 / Xung động phản chuyển II",
+        "03a": "[b][i]3 / Quái thú đen I",
+        "04a": "[b][i]4 / Quái thú đen II",
+        "05a": "[b][i]5 / Vết sẹo tội lỗi màu xanh",
+        "06a": "[b][i]6 / Đôi mắt nhìn thấu cái chết I",
+        "07a": "[b][i]7 / Đôi mắt nhìn thấu cái chết II",
+        "08a": "[b][i]8 / Chết.",
+        "09a": "[b][i]9 / Vầng trăng đỏ thẫm I",
+        "10a": "[b][i]10 / Vầng trăng đỏ thẫm II",
+        "11a": "[b][i]11 / Đêm hung sát",
+        "11b": "[b][i]Kem",
+        "12a": "[b][i]12 / Thế giới của Mặt Trăng",
+        "13a": "[b][i]Nguyệt Cơ",
+        "13b": "[b][i]Vầng trăng lúc bình minh"
+      },
+      "cel": {
+        "05a": "[b][i]5 / Tàn tích đỏ",
+        "06a": "[b][i]6 / Cánh cung trên bầu trời I",
+        "07a": "[b][i]7 / Cánh cung trên bầu trời II",
+        "08a": "[b][i]8 / (Chết).",
+        "09a": "[b][i]9 / Xác ve sầu",
+        "09b": "[b][i]9 / Huyễn Bệnh Nguyệt",
+        "10a": "[b][i]10 / Tàn tích đỏ II",
+        "11a": "[b][i]11 / Ảo ảnh",
+        "11b": "[b][i]11 / Chứng mất ngủ",
+        "12a": "[b][i]12 / Hòn đá bất tận",
+        "13a": "[b][i]Sắc xanh ban ngày",
+        "13b": "[b][i]Mặt trời."
+      },
+      "his": {
+        "04a": "[b][i]4 / Khu vườn nôi",
+        "05a": "[b][i]5 / Sát nhân quỷ I",
+        "06a": "[b][i]6 / Sát nhân quỷ II",
+        "07a": "[b][i]7 / Vết cào trong suốt",
+        "07b": "[b][i]7 / Sát nhân quý",
+        "08a": "[b][i]8 / 「Chết」.",
+        "09a": "[b][i]9 / Thể xác lưu ly I",
+        "10a": "[b][i]10 / Thể xác lưu ly II",
+        "11a": "[b][i]11 / Thể xác lưu ly III",
+        "12a": "[b][i]12 / Giấc mộng ban ngày",
+        "13a": "[b][i]13 / Kén tơ vàng",
+        "14a": "[b][i]Vầng trăng giữa trưa",
+        "14b": "[b][i]Giấc mơ dưới nắng"
+      },
+      "koha": {
+        "05a": "[b][i]5 / Cain I",
+        "06a": "[b][i]6 / Cain II",
+        "06b": "[b][i]VI / Tương Lai Thị, Tương Lai Tử",
+        "07a": "[b][i]7 / Ngã tư Phùng Ma I",
+        "08a": "[b][i]8 / Ngã tư Phùng Ma II",
+        "09a": "[b][i]9 / Giấy gấp",
+        "10a": "[b][i]10 / Lung Phát",
+        "11a": "[b][i]11 / Thất Dạ (Nanaya)",
+        "12a": "[b][i]GIẤC MƠ DƯỚI NẮNG"
+      },
+      "others": {
+        "pro": "[b][i]mở đầu",
+        "epi": "[i]vĩ thanh"
+      }
+    },
+    "scenes": {
+      "openning": "[b][i]Mở đầu - Vầng Trăng Pha Lê",
+      "eclipse": "[b][i]Vĩ thanh",
+      "ending": "[b][i]Danh đề"
+    },
+    "dead-end": "Kết thúc xấu",
+    "osiete": "Lớp học của Ciel-sensei"
+  },
+  "credits": [
+    {
+      "center": [
+        "[center][font=serif]Hoạch định / [left=15]Takeuchi Takashi",
+        "[center][font=serif][hide]Hoạch định / [/][left=15]Nasu Kinoko"
+      ]
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif]Nguyên tác / Kịch bản / Lập trình kịch bản /",
+        "[right][font=serif]Nasu Kinoko"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Trợ lý lập trình kịch bản / [hide]OKSG",
+        "[right][font=serif]OKSG"
+      ]
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif]Thiết kế nhân vật / Nguyên họa / CG /",
+        "[right][font=serif]Takeuchi Takashi"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Trợ lý CG / [hide]Fumicchi",
+        "[right][font=serif]Fumicchi"
+      ]
+    },
+    {
+      "center": [
+        "[center][font=serif]Nền cảnh / [left=15]",
+        "[center][font=serif][hide]Nền cảnh / [/][left=15]Kuki Mamoru",
+        "[center][font=serif][hide]Nền cảnh / [/][left=15]Takeuchi Takashi"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif]Lập trình / Bối cảnh /",
+        "[center][font=serif]Seibei"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif]Soạn nhạc / Phối khí / Hiệu ứng âm thanh",
+        "[center][font=serif]KEITA HAGA"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Cảm ơn đặc biệt / [left=8/]",
+        "[right][font=serif][left=8]Takahashi Naoki",
+        "[right][font=serif][left=8]B46"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Cảm ơn đặc biệt / [left=8/]",
+        "[right][font=serif][left=8]OKSG",
+        "[right][font=serif][left=8]SUBTLE",
+        "[right][font=serif][left=8]Kirihara Kojima",
+        "[right][font=serif][left=8]Hayashi Youko",
+        "[right][font=serif][size=80%](Xin phép lược danh xưng)"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Kiểm thử bản chơi / [left=3/][left=12]Uetsugi Hiroyoshi",
+        "[right][font=serif][left=12]EDF Sakata",
+        "[right][font=serif][left=12]K-1",
+        "[right][font=serif][left=12]Shiten",
+        "[right][font=serif][left=12]Derocchi",
+        "[right][font=serif][left=12]NOCKy"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Kiểm thử bản chơi / [left=3/][left=12][size=80%]B46",
+        "[right][font=serif][left=12]Mikage",
+        "[right][font=serif][left=12]Yamaguchi Tarou",
+        "[right][font=serif][left=12]Yamazaki Seiji[left=2/][size=80%](Xin phép lược danh xưng)",
+        "",
+        ""
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Kiểm thử bản chơi / [left=15]",
+        "[right][font=serif]ALL TYPE-MOON STAFF",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "center": "[center][font=serif]Đạo diễn trò chơi / [left=3/]Nasu Kinoko"
+    },
+    {
+      "center": "[center][font=serif]Tổng chỉ đạo sản xuất / [left=3/]Takeuchi Takashi"
+    },
+    {
+      "center": "[center][font=serif][left=5/]Sản xuất / [left=3/]TYPE-MOON"
+    },
+    {
+      "center": "[center][font=serif][left=5/]Bản dịch tiếng Việt / [left=3/]Lacia1803",
+      "delay": 4300
+    },
+    {
+      "center": "[center][font=serif]Cảm ơn bạn đã thưởng thức tác phẩm",
+      "delay": 4300
+    },
+    {
+      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON All right reserved.",
+      "delay": 21500,
+      "bg": "#ffffff"
+    }
+  ],
+  "plus_disc_scenario": {
+    "pd_alliance": "Đồng Minh Ảo Thị",
+    "pd_geccha": "Geccha",
+    "pd_geccha2": "Geccha 2",
+    "pd_experiment": "Phòng Thí Nghiệm Kiệt Tác Của Kinoko"
+  },
   "choices": {
     "f20": [
       "1. Chỉ còn vài phút là vào lớp. Giờ nên đi thẳng về phòng học.",
@@ -462,248 +705,5 @@
       "1. ……Chỉ còn cách sống sót.",
       "2. ……Tôi không thể làm được."
     ]
-  },
-  "images": {
-    "words": {
-      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`",
-      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fin`",
-      "pd_fin": "#000000$b`[right][noline][font=serif]Fin`",
-      "pd_genshi": "#000000$b`[right][noline][font=serif][u]Ngoại truyện / Đồng Minh Ảo Thị`",
-      "pd_tea": "#000000$t`[left][noline][noline][font=serif][u]          Nguyệt Trà`",
-      "pd_one_a": "#000000$c`[center][noline][font=serif]Ngày thứ nhất / 1`",
-      "pd_one_b": "#000000$c`[center][noline][font=serif]Ngày thứ nhất / 2`",
-      "pd_two": "#000000$c`[center][noline][font=serif]Ngày thứ hai`",
-      "pd_three": "#000000$c`[center][noline][font=serif]Ngày thứ ba`"
-    }
-  },
-  "scenario": {
-    "days": [
-      "[i]Ngày 1 | 21 tháng 10 (Thứ 5)",
-      "[i]Ngày 2 | 22 tháng 10 (Thứ 6)",
-      "[i]Ngày 3 | 23 tháng 10 (Thứ 7)",
-      "[i]Ngày 4 | 24 tháng 10 (Chủ nhật)",
-      "[i]Ngày 5 | 25 tháng 10 (Thứ 2)",
-      "[i]Ngày 6 | 26 tháng 10 (Thứ 3)",
-      "[i]Ngày 7 | 27 tháng 10 (Thứ 4)",
-      "[i]Ngày 8 | 28 tháng 10 (Thứ 5)",
-      "[i]Ngày 9 | 29 tháng 10 (Thứ 6)",
-      "[i]Ngày 10 | 30 tháng 10 (Thứ 7)",
-      "[i]Ngày 11 | 31 tháng 10 (Chủ nhật)",
-      "[i]Ngày 12 | 1 tháng 11 (Thứ 2)",
-      "[i]Ngày 13 | 2 tháng 11 (Thứ 3)"
-    ],
-    "routes": {
-      "aki": {
-        "03a": "[b][i]3 / Xung động phản chuyển III",
-        "03b": "[b][i]3 / Dấu môi tăm tối",
-        "04a": "[b][i]4 / Vết sẹo u tối I",
-        "05a": "[b][i]5 / Tĩnh mộng",
-        "06a": "[b][i]6 / Trầm mộng",
-        "07a": "[b][i]7 / Vết sẹo u tối II",
-        "08a": "[b][i]8 / Giấc mộng trưa",
-        "09a": "[b][i]9 / Quỷ hút máu",
-        "10a": "[b][i]10 / Đêm nhiệt đới",
-        "11a": "[b][i]11 / Kính viễn vọng",
-        "12a": "[b][i]12 / Một màn hạ màn",
-        "13a": "[b][i]Giấc ngủ trưa êm ấm",
-        "13b": "[b][i]Tiếng chim chích lau phương xa"
-      },
-      "ark": {
-        "01a": "[b][i]1 / Xung động phản chuyển I",
-        "02a": "[b][i]2 / Xung động phản chuyển II",
-        "03a": "[b][i]3 / Quái thú đen I",
-        "04a": "[b][i]4 / Quái thú đen II",
-        "05a": "[b][i]5 / Vết sẹo tội lỗi màu xanh",
-        "06a": "[b][i]6 / Đôi mắt nhìn thấu cái chết I",
-        "07a": "[b][i]7 / Đôi mắt nhìn thấu cái chết II",
-        "08a": "[b][i]8 / Chết.",
-        "09a": "[b][i]9 / Vầng trăng đỏ thẫm I",
-        "10a": "[b][i]10 / Vầng trăng đỏ thẫm II",
-        "11a": "[b][i]11 / Đêm hung sát",
-        "11b": "[b][i]Kem",
-        "12a": "[b][i]12 / Thế giới của Mặt Trăng",
-        "13a": "[b][i]Nguyệt Cơ",
-        "13b": "[b][i]Vầng trăng lúc bình minh"
-      },
-      "cel": {
-        "05a": "[b][i]5 / Tàn tích đỏ",
-        "06a": "[b][i]6 / Cánh cung trên bầu trời I",
-        "07a": "[b][i]7 / Cánh cung trên bầu trời II",
-        "08a": "[b][i]8 / (Chết).",
-        "09a": "[b][i]9 / Xác ve sầu",
-        "09b": "[b][i]9 / Huyễn Bệnh Nguyệt",
-        "10a": "[b][i]10 / Tàn tích đỏ II",
-        "11a": "[b][i]11 / Ảo ảnh",
-        "11b": "[b][i]11 / Chứng mất ngủ",
-        "12a": "[b][i]12 / Hòn đá bất tận",
-        "13a": "[b][i]Sắc xanh ban ngày",
-        "13b": "[b][i]Mặt trời."
-      },
-      "his": {
-        "04a": "[b][i]4 / Khu vườn nôi",
-        "05a": "[b][i]5 / Sát nhân quỷ I",
-        "06a": "[b][i]6 / Sát nhân quỷ II",
-        "07a": "[b][i]7 / Vết cào trong suốt",
-        "07b": "[b][i]7 / Sát nhân quý",
-        "08a": "[b][i]8 / 「Chết」.",
-        "09a": "[b][i]9 / Thể xác lưu ly I",
-        "10a": "[b][i]10 / Thể xác lưu ly II",
-        "11a": "[b][i]11 / Thể xác lưu ly III",
-        "12a": "[b][i]12 / Giấc mộng ban ngày",
-        "13a": "[b][i]13 / Kén tơ vàng",
-        "14a": "[b][i]Vầng trăng giữa trưa",
-        "14b": "[b][i]Giấc mơ dưới nắng"
-      },
-      "koha": {
-        "05a": "[b][i]5 / Cain I",
-        "06a": "[b][i]6 / Cain II",
-        "06b": "[b][i]VI / Tương Lai Thị, Tương Lai Tử",
-        "07a": "[b][i]7 / Ngã tư Phùng Ma I",
-        "08a": "[b][i]8 / Ngã tư Phùng Ma II",
-        "09a": "[b][i]9 / Giấy gấp",
-        "10a": "[b][i]10 / Lung Phát",
-        "11a": "[b][i]11 / Thất Dạ (Nanaya)",
-        "12a": "[b][i]GIẤC MƠ DƯỚI NẮNG"
-      },
-      "others": {
-        "pro": "[b][i]mở đầu",
-        "epi": "[i]vĩ thanh"
-      }
-    },
-    "scenes": {
-      "openning": "[b][i]Mở đầu - Vầng Trăng Pha Lê",
-      "eclipse": "[b][i]Vĩ thanh",
-      "ending": "[b][i]Danh đề"
-    },
-    "dead-end": "Kết thúc xấu",
-    "osiete": "Lớp học của Ciel-sensei"
-  },
-  "credits": [
-    {
-      "center": [
-        "[center][font=serif]Hoạch định / [left=15]Takeuchi Takashi",
-        "[center][font=serif][hide]Hoạch định / [/][left=15]Nasu Kinoko"
-      ]
-    },
-    {
-      "center": [
-        "",
-        "[right][font=serif]Nguyên tác / Kịch bản / Lập trình kịch bản /",
-        "[right][font=serif]Nasu Kinoko"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Trợ lý lập trình kịch bản / [hide]OKSG",
-        "[right][font=serif]OKSG"
-      ]
-    },
-    {
-      "center": [
-        "",
-        "[right][font=serif]Thiết kế nhân vật / Nguyên họa / CG /",
-        "[right][font=serif]Takeuchi Takashi"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Trợ lý CG / [hide]Fumicchi",
-        "[right][font=serif]Fumicchi"
-      ]
-    },
-    {
-      "center": [
-        "[center][font=serif]Nền cảnh / [left=15]",
-        "[center][font=serif][hide]Nền cảnh / [/][left=15]Kuki Mamoru",
-        "[center][font=serif][hide]Nền cảnh / [/][left=15]Takeuchi Takashi"
-      ]
-    },
-    {
-      "top": [
-        "[left][font=serif]Lập trình / Bối cảnh /",
-        "[center][font=serif]Seibei"
-      ]
-    },
-    {
-      "top": [
-        "[left][font=serif]Soạn nhạc / Phối khí / Hiệu ứng âm thanh",
-        "[center][font=serif]KEITA HAGA"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Cảm ơn đặc biệt / [left=8/]",
-        "[right][font=serif][left=8]Takahashi Naoki",
-        "[right][font=serif][left=8]B46"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Cảm ơn đặc biệt / [left=8/]",
-        "[right][font=serif][left=8]OKSG",
-        "[right][font=serif][left=8]SUBTLE",
-        "[right][font=serif][left=8]Kirihara Kojima",
-        "[right][font=serif][left=8]Hayashi Youko",
-        "[right][font=serif][size=80%](Xin phép lược danh xưng)"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Kiểm thử bản chơi / [left=3/][left=12]Uetsugi Hiroyoshi",
-        "[right][font=serif][left=12]EDF Sakata",
-        "[right][font=serif][left=12]K-1",
-        "[right][font=serif][left=12]Shiten",
-        "[right][font=serif][left=12]Derocchi",
-        "[right][font=serif][left=12]NOCKy"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Kiểm thử bản chơi / [left=3/][left=12][size=80%]B46",
-        "[right][font=serif][left=12]Mikage",
-        "[right][font=serif][left=12]Yamaguchi Tarou",
-        "[right][font=serif][left=12]Yamazaki Seiji[left=2/][size=80%](Xin phép lược danh xưng)",
-        "",
-        ""
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif]Kiểm thử bản chơi / [left=15]",
-        "[right][font=serif]ALL TYPE-MOON STAFF",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "center": "[center][font=serif]Đạo diễn trò chơi / [left=3/]Nasu Kinoko"
-    },
-    {
-      "center": "[center][font=serif]Tổng chỉ đạo sản xuất / [left=3/]Takeuchi Takashi"
-    },
-    {
-      "center": "[center][font=serif][left=5/]Sản xuất / [left=3/]TYPE-MOON"
-    },
-    {
-      "center": "[center][font=serif][left=5/]Bản dịch tiếng Việt / [left=3/]Lacia1803",
-      "delay": 4300
-    },
-    {
-      "center": "[center][font=serif]Cảm ơn bạn đã thưởng thức tác phẩm",
-      "delay": 4300
-    },
-    {
-      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON All right reserved.",
-      "delay": 21500,
-      "bg": "#ffffff"
-    }
-  ],
-  "plus_disc_scenario": {
-    "pd_alliance": "Đồng Minh Ảo Thị",
-    "pd_geccha": "Geccha",
-    "pd_geccha2": "Geccha 2",
-    "pd_experiment": "Phòng Thí Nghiệm Kiệt Tác Của Kinoko"
   }
 }
