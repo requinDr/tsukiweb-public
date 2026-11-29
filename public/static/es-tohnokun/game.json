@@ -475,8 +475,8 @@
       "pd_two": "#000000$c`[center][noline][font=serif]Segundo Día`",
       "pd_three": "#000000$c`[center][noline][font=serif]Tercer Día`"
     },
-    "src": {
-      "tachi/osiete": "./images/%0"
+    "dir": {
+      "tachi/osiete": "./"
     }
   },
   "scenario": {

@@ -195,11 +195,8 @@
       "pd_two": "#000",
       "pd_three": "#000"
     },
-    "thumb": {
-      "": "./jp/images_thumb/%0"
-    },
-    "src": {
-      "": "./jp/images/%0"
+    "dir": {
+      "": "./jp/"
     }
   },
   "audio": {
