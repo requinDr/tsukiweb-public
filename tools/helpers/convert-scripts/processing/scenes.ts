@@ -13,8 +13,10 @@ import { fixContexts } from '../utils/context.ts';
 import { processVarName, isSceneLabel } from './common.ts';
 import { processCondition } from '@tsukiweb/common/tools/convert-scripts/utils.ts';
 import { fullscripts, loadLangPreprocess, outputPathPrefix } from './fullscripts.ts';
+import { alignPageBreaks, getPageLayout, type PageLayout } from '@tsukiweb/common/tools/convert-scripts/page_alignment.ts';
 
 const outputDir = 'scenes'
+const referenceLang = 'jp'
 
 //#endregion ###################################################################
 //#region                             FIXES
@@ -426,6 +428,7 @@ function token_filter(token: Token) {
 function getBlockProps(
 		lang_block_fixes: Map<string, (block: Block)=>void>,
 		eroskip_pages: Map<string, ([number, number]|[number]|number)[]>,
+		pageLayouts: Map<string, PageLayout>, isReference: boolean,
 		label: string) {
 	if (!isSceneLabel(label)) {
 		return null // logic blocks handled in separate script
@@ -441,6 +444,10 @@ function getBlockProps(
 		block_fixes.push(blockFixes.get(label)!)
 	if (lang_block_fixes.has(label))
 		block_fixes.push(lang_block_fixes.get(label)!)
+	if (isReference)
+		block_fixes.push(block => { pageLayouts.set(label, getPageLayout(block)) })
+	else if (pageLayouts.has(label))
+		block_fixes.push(alignPageBreaks.bind(undefined, pageLayouts.get(label)!))
 	if (eroskip_pages.has(label))
 		block_fixes.push(eroskip_fixes.bind(undefined, eroskip_pages.get(label)!))
 	
@@ -461,7 +468,8 @@ function getFileName(label: string) {
 
 function processSingleScript(folder: string, filename: string,
 		outputDir: string|null,
-		blocksTree: Map<string, {parents: string[], children: string[], endContext: object|null}>) {
+		blocksTree: Map<string, {parents: string[], children: string[], endContext: object|null}>,
+		pageLayouts: Map<string, PageLayout>) {
 	const fullscriptPath = path.join(outputPathPrefix, folder, 'sources', filename)
 
 	if (!fs.existsSync(fullscriptPath)) {
@@ -476,7 +484,8 @@ function processSingleScript(folder: string, filename: string,
 	
 	const blocks = splitBlocks(tokens, getBlockProps.bind(undefined,
 		new Map(Object.entries(block_fixes)),
-		new Map(Object.entries(eroskip_pages))
+		new Map(Object.entries(eroskip_pages)),
+		pageLayouts, folder == referenceLang
 	))
 	interScenesFixes(blocks)
 	fixContexts(blocksTree, blocks, cmdToProps, propsToCmds)
@@ -517,11 +526,14 @@ export function main() {
 	//2. Extract scenes, fix start contexts
 	const totalScripts = fullscripts.length
 	let processedCount = 0
-	for (const [folder, filename] of fullscripts) {
+	const pageLayouts = new Map<string, PageLayout>()
+	const scripts = fullscripts.toSorted(([a], [b]) =>
+		+(b == referenceLang) - +(a == referenceLang))
+	for (const [folder, filename] of scripts) {
 		processedCount++
 		logger.progress(`Processing fullscripts: ${processedCount}/${totalScripts} (${filename})`)
 		try {
-			processSingleScript(folder, filename, outputDir, tree)
+			processSingleScript(folder, filename, outputDir, tree, pageLayouts)
 		} catch (e) {
 			logger.error(`Error processing ${filename}: ${(e as Error).message}`)
 		}

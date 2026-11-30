@@ -111771,8 +111771,8 @@ br
 ` Intentando hacer al dolor lo más breve posible, me lanzo hacia adelante.@
 `"¡----------!"@
 ` Su cuerpo se agita.@
-` El trasero de Akiha retrocede sobre el futon en un inútil intento de escapar del dolor.
-\
+` El trasero de Akiha retrocede sobre el futon en un inútil intento de escapar del dolor
+
 ; 秋葉 : H : 正常位02<上シャッター(速)>
 bg "image\event\aki_h05.jpg",%type_crossfade_fst
 
