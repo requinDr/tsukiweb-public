@@ -13,6 +13,7 @@ import { updateGameJsonWithChoices } from '../utils/choices_extractor.ts';
 import { isLogicLabel, processVarName } from './common.ts';
 import { processCondition } from '@tsukiweb/common/tools/convert-scripts/utils.ts';
 import { fullscripts, loadLangPreprocess, outputPathPrefix } from './fullscripts.ts';
+import { rawFixHelpers } from '@tsukiweb/common/tools/convert-scripts/raw_fixes.ts';
 
 const LOGIC_FILE = "logic"
 const GEN_CHOICES_JSON = true
@@ -493,7 +494,7 @@ function processSingleScript(folder: string, filename: string): [string, Record<
 	}
 
 	let txt = fs.readFileSync(fullscriptPath, 'utf-8')
-	txt = loadLangPreprocess(folder).th_raw_fixes?.(txt) || txt
+	txt = loadLangPreprocess(folder).fullscript_fixes?.(txt, rawFixHelpers) || txt
 	const tokens = parseScript(txt)
 	
 	const blocks = splitBlocks(tokens, getBlockProps)

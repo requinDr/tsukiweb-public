@@ -1,34 +1,34 @@
-
 /**
- * Make changes to the raw script of Tsukihime, before the conversion.
+ * Make changes to the raw fullscript, before the conversion.
  * @param {string} text complete script text
+ * @param helpers `replaceOnce(text, search, replacement)`: same as
+ * `text.replace`, but throws when the searched text is missing
  * @returns {string|null} the changed script, or null if no change was made
  */
-function th_raw_fixes(text) {
-    return null;
+export function fullscript_fixes(text, helpers) {
+    return null
 }
 
 /**
- * Make changes on blocks (both for Tsukihime and Plus-Disc) that are easier to
- * do here than on the raw text. The chages are performed after
- * all automatic fixes. Commands can be inserted as text, they will be
- * converted to tokens afterwards.
- * @type {Record<string, (tokens: Block)=>void>}
+ * Make changes on blocks (of both games) that are easier to do here than
+ * on the raw text. The changes are performed after all automatic fixes.
+ * Commands can be inserted as text, they will be converted to tokens afterwards.
+ * @type {Record<string, (block: Block)=>void>}
  */
-const block_fixes = {
-    //scene: (tokens)=> { //token changes.}
+export const block_fixes = {
+    //scene: (block)=> { /* block changes */ }
 }
 
 /**
  * List the start and end pages at which eroskips must be placed in each scenes.
  * `eroskip {end-start}` is inserted right after the {start}th page break.
- * If the end page is ommited (only allowed for the last entry of the scene),
+ * If the end page is omitted (only allowed for the last entry of the scene),
  * the end will be placed after the last page at the end of the scene.
  * @type {Record<string,
  *  [number] | [number, number] | [...[number, number][], [number]|[number, number]]>
  * }
  */
-const eroskip_pages = {
+export const eroskip_pages = {
     s118: [11], // from page 11 to the end
     s119: [22],
     s120: [36],
@@ -47,11 +47,5 @@ const eroskip_pages = {
     s409: [[117, 243]],
     s425: [[36, 175]],
     s504: [[18, 180]],
-    s505: [[18, 180]],
-}
-
-export {
-    th_raw_fixes,
-    block_fixes,
-    eroskip_pages,
+    s505: [[18, 180]]
 }

@@ -13,6 +13,7 @@ import { fixContexts } from '../utils/context.ts';
 import { processVarName, isSceneLabel } from './common.ts';
 import { processCondition } from '@tsukiweb/common/tools/convert-scripts/utils.ts';
 import { fullscripts, loadLangPreprocess, outputPathPrefix } from './fullscripts.ts';
+import { rawFixHelpers } from '@tsukiweb/common/tools/convert-scripts/raw_fixes.ts';
 import { alignPageBreaks, getPageLayout, type PageLayout } from '@tsukiweb/common/tools/convert-scripts/page_alignment.ts';
 
 const outputDir = 'scenes'
@@ -477,9 +478,9 @@ function processSingleScript(folder: string, filename: string,
 		return null
 	}
 
-	const { th_raw_fixes, eroskip_pages = {}, block_fixes = {} } = loadLangPreprocess(folder)
+	const { fullscript_fixes, eroskip_pages = {}, block_fixes = {} } = loadLangPreprocess(folder)
 	let txt = fs.readFileSync(fullscriptPath, 'utf-8')
-	txt = th_raw_fixes?.(txt) || txt
+	txt = fullscript_fixes?.(txt, rawFixHelpers) || txt
 	const tokens = parseScript(txt)
 	
 	const blocks = splitBlocks(tokens, getBlockProps.bind(undefined,
