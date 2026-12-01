@@ -9,6 +9,7 @@ import { parseScript } from '@tsukiweb/common/tools/convert-scripts/parsers/kagS
 import { Block, CommandToken, KagCommandToken, LabelToken, StrReader, TextToken, Token } from '@tsukiweb/common/tools/convert-scripts/parsers/utils.ts'
 import { logger } from '@tsukiweb/common/tools/utils/logger.ts';
 import { fixBlock, generateScenes, writeScenes } from './utils/nscriptr_convert.ts';
+import { loadLangPreprocess } from './processing/fullscripts.ts';
 
 
 const outputPathPrefix = '../../../public/static/'
@@ -510,7 +511,8 @@ export function main() {
     if (!fs.existsSync(output_dir)) {
       fs.mkdirSync(output_dir, { recursive: true })
     }
-    
+    const { block_fixes: langBlockFixes = {} } = loadLangPreprocess(folder)
+
     for (const [file, ks] of Object.entries(files)) {
       processedCount++
       logger.progress(`Processing Plus-Disc scripts: (${processedCount}/${totalScripts}) ${folder}`)
@@ -530,6 +532,7 @@ export function main() {
           if (first instanceof CommandToken && first.cmd == '\\')
             block.delete(0)
           fixes.get(file)?.(block)
+          langBlockFixes[file]?.(block)
         }]})
         const fileContents = generateScenes(new Map([[file, block]]), ()=> (file))
         writeScenes(output_dir, fileContents)
