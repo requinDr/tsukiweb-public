@@ -21,15 +21,24 @@ type Props = {
 	script: ScriptPlayer
 	history: History
 	layers: InGameLayersHandler
+	onActiveChange?: (active: boolean) => void
 }
 
 type SkipMode = 'viewed' | 'hscene'
 
-const SkipLayer = ({script, history, layers}: Props) => {
+const SkipLayer = ({script, history, layers, onActiveChange}: Props) => {
 	const strings = useStrings()
 	const [scene, setScene] = useState<SceneName|undefined>(undefined)
 	const [mode, setMode] = useState<SkipMode>('viewed')
 	const onFinish = useRef<((skipped: boolean)=>void)>(undefined)
+
+	useEffect(() => {
+		onActiveChange?.(scene !== undefined)
+	}, [scene, onActiveChange])
+
+	useEffect(() => () => {
+		onActiveChange?.(false)
+	}, [onActiveChange])
 
 	useEffect(()=> {
 		let firstBlock = true

@@ -1,4 +1,5 @@
 import { useEffect } from "react"
+import { useObserver } from "@tsukiweb/common/utils/Observer"
 import { ScriptPlayer } from "engine/ScriptPlayer"
 import { history } from 'engine/history';
 import { audio, commands } from "engine/audio";
@@ -22,6 +23,10 @@ type ReplayNavigationState = {
 
 export const useScriptManager = ({script, history, layers, actionsHandler}: ScriptManager) => {
 	useAutoPlayWakeLock(script)
+	useObserver(screen => {
+		if (screen !== SCREEN.WINDOW)
+			history.script?.stop()
+	}, displayMode, "screen", {skipFirst: true})
 
 	useEffect(()=> {
 		if (history.empty) displayMode.screen = SCREEN.TITLE
@@ -51,8 +56,16 @@ export const useScriptManager = ({script, history, layers, actionsHandler}: Scri
 		if (!script.currentBlock) script.start()
 		
 		const {track, looped_se} = script.audio
-		track && track.length > 0 ? audio.playTrack(track) : audio.stopTrack()
-		looped_se && looped_se.length > 0 ? audio.playWave(looped_se, true) : audio.stopWave()
+		;(track && track.length > 0 ? audio.playTrack(track) : audio.stopTrack()).catch((err) => {
+			console.error(err)
+		})
+		if (looped_se && looped_se.length > 0) {
+			audio.playWave(looped_se, true).catch((err) => {
+				console.error(err)
+			})
+		} else {
+			audio.stopWave()
+		}
 		
 		window.script = script
 

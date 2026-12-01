@@ -6,7 +6,7 @@ import { InGameLayersHandler } from "@tsukiweb/common/utils/InGameLayersHandler"
 import actions, { ShowLayers, UserActionsHandler } from "features/game/utils/window-actions"
 
 type UseGameInputs = {
-	rootRef: RefObject<null>
+	rootRef: RefObject<HTMLDivElement | null>
 	layers: InGameLayersHandler
 	actionsHandler: UserActionsHandler
 	show: ShowLayers

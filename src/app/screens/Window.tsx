@@ -1,19 +1,20 @@
-import { Fragment, useCallback, useRef, useMemo, useSyncExternalStore } from 'react';
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import * as m from "motion/react-m"
 import '@features/game/styles/game.scss';
 import { HiMenu } from 'react-icons/hi';
 import { useDefaultNavBack, useResettable } from '@tsukiweb/common/hooks';
 import { ScriptPlayer } from 'engine/ScriptPlayer';
+import type { PreparedScene } from 'engine/script-loader';
 import { history } from 'engine/history';
 import { isPDScene } from 'engine/utils';
-import actions, { ShowLayers } from 'features/game/utils/window-actions';
+import actions, { onAutoPlayStop, ShowLayers } from 'features/game/utils/window-actions';
 import { settings } from 'engine/settings';
-import { useObserver } from '@tsukiweb/common/utils/Observer';
 import { RatioContainer } from '@tsukiweb/common/ui-core';
 import MenuLayer from 'features/game/components/layers/MenuLayer';
 import SavesLayer from 'features/game/components/layers/SavesLayer';
 import SkipLayer from 'features/game/components/layers/SkipLayer';
 import { useGameInputs } from 'features/game/hooks/useGameInputs';
+import { useQuickLanguageSwitch } from 'features/game/hooks/useQuickLanguageSwitch';
 import { useScriptManager } from 'features/game/hooks/useScriptManager';
 import GraphicsLayer from 'features/game/components/layers/GraphicsLayer';
 import ChoicesLayer from 'features/game/components/layers/ChoicesLayer';
@@ -24,21 +25,40 @@ import { SCREEN, displayMode } from 'app/utils/display';
 import { useScreenAutoNavigate } from 'app/hooks';
 import { InGameLayersHandler } from "@tsukiweb/common/utils/InGameLayersHandler";
 
+let scriptInstanceCounter = 0
 
 const Window = () => {
 	useScreenAutoNavigate(SCREEN.WINDOW)
+	const rootRef = useRef<HTMLDivElement>(null)
 	useDefaultNavBack(()=>actionsHandler.back())
-	const rootRef = useRef(null)
+	const [skipPromptActive, setSkipPromptActive] = useState(false)
+	const preparedScene = useRef<PreparedScene>(undefined)
 
-	const [script, remountScript] = useResettable(()=> {
-		const s = new ScriptPlayer(history)
+	const [scriptState, resetScript] = useResettable(()=> {
+		const s = new ScriptPlayer(history, preparedScene.current)
+		preparedScene.current = undefined
 		s.addEventListener('finish', (complete) => {
 			if (complete) displayMode.screen = SCREEN.TITLE
 		})
 		if (s.graphics.bgAlign)
 			displayMode.bgAlignment = s.graphics.bgAlign
-		return s
+		return { script: s, key: ++scriptInstanceCounter }
 	})
+	const script = scriptState.script
+	const scriptRef = useRef(script)
+	scriptRef.current = script
+	const resetScriptRef = useRef(resetScript)
+	resetScriptRef.current = resetScript
+
+	const remountScript = useCallback((scene?: PreparedScene) => {
+		const prev = scriptRef.current
+		if (prev) {
+			prev.removeEventListener('autoPlayStop', onAutoPlayStop)
+			prev.stop()
+		}
+		preparedScene.current = scene
+		resetScriptRef.current()
+	}, [])
 
 	const [layers] = useResettable(()=> new InGameLayersHandler({
 		backgroundMenu: 'remove'
@@ -48,7 +68,21 @@ const Window = () => {
 		new actions.UserActionsHandler(script, layers, remountScript)
 	)
 
-	useObserver(remountScript, settings, 'language', { skipFirst: true })
+	const {
+		triggerQuickSwitch,
+		isSwitching,
+		menuQuickSwitchDisabled,
+	} = useQuickLanguageSwitch({
+		rootRef,
+		script,
+		layers,
+		remountScript,
+		skipPromptActive,
+	})
+
+	useEffect(() => {
+		actionsHandler.setQuickSwitchHandler(triggerQuickSwitch)
+	}, [actionsHandler, triggerQuickSwitch])
 
 	const show: ShowLayers = useMemo(() => {
 		const isPd = isPDScene(script.currentLabel ?? "")
@@ -83,7 +117,7 @@ const Window = () => {
 			animate={{opacity: 1}}
 			exit={{opacity: 0}}
 			transition={{duration: 0.3}}>
-			<Fragment key={script.uid}>
+			<Fragment key={scriptState.key}>
 				<RatioContainer obj={settings} onClick={()=> actionsHandler.next()}>
 					<GraphicsLayer script={script} />
 					<TextLayer
@@ -100,7 +134,12 @@ const Window = () => {
 						navigable={topLayer == 'text'}
 					/>
 				}
-				<SkipLayer script={script} history={history} layers={layers}/>
+				<SkipLayer
+					script={script}
+					history={history}
+					layers={layers}
+					onActiveChange={setSkipPromptActive}
+				/>
 
 				<HistoryLayer
 					display={layers.history || layers.flowchart}
@@ -138,6 +177,9 @@ const Window = () => {
 				layers={layers}
 				qLoad={actionsHandler.quickLoad.bind(actionsHandler)}
 				qSave={actionsHandler.quickSave.bind(actionsHandler)}
+				quickSwitchLanguage={() => actionsHandler.quickSwitchLanguage("menu")}
+				quickSwitchDisabled={menuQuickSwitchDisabled}
+				quickSwitchBusy={isSwitching}
 			/>
 		</m.div>
 	)

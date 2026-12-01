@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react"
-import { MdCopyAll, MdFastForward, MdFullscreen, MdFullscreenExit, MdOutlineVolumeOff, MdOutlineVolumeUp, MdPlayArrow } from "react-icons/md"
+import { MdCopyAll, MdFastForward, MdFullscreen, MdFullscreenExit, MdOutlineVolumeOff, MdOutlineVolumeUp, MdPlayArrow, MdTranslate } from "react-icons/md"
 import { toast } from "react-toastify"
 import { useObserved } from "@tsukiweb/common/utils/Observer"
 import { fullscreen } from "@tsukiweb/common/utils/utils"
@@ -50,8 +50,11 @@ type Props = {
 	layers: InGameLayersHandler
 	qSave: VoidFunction
 	qLoad: VoidFunction
+	quickSwitchLanguage: VoidFunction
+	quickSwitchDisabled?: boolean
+	quickSwitchBusy?: boolean
 }
-const MenuLayer = ({display, script, show, layers, qSave, qLoad}: Props) => {
+const MenuLayer = ({display, script, show, layers, qSave, qLoad, quickSwitchLanguage, quickSwitchDisabled, quickSwitchBusy}: Props) => {
 	const strings = useStrings()
 	const menuRef = useRef<HTMLDivElement>(null)
 	const actionsRef = useRef<HTMLDivElement>(null)
@@ -141,7 +144,10 @@ const MenuLayer = ({display, script, show, layers, qSave, qLoad}: Props) => {
 
 			<FixedFooterOrnaments className="footer" ref={actionsRef}>
 				<ActionsButtons script={script} show={show}
-					close={closeMenu} qSave={qSave} qLoad={qLoad}/>
+					close={closeMenu} qSave={qSave} qLoad={qLoad}
+					quickSwitchLanguage={quickSwitchLanguage}
+					quickSwitchDisabled={quickSwitchDisabled}
+					quickSwitchBusy={quickSwitchBusy}/>
 			</FixedFooterOrnaments>
 		</AnimatedHideActivityDiv>
 	)
@@ -160,8 +166,11 @@ type ActionsButtonsProps = {
 	close: VoidFunction
 	qSave: VoidFunction
 	qLoad: VoidFunction
+	quickSwitchLanguage: VoidFunction
+	quickSwitchDisabled?: boolean
+	quickSwitchBusy?: boolean
 }
-const ActionsButtons = ({script, show, close, qSave, qLoad}: ActionsButtonsProps) => {
+const ActionsButtons = ({script, show, close, qSave, qLoad, quickSwitchLanguage, quickSwitchDisabled, quickSwitchBusy}: ActionsButtonsProps) => {
 	const strings = useStrings()
 	const [mute] = useObserved(settings.volume, 'master', (vol)=>vol<0)
 	const isFullscreen = useIsFullscreen()
@@ -248,6 +257,13 @@ const ActionsButtons = ({script, show, close, qSave, qLoad}: ActionsButtonsProps
 				}
 			</Button>
 			}
+			<Button {...ACTION_PROPS} onClick={quickSwitchLanguage}
+				disabled={quickSwitchDisabled}
+				aria-busy={quickSwitchBusy || undefined}
+				title={strings.menu["quick-lang"]}
+				aria-label={strings.menu["quick-lang"]}>
+				<MdTranslate aria-hidden />
+			</Button>
 			{show?.copyScene &&
 			<Button {...ACTION_PROPS} onClick={copySceneToClipboard}
 				className="fullwidth copy-scene" title={script.currentLabel ?? ""}

@@ -113,4 +113,23 @@
 			}
 		}
 	}
+
+	@media (max-width: 600px) {
+		display: grid;
+		grid-template: minmax(0, 1fr) auto / 100%;
+		.menu-container {
+			min-height: 0;
+			justify-self: end;
+			menu { grid-template-rows: 1fr auto 1fr; }
+			.layer-btns { row-gap: min(2vh, 1em); }
+		}
+		.footer {
+			position: relative;
+			.action-btns {
+				display: grid;
+				grid-template-columns: repeat(4, minmax(0, 1fr));
+			}
+			button { min-height: 44px; letter-spacing: normal; }
+		}
+	}
 }

@@ -74,6 +74,8 @@ export const inGameControls: Record<string, EventFilter[]> = {
         {type: 'keydown', key: "L"          , repeat: false}],
     "config":  [
         {type: 'keydown', key: "C"          , repeat: false}],
+    "quick_lang": [
+        {type: 'keydown', key: "T"          , repeat: false, ctrlKey: false, altKey: false, metaKey: false, isComposing: false}],
 }
 
 export const menuKeyMap: Record<string, EventFilter[]> = {

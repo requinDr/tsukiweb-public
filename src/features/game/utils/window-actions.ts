@@ -11,6 +11,7 @@ import { inGameControls, inGameGestures } from "features/game/utils/keybind";
 import { QUICK_SAVE_ID, savesManager } from "engine/savestates";
 import { settings } from "engine/settings";
 import { EventActions, EventFilter } from "@tsukiweb/common/input/eventActions";
+import type { QuickSwitchSource } from "features/game/hooks/useQuickLanguageSwitch";
 
 function noFocus() {
 	return document.activeElement == null
@@ -94,6 +95,11 @@ function createKeyMap(layers: InGameLayersHandler, show: ShowLayers) {
 		"q_save":   condition(()=> show.qSave && noMenu(), inGameControls['q_save']),
 		"q_load":   condition(()=> show.qLoad && noMenu(), inGameControls['q_load']),
 		"config":   condition(()=> show.config && noMenu(), inGameControls['config']),
+		"quick_lang": inGameControls['quick_lang'].map(f => ({
+			[EventActions.IF]: (_action: string, evt: KeyboardEvent) =>
+				onText() && !evt.isComposing && evt.keyCode !== 229,
+			...f,
+		})),
 	}
 }
 
@@ -115,6 +121,7 @@ export class UserActionsHandler {
 	private _script: ScriptPlayer|null
 	private _layers: InGameLayersHandler
 	private _remountScript: VoidFunction
+	private _quickSwitchLanguage?: (source: QuickSwitchSource) => boolean
 
 	constructor(script: ScriptPlayer|null, layers: InGameLayersHandler,
 			remountScript: VoidFunction) {
@@ -124,6 +131,12 @@ export class UserActionsHandler {
 	}
 	onScriptChange(script: ScriptPlayer|null) {
 		this._script = script
+	}
+	setQuickSwitchHandler(handler: (source: QuickSwitchSource) => boolean) {
+		this._quickSwitchLanguage = handler
+	}
+	quickSwitchLanguage(source: QuickSwitchSource = "menu"): boolean {
+		return this._quickSwitchLanguage?.(source) ?? false
 	}
 
 	next() {
@@ -200,6 +213,7 @@ export class UserActionsHandler {
 			case "load"     : layers.load     = !layers.load; break
 			case "save"     : layers.save     = !layers.save; break
 			case "config"   : layers.config   = !layers.config; break
+			case "quick_lang": return this.quickSwitchLanguage("key")
 			case "bg_move"  : moveBg(args[0]); break
 			default :
 				console.error(`Unimplemented action ${action}`)
