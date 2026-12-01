@@ -1,87 +1,12 @@
-import { JSONObject, NoMethods, PartialJSON } from "@tsukiweb/common/types"
-import { Settings as SettingsBase } from "@tsukiweb/common/utils/settings"
+import { NoMethods, PartialJSON } from "@tsukiweb/common/types"
 import { textFileUserDownload, requestJSONs, twoDigits } from "@tsukiweb/common/utils/utils"
 import { savesManager, SaveState } from "./savestates"
 import { toast } from "react-toastify"
-import { strings, TrackSourceId } from "translation/lang"
+import { strings } from "translation/lang"
 import { APP_VERSION, FULLSAVE_EXT } from "app/utils/constants"
+import { restoreSymbol, Settings } from "./settings-model"
 
-const restoreSymbol = Symbol("restore")
-
-class Settings extends SettingsBase {
-  
-  language: string = "default"
-
-  trackSource: TrackSourceId = 'tsukibako'
-  titleMusic: string = '"*8"'
-  
-  eventImages: Array<string> = new Array()
-
-  override getDiff() {
-    const diff = super.getDiff()
-    diff.language = this.language // force language to be stored
-    return diff
-  }
-  
-  /**
-   * Allow {@link importGameData} to use the `restore` method
-   */
-  [restoreSymbol](obj: JSONObject) {
-    this.restore(obj)
-  }
-  protected override restore(diff: JSONObject | PartialJSON): void {
-    // change replaced scenes in completed scenes list
-    const completedScenes = ((diff as Partial<Settings>).completedScenes ?? [])
-    const redirectedScenes = {
-      's23' : null , 's24' : null  , 's47' : 's46' ,
-      's58' : 's57', 's59' : 's57' , 's60' : 's62' ,
-      's61' : 's63', 's203': 's48' , 's342': 's341',
-      's503': 's52', 's538': 's537', 's542': 's539',
-    }
-    for (const [label, replace] of Object.entries(redirectedScenes)) {
-      const i = completedScenes.indexOf(label)
-      if (i >= 0) {
-        completedScenes.splice(i, 1)
-        if (replace)
-          completedScenes.push(replace)
-      }
-    }
-
-    // update merged images in eventImages (2026-02-26)
-    const mergedImages: Record<string, string> = {
-      "event/cel_e06a": "event/cel_e06",
-      "event/cel_e06b": "event/cel_e06",
-      "event/koha_h06a": "event/koha_h06",
-      "event/koha_h06b": "event/koha_h06",
-    }
-    const eventImages = (diff as Partial<Settings>).eventImages
-    if (eventImages) {
-      for (let i = 0; i < eventImages.length; i++) {
-        if (mergedImages[eventImages[i]]) {
-          eventImages[i] = mergedImages[eventImages[i]]
-        }
-      }
-      // remove duplicates that may have been created by the merge
-      (diff as Partial<Settings>).eventImages = [...new Set(eventImages)]
-    }
-
-    if ('blurThumbnails' in diff) {
-      this.eroBlur = !!diff.blurThumbnails
-    }
-    if ('warnHScenes' in diff) {
-      this.eroSkip = diff.warnHScenes ? 'ask' : 'no';
-    }
-
-    super.restore(diff)
-  }
-  
-  constructor() {
-    super("settings", false)
-    if (this.constructor == Settings)
-      this.init()
-  }
-}
-
+export { Settings }
 export const settings = new Settings()
 
 

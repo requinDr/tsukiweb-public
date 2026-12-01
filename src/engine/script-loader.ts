@@ -3,21 +3,32 @@ import { APP_VERSION } from "../app/utils/constants";
 import { waitLanguageLoad } from "../translation/lang"
 import { credits, scenesDir } from "translation/assets";
 import { ASSETS_PATH } from "@tsukiweb/common/constants";
+import { assetPath } from "@tsukiweb/common/utils/images";
+import { buildSceneUrl, parseValidatedSceneText } from "translation/quickLanguage";
 import { isScene } from "./utils";
+
+export type PreparedScene = { label: LabelName, lines: string[] }
+
+async function readSceneFile(path: string, signal?: AbortSignal) {
+	const response = await fetch(path, {signal})
+	if (!response.ok)
+		throw Error(`Cannot load file ${path}`)
+	return parseValidatedSceneText(await response.text(), response.headers.get("content-type"), path)
+}
+
+export async function preflightTargetScene(directory: string, label: LabelName, signal: AbortSignal): Promise<PreparedScene | undefined> {
+	if (!isScene(label) || label === "ending")
+		return
+	return {label, lines: await readSceneFile(buildSceneUrl(assetPath(directory), label, APP_VERSION), signal)}
+}
 
 async function fetchScene(sceneId: string): Promise<string[]> {
 	await waitLanguageLoad()
-	if (/^s\d+a?$/.test(sceneId))
-		sceneId = `s${sceneId.substring(1).padStart(3, '0')}`;
-	else if (sceneId == "ending") {
+	if (sceneId == "ending") {
 		return creditsScript(true)
 	}
 
-	const path = `${scenesDir()}/${sceneId}.txt?v=${APP_VERSION}`
-	const response = await fetch(path).catch(() => null)
-	if (!response?.ok)
-		throw Error(`Cannot load file ${path}`)
-	return (await response.text()).trim().split(/\r?\n/)
+	return readSceneFile(buildSceneUrl(scenesDir(), sceneId, APP_VERSION))
 }
 
 let cachedLogicScript: string | null = null

@@ -4,16 +4,20 @@ import { getLocale, useStrings } from "../../translation/lang";
 import AppEffects from "app/components/AppEffects";
 import { Slide, ToastContainer } from "react-toastify";
 import { CommonProvider } from "@tsukiweb/common/context";
-import { imageSrc } from "translation/assets";
+import { assets, imageSrc } from "translation/assets";
 import { useObserved, useObserver } from "@tsukiweb/common/utils/Observer";
 import { settings } from "engine/settings";
 import cg from "features/gallery/utils/gallery";
 import { BADGES_DEFINES } from "features/flowchart/components/badges";
 
 const LocaleSetter = () => {
-	useObserver(() => {
-		document.documentElement.setAttribute('lang', getLocale())
-	}, settings, 'language')
+	const strings = useStrings()
+	useObserver(id => {
+		if (id) {
+			document.documentElement.lang = getLocale()
+			assets.clear()
+		}
+	}, strings, 'id')
 
 	return null
 }

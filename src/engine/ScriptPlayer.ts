@@ -9,7 +9,7 @@ import { deepAssign, TSForceType } from "@tsukiweb/common/utils/utils"
 import { CommandRecord, NumVarName, VarName, VarType } from "@tsukiweb/common/script/types"
 import { History } from "./history"
 import { extractInstructions } from "@tsukiweb/common/script/utils"
-import { creditsScript, fetchBlockLines } from "./script-loader"
+import { creditsScript, fetchBlockLines, type PreparedScene } from "./script-loader"
 
 //#endregion ###################################################################
 //#region                             TYPES
@@ -149,7 +149,7 @@ export class ScriptPlayer extends ScriptPlayerBase<LabelName, CharId, PageBaseCo
 //#region                          CONSTRUCTOR
 //##############################################################################
 
-    constructor(history: History) {
+    constructor(history: History, private preparedScene?: PreparedScene) {
         const initContext = history.empty ? {
             ...ScriptPlayer.defaultBlockContext(),
             ...ScriptPlayer.defaultPageContext()
@@ -175,8 +175,18 @@ export class ScriptPlayer extends ScriptPlayerBase<LabelName, CharId, PageBaseCo
             return true
         if (line.startsWith('phase')) {
             // avoid counting 2 pages for conditional phases which have 2 'phase'
-            if (!sceneLines[index+1].startsWith('skip'))
+            if (!sceneLines[index+1]?.startsWith('skip'))
                 return true
+        }
+        return false
+    }
+
+    hasPage({label, lines}: PreparedScene, pageIndex: number): boolean {
+        for (const [index, line] of lines.entries()) {
+            if (pageIndex === 0)
+                return true
+            if (this.isLinePageBreak(line, index, lines, label))
+                pageIndex--
         }
         return false
     }
@@ -214,6 +224,10 @@ export class ScriptPlayer extends ScriptPlayerBase<LabelName, CharId, PageBaseCo
     }
 
     override fetchLines(label: LabelName): Promise<string[]> {
+        const prepared = this.preparedScene
+        this.preparedScene = undefined
+        if (prepared?.label === label)
+            return Promise.resolve(prepared.lines)
         return fetchBlockLines(label)
     }
     
