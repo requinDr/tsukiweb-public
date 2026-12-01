@@ -285,6 +285,87 @@
 		}
 	}
 
+	.quick-lang-cycle {
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+		gap: 8px;
+		max-width: 420px;
+
+		.quick-lang-list {
+			display: flex;
+			flex-direction: column;
+			gap: 4px;
+			max-height: 15rem;
+			overflow-y: auto;
+			padding: 2px;
+		}
+
+		.quick-lang-row {
+			display: flex;
+			align-items: center;
+			gap: 4px;
+
+			.cycle-toggle {
+				flex: 1;
+				min-height: 2.2rem;
+				justify-content: flex-start;
+				gap: .5em;
+				padding: .35em .75em;
+				text-align: left;
+			}
+
+			.check-icon {
+				flex: none;
+				font-size: 1.2em;
+			}
+
+			.cycle-order {
+				flex: none;
+				min-width: 1.3em;
+				text-align: center;
+				font-size: .85em;
+				font-weight: 600;
+				color: var(--theme-cyan);
+			}
+
+			.cycle-label {
+				overflow: hidden;
+				text-overflow: ellipsis;
+				white-space: nowrap;
+			}
+
+			.cycle-order-btns {
+				display: flex;
+				gap: 4px;
+				flex: none;
+			}
+
+			.cycle-move {
+				min-width: 2.2rem;
+				min-height: 2.2rem;
+				padding: 0;
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+
+				&:disabled {
+					opacity: 0.35;
+					pointer-events: none;
+				}
+			}
+		}
+
+		.quick-lang-actions {
+			display: flex;
+			justify-content: flex-start;
+		}
+
+		.cycle-reset-btn {
+			font-size: .9em;
+		}
+	}
+
 	.config-reset {
 		margin-top: 1em;
 		display: flex;

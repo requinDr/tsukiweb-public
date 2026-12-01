@@ -6,6 +6,7 @@ import { useConfig } from "@tsukiweb/common/hooks/useConfig";
 import { getLocale, languages, strings, useStrings } from "translation/lang";
 import { ConfigButtons, ConfigItem, ConfigRange, ResetButton } from "../ConfigControls";
 import ModalLanguageSelection from "../ModalLanguageSelection";
+import QuickLanguageCycleConfig from "../QuickLanguageCycleConfig";
 import { useMemo, useState } from "react";
 import { settings } from "engine/settings";
 import { BBTypeWriter } from "@tsukiweb/common/utils/Bbcode";
@@ -55,6 +56,10 @@ const ConfigGameTab = () => {
 					{languages?.[settings.language]?.["display-name"]} +{Object.keys(languages).length - 1}
 				</Button>
 				<ModalLanguageSelection show={showLanguage} setShow={setShowLanguage} />
+			</ConfigItem>
+
+			<ConfigItem label={strings.config["language-cycle"]}>
+				<QuickLanguageCycleConfig />
 			</ConfigItem>
 
 			<ConfigItem label={strings.config.fullscreen}>
