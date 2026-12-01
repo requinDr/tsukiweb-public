@@ -1,42 +1,41 @@
 {
   "translation": {
     "name": "月姬野人汉化组 & Hawkwin & SHIROU神父 & Berunkasuteru",
-    "desc": "《月姬》简体中文校订版 V0.99，发布日期：2026/11/22。以 Hawkwin 的汉化补丁最终版 v0.97（2026/4/19）为底本，保留原译骨架，对照日文原文全文校订。校订规范与关键取舍由人工确定，借助脚本与 LLM 查错、提供润色建议和交叉复核，并经人工抽查。Hawkwin 在 SHIROU神父个人汉化补丁 v1.6（https://vndb.org/r71804）的基础上重新校对和翻译了大部分文本，恢复了部分月姬野人汉化组的原有译文，并删除了 SHIROU神父添加的括号注释。 [url='https://github.com/requinDr/tsukiweb-public/issues/142']报错反馈[/url]",
+    "desc": "《月姬》简体中文校订版 V0.99，发布日期：2026/11/22。以 Hawkwin 的汉化补丁最终版 v0.97（2026/4/19）为底本，保留原译骨架，对照日文原文全文校订。校订规范与关键取舍由人工确定，借助脚本与 LLM 查错、提供润色建议和交叉复核，并经人工抽查。Hawkwin 在 SHIROU神父个人汉化补丁 v1.6（https://vndb.org/r71804）的基础上重新校对和翻译了大部分文本，恢复了部分月姬野人汉化组的原有译文，并删除了 SHIROU神父添加的括号注释。如发现问题，欢迎[url='https://github.com/requinDr/tsukiweb-public/issues/142']在这里反馈[/url]。",
     "url": "https://2dfan.com/downloads/42255",
     "vndb": "https://vndb.org/r151407"
   },
   "translation-pd": {
     "name": "朱月临时汉化组 & Berunkasuteru",
-    "desc": "月姬PLUS+DISC完整汉化V1.1版，发布日期：2012/8/19，【朱月临时汉化组】，翻译：零色ノ夢, soulshooter，程序：仌⊙魔，校对：Nero·Chaos，润色：迷失花园之窗，组织者：酒池墨林。V0.99 由 Berunkasuteru 对照日文原文校订四份 PLUS-DISC 脚本。 [url='https://github.com/requinDr/tsukiweb-public/issues/142']报错反馈[/url]",
+    "desc": "月姬PLUS+DISC完整汉化V1.1版，发布日期：2012/8/19，【朱月临时汉化组】，翻译：零色ノ夢、soulshooter，程序：仌⊙魔，校对：Nero·Chaos，润色：迷失花园之窗，组织者：酒池墨林。V0.99 由 Berunkasuteru 对照日文原文校订四份 PLUS-DISC 脚本。如发现问题，欢迎[url='https://github.com/requinDr/tsukiweb-public/issues/142']在这里反馈[/url]。",
     "url": "http://bbs.sumisora.org/read.php?tid=11033776&page=1&toread=1",
     "vndb": "https://vndb.org/r22655"
   },
-
   "disclaimer": [
-    "这是Type-Moon于2000年出版的视觉小说月姬的网络版。",
-    "本游戏含有成人内容，仅限年满 18 岁的玩家。"
+    "本作是 TYPE-MOON 于2000年发行的视觉小说《月姬》的网页版。",
+    "本作含成人内容，仅面向年满18周岁的读者。"
   ],
   "title": {
     "start": "从头开始阅读",
     "resume": "继续阅读",
     "load": "寻找浮签",
     "config": "环境设置",
-    "extra": "其他",
+    "extra": "附加内容",
     "about": {
-      "port": "这是 Type-Moon 于2000年出版的视觉小说月姬的网络版。",
-      "project": "该项目位于 %0GitHub%1 上。 喜欢就加个星吧！欢迎贡献。",
-      "feedback": "发送你的反馈或报告错误 %0这里%1.",
-      "data": "不收集任何数据，所有内容都存储在你的浏览器中。管理你的数据%0这里%1。",
+      "port": "本作是 TYPE-MOON 于2000年发行的视觉小说《月姬》的网页版。",
+      "project": "项目托管在 %0GitHub%1，欢迎为项目加星或参与贡献。",
+      "feedback": "可在%0此处%1提交反馈或报告问题。",
+      "data": "游戏数据保存在当前浏览器。可在%0此处%1管理数据。",
       "remake": "请购买并支持重制版 %0月姬 - A piece of blue glass moon%1。"
     },
-    "install": "安装",
+    "install": "安装应用",
     "share": "分享",
-    "copied": "已拷贝到剪贴板"
+    "copied": "已复制"
   },
   "extra": {
     "gallery": "画廊",
     "endings": "结局列表",
-    "scenes": "场景",
+    "scenes": "流程图",
     "eclipse": "月蚀"
   },
   "config": {
@@ -45,84 +44,84 @@
     "reset": "恢复初始设置",
     "default": "默认",
     "tab-game": "游戏",
-    "tab-audio": "声音设置",
-    "tab-controls": "操作设置",
-    "tab-advanced": "进阶设置",
-    "volume-master": "音量",
-    "volume-track": "背景音乐",
-    "volume-se": "音效",
-    "volume-title-track": "主页音乐音量",
-    "volume-system-se": "系统特效音量",
-    "track-source": "音轨来源",
+    "tab-audio": "音频",
+    "tab-controls": "操作",
+    "tab-advanced": "高级",
+    "volume-master": "主音量",
+    "volume-track": "背景音乐音量",
+    "volume-se": "音效音量",
+    "volume-title-track": "标题音乐音量",
+    "volume-system-se": "系统音效音量",
+    "track-source": "音乐版本",
     "track-sources": {
-      "original": "原始 (2000)",
-      "everafter": "Ever After (2002)",
-      "tsukibako": "月箱 (2003)"
+      "original": "原版（2000）",
+      "everafter": "Ever After 版（2002）",
+      "tsukibako": "月箱版（2003）"
     },
     "track-source-help": [
-      "[b]原版[/b]: 2000年发售的完整版游戏背景音乐。",
-      "[b]Ever After 版[/b]: 2002年发售的游戏原声带重制版。",
-      "[b]“月箱”版[/b]: 2003年随《月箱》（收录《月姬》、《PLUS-DISC》及《歌月十夜》）发布的重混音版背景音乐。"
+      "[b]原版[/b]：2000年正式版的原声音乐。",
+      "[b]Ever After 版[/b]：2002年发行的原声带重编版。",
+      "[b]月箱版[/b]：2003年《月姬》《PLUS-DISC》《歌月十夜》合辑所附的重混音乐。"
     ],
-    "auto-mute": "切换到后台时静音",
-    "ratio": "纵横比",
+    "auto-mute": "离开应用时静音",
+    "ratio": "画面比例",
     "ratio-auto": "自动",
     "ratio-4-3": "4:3",
     "ratio-16-9": "16:9",
-    "text-speed": "文字显示速度: %0ms",
+    "text-speed": "每字显示间隔：%0毫秒",
     "text-speed-test": "忽然地，从梦中醒来。",
-    "auto-play-delay-text": "自动模式文本延迟: %0s",
-    "auto-play-delay-page": "自动模式页面延迟: %0s",
-    "adult-title": "成人设置",
-    "adult-blur": "模糊缩略图",
+    "auto-play-delay-text": "自动播放文字停留时间：%0秒",
+    "auto-play-delay-page": "自动播放翻页间隔：%0秒",
+    "adult-title": "成人内容设置",
+    "adult-blur": "模糊画面",
     "adult-blur-help": [
-      "对成人场景的缩图（存档，读档，流程图，画廊，…）套用模糊效果。"
+      "为成人场景的图片添加模糊效果。"
     ],
-    "adult-warn": "进入成人场景时警告",
+    "adult-warn": "进入成人场景前显示提示",
     "fullscreen": "全屏",
     "language": "语言",
-    "show-locked-content": "解锁内容",
+    "show-locked-content": "显示未解锁内容",
     "show-locked-content-help": [
-      "显示完整的画廊，流程图，结局，月蚀…",
-      "并满足开启月姬里线的要求，",
-      "它可以随时被打开和关闭。"
+      "显示完整画廊、流程图、结局、月蚀等内容，",
+      "并满足开启月姬里线的条件。",
+      "可随时开启或关闭。"
     ],
-    "smooth-flashes": "减少背景闪烁",
+    "smooth-flashes": "减弱画面闪动",
     "smooth-flashes-low": "低",
     "smooth-flashes-high": "高",
     "smooth-flashes-help": [
-      "以淡入效果取代背景瞬间切换。",
-      "淡入时间为 0.08 秒（%0）或 0.15 秒（%1）。"
+      "切换背景时使用淡入过渡。",
+      "过渡时间为0.08秒（%0）或0.15秒（%1）。"
     ],
-    "game-font": "游戏文字字体",
+    "game-font": "游戏正文字体",
     "game-font-help": [
-      "项目自带默认字体。",
-      "如需使用其他字体，请输入字体名称。若 %0 提供该字体，则从那里加载。否则将使用设备上的字体。"
+      "游戏自带默认字体。",
+      "输入字体名称即可切换。优先从 %0 加载，否则尝试使用设备上的字体。"
     ],
-    "display-badges": "显示好感度和标记",
-    "data": "存档",
-    "data-export": "导出",
-    "data-import": "导入",
-    "data-erase": "删除",
-    "data-erase-warning": "你真的要删除所有存档并恢复初始设置吗？",
-    "data-erase-confirm": "删除了所有的存档。 如果你在未对设置进行任何更改且未开始新游戏的情况下离开本网站，则你的电脑上不会保留任何数据",
+    "display-badges": "显示好感度与剧情标记",
+    "data": "数据管理",
+    "data-export": "导出数据",
+    "data-import": "导入数据",
+    "data-erase": "清空数据",
+    "data-erase-warning": "要删除全部存档并恢复初始设置吗？",
+    "data-erase-confirm": "已删除全部存档。如果现在离开，且未更改设置或开始新游戏，设备上便不会留下游戏数据。",
     "controls": {
-      "next": "文字推进",
-      "graphics": "显示/隐藏文字",
-      "back": "返回，显示/隐藏菜单",
-      "bg_move": "移动背景图像",
-      "auto_play": "自动模式",
-      "page_nav": "下一页/上一页",
-      "history": "显示/隐藏回顾前文",
-      "flowchart": "显示/隐藏流程图",
-      "load": "打开读档页面",
-      "save": "打开存档页面",
+      "next": "继续",
+      "graphics": "显示或隐藏文字",
+      "back": "返回、显示或隐藏菜单",
+      "bg_move": "移动背景图片",
+      "auto_play": "自动播放",
+      "page_nav": "下一页或上一页",
+      "history": "显示或隐藏回顾前文",
+      "flowchart": "显示或隐藏流程图",
+      "load": "打开读档界面",
+      "save": "打开存档界面",
       "q_save": "快速存档",
       "q_load": "快速读档",
-      "config": "打开环境设置页面",
+      "config": "打开环境设置界面",
       "_hold": "按住",
       "_layer-text": "显示文字时",
-      "_layer-graphics": "图像模式下",
+      "_layer-graphics": "画面模式下",
       "_layer-menu": "打开菜单时"
     }
   },
@@ -135,45 +134,45 @@
   "saves": {
     "title-load": "寻找浮签",
     "title-save": "贴上浮签",
-    "create": "新存档",
-    "empty": "未找到存档数据。",
-    "import": "导入存档文件？",
-    "export": "导出",
-    "delete": "删除",
-    "delete-warning": "你确定要删除此存档吗？",
-    "overwrite-warning": "你确定要覆盖此存档吗？",
+    "create": "新建存档",
+    "empty": "没有存档。",
+    "import": "要导入存档文件吗？",
+    "export": "导出存档",
+    "delete": "删除存档",
+    "delete-warning": "要删除这个存档吗？",
+    "overwrite-warning": "要覆盖这个存档吗？",
     "quick-save": "快速存档",
-    "local-storage-warning": "存档与设置仅存储在浏览器本地。若长时间未访问，可能会被浏览器自动清理。请务必定期导出并备份存档。",
-    "local-storage-last-export": "最后一次存档导出时间: %0"
+    "local-storage-warning": "存档和设置保存在当前浏览器中，若长时间未使用，浏览器可能会清除这些数据。请定期导出备份。",
+    "local-storage-last-export": "上次完整导出数据：%0"
   },
   "game": {
-    "skip-viewed": "该场景曾显示过。",
-    "skip-hcontent": "本段包含成人内容。",
+    "skip-viewed": "你已读过这段剧情。",
+    "skip-hcontent": "这段剧情含成人内容。",
     "skip-prompt": "要跳过吗？",
-    "toast-qsave": "进度已保存",
-    "toast-qload": "恢复进度",
-    "toast-load-success": "恢复进度",
-    "toast-load-fail": "无法恢复进度",
-    "toast-save-fail": "无法保存进度",
-    "toast-autoplay-stop": "自动模式停止"
+    "toast-qsave": "快速存档成功",
+    "toast-qload": "快速读档成功",
+    "toast-load-success": "读档成功",
+    "toast-load-fail": "读档失败",
+    "toast-save-fail": "存档失败",
+    "toast-autoplay-stop": "已停止自动播放"
   },
   "menu": {
-    "graphics": "显示图像",
+    "graphics": "画面",
     "history": "回顾前文",
     "save": "贴上浮签",
     "load": "寻找浮签",
     "config": "环境设置",
-    "auto-play": "自动模式",
+    "auto-play": "自动播放",
     "ffw": "快进",
-    "title": "标题界面",
+    "title": "返回标题",
     "q-save": "快速存档",
     "q-load": "快速读档",
-    "copy-scene-url": "拷贝场景链接"
+    "copy-scene-url": "分享场景"
   },
   "history": {
-    "load-warning": "要回到这个场景吗？此处之后未保存的进度将丢失。",
-    "load": "读档",
-    "skipped": "跳过场景 %0."
+    "load-warning": "要回到这一幕吗？未保存的进度将丢失。",
+    "load": "回到此处",
+    "skipped": "已跳过场景 %0"
   },
   "characters": {
     "aki": "秋叶",
@@ -185,8 +184,8 @@
   },
   "plus_disc": {
     "desc": [
-      "月姬 PLUS-DISC 是最早发布于 2001 年的外传作品，包含一部短篇故事以及特典内容。",
-      "提示：你应该先通关月姬本篇。"
+      "《月姬 PLUS-DISC》是2001年发行的外传作品，收录一部短篇故事与特典内容。",
+      "提示：建议先通关《月姬》本篇。"
     ],
     "viewed": "已读",
     "gallery": "画廊",
@@ -194,10 +193,10 @@
   },
   "yes": "是",
   "no": "否",
-  "ok": "是",
+  "ok": "确定",
   "back": "返回",
   "close": "关闭",
   "hint-confirm": "确认",
-  "hint-navigate": "导航",
+  "hint-navigate": "切换",
   "later": "稍后"
 }
