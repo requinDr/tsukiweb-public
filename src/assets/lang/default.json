@@ -74,6 +74,9 @@
     "adult-warn": "",
     "fullscreen": "",
     "language": "",
+    "language-cycle": "",
+    "language-cycle-move-up": "",
+    "language-cycle-move-down": "",
     "show-locked-content": "",
     "show-locked-content-help": [""],
     "smooth-flashes": "",
@@ -103,6 +106,7 @@
       "q_save": "",
       "q_load": "",
       "config": "",
+      "quick_lang": "",
       "_hold": "",
       "_layer-text": "",
       "_layer-graphics": "",
@@ -136,6 +140,7 @@
     "toast-qsave": "",
     "toast-qload": "",
     "toast-load-success": "",
+    "toast-language-fail": "",
     "toast-load-fail": "",
     "toast-save-fail": "",
     "toast-autoplay-stop": ""
@@ -151,6 +156,7 @@
     "title": "",
     "q-save": "",
     "q-load": "",
+    "quick-lang": "",
     "copy-scene-url": ""
   },
   "history": {

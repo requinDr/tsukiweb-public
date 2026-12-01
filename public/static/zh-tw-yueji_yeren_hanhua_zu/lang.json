@@ -81,6 +81,9 @@
     "adult-warn": "進入成人場景時警告",
     "fullscreen": "全螢幕",
     "language": "語言",
+    "language-cycle": "快速切換語言",
+    "language-cycle-move-up": "上移",
+    "language-cycle-move-down": "下移",
     "show-locked-content": "解鎖內容",
     "show-locked-content-help": [
       "顯示完整的畫廊，流程圖，結局，月蝕…",
@@ -120,6 +123,7 @@
       "q_save": "快速存檔",
       "q_load": "快速讀檔",
       "config": "開啟環境設定頁面",
+      "quick_lang": "快速切換語言",
       "_hold": "按住",
       "_layer-text": "顯示文字時",
       "_layer-graphics": "影像模式下",
@@ -153,6 +157,7 @@
     "toast-qsave": "進度已儲存",
     "toast-qload": "恢復進度",
     "toast-load-success": "恢復進度",
+    "toast-language-fail": "語言載入失敗，可以繼續閱讀。",
     "toast-load-fail": "無法恢復進度",
     "toast-save-fail": "無法儲存進度",
     "toast-autoplay-stop": "自動模式停止"
@@ -168,6 +173,7 @@
     "title": "標題介面",
     "q-save": "快速存檔",
     "q-load": "快速讀檔",
+    "quick-lang": "切換語言",
     "copy-scene-url": "複製場景連結"
   },
   "history": {

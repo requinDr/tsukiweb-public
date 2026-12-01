@@ -81,6 +81,9 @@
     "adult-warn": "Avise-me quando eu entrar em uma cena H",
     "fullscreen": "Tela cheia",
     "language": "Idioma",
+    "language-cycle": "Troca rápida de idioma",
+    "language-cycle-move-up": "Mover para cima",
+    "language-cycle-move-down": "Mover para baixo",
     "show-locked-content": "Reveal locked content",
     "show-locked-content-help": [
       "Reveals the complete Gallery, Flowchart, Endings, Eclipse, …",
@@ -120,6 +123,7 @@
       "q_save": "Salvar progresso rápidamente",
       "q_load": "Carregamento rápido",
       "config": "Abrir painel de configuração",
+      "quick_lang": "Troca rápida de idioma",
       "_hold": "segure",
       "_layer-text": "when text is displayed",
       "_layer-graphics": "in graphics mode",
@@ -153,6 +157,7 @@
     "toast-qsave": "O progresso foi salvo",
     "toast-qload": "Progresso restaurado",
     "toast-load-success": "Progresso restaurado",
+    "toast-language-fail": "Não foi possível carregar o idioma. Você pode continuar a leitura.",
     "toast-load-fail": "Não foi possível restaurar o progresso dessa sessão",
     "toast-save-fail": "Não foi possível salvar o progresso dessa sessão",
     "toast-autoplay-stop": "Reprodução automática interrompida"
@@ -168,6 +173,7 @@
     "title": "Título",
     "q-save": "Q. salvar",
     "q-load": "Q. carregar",
+    "quick-lang": "Trocar idioma",
     "copy-scene-url": "Share scene"
   },
   "history": {

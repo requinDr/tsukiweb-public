@@ -81,6 +81,9 @@
     "adult-warn": "进入成人场景时警告",
     "fullscreen": "全屏",
     "language": "语言",
+    "language-cycle": "快速切换语言",
+    "language-cycle-move-up": "上移",
+    "language-cycle-move-down": "下移",
     "show-locked-content": "解锁内容",
     "show-locked-content-help": [
       "显示完整的画廊，流程图，结局，月蚀…",
@@ -120,6 +123,7 @@
       "q_save": "快速存档",
       "q_load": "快速读档",
       "config": "打开环境设置页面",
+      "quick_lang": "快速切换语言",
       "_hold": "按住",
       "_layer-text": "显示文字时",
       "_layer-graphics": "图像模式下",
@@ -153,6 +157,7 @@
     "toast-qsave": "进度已保存",
     "toast-qload": "恢复进度",
     "toast-load-success": "恢复进度",
+    "toast-language-fail": "语言加载失败，可以继续阅读。",
     "toast-load-fail": "无法恢复进度",
     "toast-save-fail": "无法保存进度",
     "toast-autoplay-stop": "自动模式停止"
@@ -168,6 +173,7 @@
     "title": "标题界面",
     "q-save": "快速存档",
     "q-load": "快速读档",
+    "quick-lang": "切换语言",
     "copy-scene-url": "拷贝场景链接"
   },
   "history": {

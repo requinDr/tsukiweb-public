@@ -81,6 +81,9 @@
     "adult-warn": "Prompt to skip H content",
     "fullscreen": "Fullscreen",
     "language": "Language",
+    "language-cycle": "Быстрая смена языка",
+    "language-cycle-move-up": "Переместить вверх",
+    "language-cycle-move-down": "Переместить вниз",
     "show-locked-content": "Reveal locked content",
     "show-locked-content-help": [
       "Reveals the complete Gallery, Flowchart, Endings, Eclipse, …",
@@ -120,6 +123,7 @@
       "q_save": "Quick-save",
       "q_load": "Quick-load",
       "config": "Open config panel",
+      "quick_lang": "Быстрая смена языка",
       "_hold": "hold",
       "_layer-text": "when text is displayed",
       "_layer-graphics": "in graphics mode",
@@ -153,6 +157,7 @@
     "toast-qsave": "Progress has been saved",
     "toast-qload": "Progress restored",
     "toast-load-success": "Progress restored",
+    "toast-language-fail": "Не удалось загрузить язык. Можно продолжить чтение.",
     "toast-load-fail": "Could not restore progress",
     "toast-save-fail": "Could not save progress",
     "toast-autoplay-stop": "Auto-play stopped"
@@ -168,6 +173,7 @@
     "title": "Title",
     "q-save": "Q. save",
     "q-load": "Q. load",
+    "quick-lang": "Сменить язык",
     "copy-scene-url": "Share scene"
   },
   "history": {

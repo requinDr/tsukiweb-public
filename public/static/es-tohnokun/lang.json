@@ -81,6 +81,9 @@
     "adult-warn": "Preguntar para omitir contenido para adultos",
     "fullscreen": "Pantalla completa",
     "language": "Idioma",
+    "language-cycle": "Cambio rápido de idioma",
+    "language-cycle-move-up": "Subir",
+    "language-cycle-move-down": "Bajar",
     "show-locked-content": "Mostrar contenido bloqueado",
     "show-locked-content-help": [
       "Desbloquea la Galería completa, el Diagrama de flujo, los Finales, Eclipse, etc.",
@@ -120,6 +123,7 @@
       "q_save": "Guardado rápido",
       "q_load": "Carga rápida",
       "config": "Abrir panel de ajustes",
+      "quick_lang": "Cambio rápido de idioma",
       "_hold": "mantener",
       "_layer-text": "con texto en pantalla",
       "_layer-graphics": "con texto oculto",
@@ -153,6 +157,7 @@
     "toast-qsave": "El progreso ha sido guardado",
     "toast-qload": "Progreso restaurado",
     "toast-load-success": "Datos cargados correctamente",
+    "toast-language-fail": "No se pudo cargar el idioma. Puedes seguir leyendo.",
     "toast-load-fail": "No se pudieron cargar los datos",
     "toast-save-fail": "No se pudieron guardar los datos",
     "toast-autoplay-stop": "Modo automático detenido"
@@ -168,6 +173,7 @@
     "title": "Título",
     "q-save": "Guardado rápido",
     "q-load": "Carga rápida",
+    "quick-lang": "Cambiar idioma",
     "copy-scene-url": "Compartir escena"
   },
   "history": {

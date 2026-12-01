@@ -81,6 +81,9 @@
     "adult-warn": "エロシーンを読むところで注意される",
     "fullscreen": "フルスクリーン",
     "language": "言語",
+    "language-cycle": "言語のクイック切替",
+    "language-cycle-move-up": "上へ移動",
+    "language-cycle-move-down": "下へ移動",
     "show-locked-content": "Reveal locked content",
     "show-locked-content-help": [
       "Reveals the complete Gallery, Flowchart, Endings, Eclipse, …",
@@ -120,6 +123,7 @@
       "q_save": "クイックセーブ",
       "q_load": "クイックロード",
       "config": "Open config panel",
+      "quick_lang": "言語を素早く切り替える",
       "_hold": "hold",
       "_layer-text": "when text is displayed",
       "_layer-graphics": "in graphics mode",
@@ -153,6 +157,7 @@
     "toast-qsave": "セーブは成功しました",
     "toast-qload": "ロードは成功しました",
     "toast-load-success": "ロードは成功しました",
+    "toast-language-fail": "言語を読み込めませんでした。このまま読み続けられます。",
     "toast-load-fail": "ロードは失敗しました",
     "toast-save-fail": "セーブは失敗しました",
     "toast-autoplay-stop": "オートモードを停止しました"
@@ -168,6 +173,7 @@
     "title": "タイトルに戻る",
     "q-save": "クイックセーブ",
     "q-load": "クイックロード",
+    "quick-lang": "言語切替",
     "copy-scene-url": "Share scene"
   },
   "history": {

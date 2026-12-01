@@ -3,69 +3,69 @@
     "locale": "ja-JP",
     "display-name": "🇯🇵 日本語",
     "dir": "./jp",
-    "last-update": "2026-11-17"
+    "last-update": "2026-11-30"
   },
   "en-mm": {
     "locale": "en-US",
     "display-name": "🇬🇧 English",
     "dir": "./en-mm",
     "fallback": "jp",
-    "last-update": "2026-11-17"
+    "last-update": "2026-11-30"
   },
   "it-riffour": {
     "locale": "it-IT",
     "display-name": "🇮🇹 Italiano",
     "dir": "./it-riffour",
-    "last-update": "2026-11-17",
+    "last-update": "2026-11-30",
     "fallback": "en-mm"
   },
   "pt-matsuri": {
     "locale": "pt-BR",
     "display-name": "🇧🇷 Português",
     "dir": "./pt-matsuri",
-    "last-update": "2026-11-17",
+    "last-update": "2026-11-30",
     "fallback": "en-mm"
   },
   "es-tohnokun": {
     "locale": "es-ES",
     "display-name": "🇪🇸 Español",
     "dir": "./es-tohnokun",
-    "last-update": "2026-11-17",
+    "last-update": "2026-11-30",
     "fallback": "en-mm"
   },
   "ru-ciel": {
     "locale": "ru-RU",
     "display-name": "🇷🇺 Русский",
     "dir": "./ru-ciel",
-    "last-update": "2026-11-17",
+    "last-update": "2026-11-30",
     "fallback": "en-mm"
   },
    "zh-yueji_yeren_hanhua_zu": {
     "locale": "zh-CN",
     "display-name": "🇨🇳 简体中文",
     "dir": "./zh-yueji_yeren_hanhua_zu",
-    "last-update": "2026-11-22",
+    "last-update": "2026-11-30",
     "fallback": "jp"
   },
   "zh-tw-yueji_yeren_hanhua_zu": {
     "locale": "zh-TW",
     "display-name": "🇨🇳 繁體中文",
     "dir": "./zh-tw-yueji_yeren_hanhua_zu",
-    "last-update": "2026-11-22",
+    "last-update": "2026-11-30",
     "fallback": "jp"
   },
   "ko-wolhui": {
     "locale": "ko-KR",
     "display-name": "🇰🇷 한국어",
     "dir": "./ko-wolhui",
-    "last-update": "2026-11-17",
+    "last-update": "2026-11-30",
     "fallback": "en-mm"
   },
   "vi-lacia": {
     "locale": "vi-VN",
     "display-name": "🇻🇳 Tiếng Việt",
     "dir": "./vi-lacia",
-    "last-update": "2026-11-20",
+    "last-update": "2026-11-30",
     "fallback": "en-mm"
   }
 }

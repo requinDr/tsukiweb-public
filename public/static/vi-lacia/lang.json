@@ -81,6 +81,9 @@
     "adult-warn": "Hỏi bỏ qua phân cảnh 18+",
     "fullscreen": "Toàn màn hình",
     "language": "Ngôn ngữ",
+    "language-cycle": "Chuyển nhanh ngôn ngữ",
+    "language-cycle-move-up": "Di chuyển lên",
+    "language-cycle-move-down": "Di chuyển xuống",
     "show-locked-content": "Mở khóa toàn bộ nội dung",
     "show-locked-content-help": [
       "Mở khóa toàn bộ Thư viện ảnh, Sơ đồ nhánh, Kết thúc, Vĩ thanh (Eclipse)…",
@@ -120,6 +123,7 @@
       "q_save": "Lưu nhanh",
       "q_load": "Tải nhanh",
       "config": "Mở bảng Cài đặt",
+      "quick_lang": "Chuyển nhanh ngôn ngữ",
       "_hold": "giữ",
       "_layer-text": "khi đang hiện chữ",
       "_layer-graphics": "khi đang ẩn chữ",
@@ -153,6 +157,7 @@
     "toast-qsave": "Đã lưu tiến trình",
     "toast-qload": "Đã khôi phục tiến trình",
     "toast-load-success": "Đã tải dữ liệu thành công",
+    "toast-language-fail": "Không thể tải ngôn ngữ. Bạn có thể tiếp tục đọc.",
     "toast-load-fail": "Tải dữ liệu thất bại",
     "toast-save-fail": "Lưu dữ liệu thất bại",
     "toast-autoplay-stop": "Đã dừng tự động đọc"
@@ -168,6 +173,7 @@
     "title": "Màn hình chính",
     "q-save": "Lưu nhanh",
     "q-load": "Tải nhanh",
+    "quick-lang": "Chuyển ngôn ngữ",
     "copy-scene-url": "Chia sẻ cảnh"
   },
   "history": {
