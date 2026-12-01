@@ -262,7 +262,7 @@ function eroskip_fixes(pages: ([number, number]|[number]|number)[], block: Block
 		if (token instanceof CommandToken && token.cmd == '\\')
 			pageIndices.push(i)
 	}
-	for (const entry of pages.reverse()) {
+	for (const entry of [...pages].reverse()) {
 		let start, end;
 		if (typeof entry == 'number') {
 			start = entry
