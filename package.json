@@ -24,8 +24,7 @@
 		"react-icons": "^5.7.0",
 		"react-toastify": "^11.2.0",
 		"sass": "^1.108.2",
-		"wouter": "^3.13.0",
-		"yet-another-react-lightbox": "^3.33.1"
+		"wouter": "^3.13.0"
 	},
 	"devDependencies": {
 		"@types/node": "^26.6.11",
