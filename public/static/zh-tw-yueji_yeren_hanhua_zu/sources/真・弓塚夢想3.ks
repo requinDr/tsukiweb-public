@@ -180,7 +180,7 @@
 @fadein file=bg_59 time=200 method=crossfade
 @ld_auto pos=left file=stk_t03 index=1000 time=200 method=crossfade
 @texton time=200
-　喂，好好看著喲～。[l]這個計·劃裡，五·月的字一個都沒有吧。
+　喂，好好看著喲～。[l]這個計·畫裡，五·月的字一個都沒有吧。
 @pg
 *page33|真・弓塚夢想3
 @ld pos=right file=ark_t30 index=2000 time=200 method=crossfade
@@ -429,7 +429,7 @@
 *page75|真・弓塚夢想3
 @ld pos=right file=neko_t01b index=2000 time=200 method=crossfade
 　姆呼呼。[l]也就是說是這樣的。[l][r]
-　五月在這裡讓可憐的少年把十萬日元存款全部浪費了。
+　五月在這裡讓可憐的少年把十萬日圓存款全部浪費了。
 @pg
 *page76|真・弓塚夢想3
 　啊啊，讓人害怕呢，五月，真是能花錢的女人。[l]志貴危險，離存款餘額變成0還有3天！
@@ -596,7 +596,7 @@
 *page107|真・弓塚夢想3
 　第二幅設定畫，雪白的衣服配上褐色的肌膚，雖然這種[r]
 組合讓劇本擔當都心跳不已，但是因為確實風格不符就[r]
-沒有采用。
+沒有採用。
 @pg
 *page108|真・弓塚夢想3
 @ld pos=right file=ark_t30 index=2000 time=200 method=crossfade
@@ -1205,7 +1205,7 @@
 *page227|真・弓塚夢想3
 @ld pos=left file=stk_t10 index=1000 time=200 method=crossfade
 　那倒是沒關係……怎麼覺得，那個核彈就裝在你背上[r]
-……而且那不是核彈而是核導彈吧？
+……而且那不是核彈而是核飛彈吧？
 @pg
 *page228|真・弓塚夢想3
 @ld pos=right file=ark_t30 index=42000 time=200 method=crossfade
@@ -1223,7 +1223,7 @@
 @textoff
 @cl_auto pos=all index=1000 time=200 method=crossfade
 @ld pos=center file=ark_t30 index=5000 time=200 rule=Shutterfromtop vague=64
-　喵～！[l]噴氣式飛行器什麼時候變成飛毛腿導彈了！？[r]
+　喵～！[l]噴射式飛行器什麼時候變成飛毛腿飛彈了！？[r]
 @pg
 *page232|真・弓塚夢想3
 @textoff time=200
@@ -1253,7 +1253,7 @@
 @pg
 *page234|真・弓塚夢想3
 　主持節目的貓先生不在了，我留下來也沒辦法呢。[l][r]
-　不好意思，麻煩結賬！
+　不好意思，麻煩結帳！
 @pg
 *page235|真・弓塚夢想3
 @ld pos=center file=stk_t01 index=5000 time=200 method=crossfade
