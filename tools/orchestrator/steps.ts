@@ -136,26 +136,30 @@ async function prepareImgFolder(paths: Paths): Promise<void> {
   await copyDirectory(path.join(arcDir(paths), 'image', 'event'), path.join(paths.img, 'event'), paths.workspace)
 }
 
+async function copySourceImages(paths: Paths, source: string, img: string): Promise<void> {
+  if (!(await pathExists(source))) return
+  for (const entry of await fs.readdir(source, { withFileTypes: true })) {
+    if (entry.isDirectory()) {
+      if (entry.name === 'tachi') {
+        await applySpriteTransparency(path.join(source, entry.name), path.join(img, entry.name))
+      } else {
+        await copyDirectory(path.join(source, entry.name), path.join(img, entry.name), paths.workspace)
+      }
+    }
+  }
+}
+
 async function extractAssetsAndPrepareImages(paths: Paths): Promise<void> {
   await extractSar(paths.arcArchive, arcDir(paths), ARC_DIRS)
   if (await pathExists(paths.nscript)) {
     await extractNscript(paths.nscript, path.join(paths.staticJp, 'sources', 'fullscript_jp.txt'))
   }
   await prepareImgFolder(paths)
+  await copySourceImages(paths, path.join(paths.staticJp, 'sources'), paths.img)
   for (const lang of (await listScriptLangs(paths)).slice(1)) {
-    const source = path.join(paths.staticJp, '..', lang, 'sources')
     const { img } = imagePathsForLanguage(paths, lang)
     await ensureEmptyDirInside(paths.workspace, img)
-    if (!(await pathExists(source))) continue
-    for (const entry of await fs.readdir(source, { withFileTypes: true })) {
-      if (entry.isDirectory()) {
-        if (entry.name === 'tachi') {
-          await applySpriteTransparency(path.join(source, entry.name), path.join(img, entry.name))
-        } else {
-          await copyDirectory(path.join(source, entry.name), path.join(img, entry.name), paths.workspace)
-        }
-      }
-    }
+    await copySourceImages(paths, path.join(paths.staticJp, '..', lang, 'sources'), img)
   }
   await mergeVertical(
     path.join(paths.img, 'event', 'cel_e06a.jpg'),
