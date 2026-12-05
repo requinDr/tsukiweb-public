@@ -1,11 +1,35 @@
-import { memo, useEffect, useRef } from "react"
+import { type CSSProperties, memo, useEffect, useRef, useState } from "react"
 import styles from "./particles.module.scss"
 
 const PARTICLE_COUNT = 40
 const PARTICLE_BASE_SIZE = 3
 const COLOR = "153, 255, 255"
+const SPRITE_SIZE = 32
 const MOUSE_RADIUS = 100
 const MOUSE_RADIUS_SQ = MOUSE_RADIUS * MOUSE_RADIUS
+const STAR_DENSITY = 1 / 16000
+const BRIGHT_STAR_DENSITY = 1 / 140000
+const STAR_COLORS = ["#fff", "#fff", "hsl(198 100% 85%)", "hsl(210 100% 90%)"]
+const STAR_GROUPS = [
+	{ duration: "7s", delay: "0s" },
+	{ duration: "4.5s", delay: "-2.3s" },
+	{ duration: "10s", delay: "-6.1s" },
+]
+
+function makeGlowSprite() {
+	const sprite = document.createElement("canvas")
+	sprite.width = sprite.height = SPRITE_SIZE
+	const ctx = sprite.getContext("2d")!
+	const r = SPRITE_SIZE / 2
+	const gradient = ctx.createRadialGradient(r, r, 0, r, r, r)
+	gradient.addColorStop(0, "rgb(255 255 255 / 100%)")
+	gradient.addColorStop(.18, "rgb(200 245 255 / 90%)")
+	gradient.addColorStop(.45, "rgb(120 210 255 / 28%)")
+	gradient.addColorStop(1, "rgb(120 210 255 / 0%)")
+	ctx.fillStyle = gradient
+	ctx.fillRect(0, 0, SPRITE_SIZE, SPRITE_SIZE)
+	return sprite
+}
 
 interface Particle {
 	x: number; y: number; vx: number; vy: number;
@@ -21,10 +45,62 @@ interface Props {
  */
 const Particles = ({ active }: Props) => {
 	const canvasRef = useRef<HTMLCanvasElement>(null)
+	const starsRefs = useRef<(HTMLCanvasElement | null)[]>([])
+	const [starGroups] = useState(() =>
+		window.matchMedia("(pointer: coarse)").matches ? STAR_GROUPS.slice(0, 1) : STAR_GROUPS)
 	const pointer = useRef({ x: -1000, y: -1000 })
 	const particles = useRef<Particle[]>([])
 	const dimensions = useRef({ width: 0, height: 0 })
 	const setActiveRef = useRef<(active: boolean)=>void>(null)
+
+	useEffect(() => {
+		const contexts = starsRefs.current
+			.map(canvas => canvas?.getContext("2d", { alpha: true }))
+			.filter((ctx): ctx is CanvasRenderingContext2D => !!ctx)
+		if (contexts.length === 0) return
+		const glow = makeGlowSprite()
+
+		const drawStars = () => {
+			const dpr = Math.min(window.devicePixelRatio || 1, 2)
+			const { width, height } = contexts[0].canvas.getBoundingClientRect()
+			for (const ctx of contexts) {
+				ctx.canvas.width = Math.floor(width * dpr)
+				ctx.canvas.height = Math.floor(height * dpr)
+				ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
+				ctx.clearRect(0, 0, width, height)
+			}
+
+			const pick = () => contexts[Math.floor(Math.random() * contexts.length)]
+
+			const count = Math.round(width * height * STAR_DENSITY)
+			for (let i = 0; i < count; i++) {
+				const ctx = pick()
+				ctx.globalAlpha = 0.4 + Math.random() * 0.6
+				ctx.fillStyle = STAR_COLORS[Math.floor(Math.random() * STAR_COLORS.length)]
+				ctx.beginPath()
+				ctx.arc(Math.random() * width, Math.random() * height, 0.4 + Math.random() * 0.5, 0, Math.PI * 2)
+				ctx.fill()
+			}
+
+			const brightCount = Math.max(3, Math.round(width * height * BRIGHT_STAR_DENSITY))
+			for (let i = 0; i < brightCount; i++) {
+				const ctx = pick()
+				const x = Math.random() * width
+				const y = Math.random() * height * 0.7
+				const size = 7 + Math.random() * 7
+				ctx.globalAlpha = 0.7 + Math.random() * 0.3
+				ctx.drawImage(glow, x - size / 2, y - size / 2, size, size)
+				ctx.globalAlpha *= 0.35
+				ctx.drawImage(glow, x - size * 1.6, y - .5, size * 3.2, 1)
+				ctx.drawImage(glow, x - .5, y - size * 1.6, 1, size * 3.2)
+			}
+			for (const ctx of contexts) ctx.globalAlpha = 1
+		}
+
+		drawStars()
+		window.addEventListener("resize", drawStars, { passive: true })
+		return () => window.removeEventListener("resize", drawStars)
+	}, [])
 
 	useEffect(() => {
 		if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
@@ -133,6 +209,10 @@ const Particles = ({ active }: Props) => {
 
 	return (
 		<div className={styles.particles} data-active={active} aria-hidden>
+			{starGroups.map(({ duration, delay }, i) =>
+				<canvas key={i} ref={el => { starsRefs.current[i] = el }} className={styles.stars}
+					style={{ "--twinkle-duration": duration, "--twinkle-delay": delay } as CSSProperties} />
+			)}
 			<canvas ref={canvasRef} />
 		</div>
 	)
