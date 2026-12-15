@@ -248,7 +248,7 @@
   },
   "choices": {
     "f20": [
-      "1. Chỉ còn vài phút là vào lớp. Giờ nên đi thẳng về phòng học.",
+      "1. Sắp vào lớp rồi. Giờ nên đi thẳng về phòng học thôi.",
       "2. ……Thấy hơi bận lòng. Đi xem tình hình thế nào đã."
     ],
     "f21": [
@@ -536,7 +536,7 @@
       "2. Được rồi, không ăn."
     ],
     "f230": [
-      "1. Không, việc xấu hổ thế tôi không làm đâu, từ chối thôi.",
+      "1. Không, xấu hổ thế tôi không làm đâu, từ chối thôi.",
       "2. Mặc kệ tất cả, cứ gật đầu đồng ý."
     ],
     "f325": [
@@ -572,7 +572,7 @@
       "2. Tạm thời quay về dinh thự đã."
     ],
     "f244": [
-      "1. Phải rồi, cứ ngoan ngoãn cùng Arihiko xuống nhà ăn thôi.",
+      "1. Phải rồi, cứ ngoan ngoãn xuống nhà ăn với Arihiko.",
       "2. Không, dù bị ghét vẫn sẽ đi gặp Senpai."
     ],
     "f249": [

@@ -561,7 +561,7 @@ skip 3
 *skip20
 return
 ;gosub *s20
-select	`1. Chỉ còn vài phút là vào lớp. Giờ nên đi thẳng về phòng học.`, *f21,
+select	`1. Sắp vào lớp rồi. Giờ nên đi thẳng về phòng học thôi.`, *f21,
 		`2. ……Thấy hơi bận lòng. Đi xem tình hình thế nào đã.`, *f22
 
 ;-BLOCK--21---------------------------------------------------------------------
@@ -45026,8 +45026,8 @@ monocro off
 ; 中央<夜>=アルクェイド:特殊立ち絵（後ろ姿）<クロスフェード(速)>
 ld c,":a;image\tachi\ark_t01b.jpg",%type_crossfade_fst
 
-`「Tôi hỏi trước nhé. Shiki, ở trạng thái bình thường cậu chỉ nhìn thấy 『điểm tử』 trên sinh vật thôi đúng không?」@
-`「Hả―――? À, nhắc mới nhớ đúng là vậy thật. Trên các tòa nhà tôi chỉ thấy những đường tử thôi.」@
+`「Tôi hỏi trước nhé. Shiki, ở trạng thái bình thường cậu chỉ nhìn thấy 『Điểm tử』 trên sinh vật thôi đúng không?」@
+`「Hả―――? À, nhắc mới nhớ đúng là vậy thật. Trên các tòa nhà tôi chỉ thấy những Đường Tử thôi.」@
 ` ……Lúc ở khách sạn thì nhìn thấy được, nhưng đó là do cơn đau đầu dữ dội đến mức suýt ngất mang lại.@
 `「Biết ngay mà. Vì cậu là sinh vật, nên không thể thấu hiểu cái chết của khoáng vật đâu.@
 ` Cho nên để 『nhìn』 thấy cái chết của khoáng vật, trước hết cậu phải kết nối vào mạch dẫn để có cùng hướng tính với chúng. Bởi muốn 『nhìn』 được thì buộc phải 『thấu hiểu』 mà.」\
@@ -45058,7 +45058,7 @@ br
 
 `「――――Hự.」@
 ` Cơn buồn nôn chực trào.@
-` Trên cái thứ mang hình người phủ kín những 『Đường Tử』 đen ngòm như nét vẽ nguệch ngoạc kia, khắp nơi đều hiện ra những 『điểm tử đen』 như đang rỉ máu ――――@
+` Trên cái thứ mang hình người phủ kín những 『Đường Tử』 đen ngòm như nét vẽ nguệch ngoạc kia, khắp nơi đều hiện ra những 『Điểm tử đen』 như đang rỉ máu ――――@
 ; 中央を消去<左シャッター(遅)>
 cl c,%type_lshutter_slw
 ; 中央<夜>=アルクェイド:特殊立ち絵（後ろ姿）<クロスフェード(速)>
@@ -45070,7 +45070,7 @@ ld c,":a;image\tachi\ark_t06.jpg",%type_crossfade_fst
 ` Lúc này ――― chỉ riêng việc kìm nén cơn buồn nôn đã vắt kiệt sức lực của tôi rồi.\
 
 `「―――Vậy à. Tiếc thật đấy, đến cả thứ đó mà Shiki cũng nhìn thấy cái chết cơ à.」@
-`「Ừ…… Có gì đó khác với bình thường, nhưng…… đường tử…… tôi vẫn…… nhìn thấy……」@
+`「Ừ…… Có gì đó khác với bình thường, nhưng…… Đường Tử…… tôi vẫn…… nhìn thấy……」@
 ; 中央<夜>=アルクェイド:特殊立ち絵（後ろ姿）<クロスフェード(速)>
 ld c,":a;image\tachi\ark_t07.jpg",%type_crossfade_fst
 
@@ -49590,7 +49590,7 @@ bg "image\bg\bg_33a.jpg",%type_lcartain_mid
 
 ; 中央<昼>=翡翠:楽01（無表情な楽）<左シャッター(速)>
 ld c,":a;image\tachi\his_t01.jpg",%type_lshutter_fst
-`「Kính chúc Shiki-sama một buổi sáng tốt lành ạ」@
+`「Kính chúc Shiki-sama một buổi sáng tốt lành ạ.」@
 `「……À, chào buổi sáng. Xin lỗi nhé, tôi lại dậy giờ giấc thất thường thế này.」@
 `「Không đâu ạ, tôi mới phải xin lỗi vì đã không túc trực bên cạnh lúc Shiki-sama thức giấc.」@
 ` Hisui khẽ cúi đầu không một tiếng động.@
@@ -50104,7 +50104,7 @@ br
 `「Đừng nói ngớ ngẩn thế, Hisui. Làm sao gọi được cơ chứ, vết thương của Nii-san đâu phải vết thương bình thường……!」\
 
 ` ……Akiha và Hisui đang nói chuyện.@
-` Nơi này là phòng của Shiki.@
+` Nơi này là phòng của SHIKI.@
 ` Có vẻ như tôi đang nằm ngủ trên giường.@
 br
 ` Tôi định cất tiếng chào rồi ngồi dậy, nhưng cơ thể chẳng hề cử động theo ý muốn.@
@@ -53335,7 +53335,7 @@ br
 ` Từ trước đến nay.@
 ` Ta luôn đặt thể xác và gia thế lên bàn cân, để rồi rốt cuộc chưa từng tao ngộ một cơ thể nào thực sự xuất chúng.@
 br
-` Thế nhưng―――số lượng mạch ma thuật của thể xác lần này lại đồ sộ nhất từ trước tới nay, sở hữu tố chất gần như sánh ngang với bản thể khởi nguyên―――chính là ta của kiếp đầu tiên.\
+` Thế nhưng―――số lượng Mạch ma thuật của thể xác lần này lại đồ sộ nhất từ trước tới nay, sở hữu tố chất gần như sánh ngang với bản thể khởi nguyên―――chính là ta của kiếp đầu tiên.\
 
 ` Ta tự cười nhạo sự toan tính vụn vặt bấy lâu nay của bản thân.@
 ` Gia thế ư, về sau muốn ngụy tạo bao nhiêu chẳng được.@
@@ -61464,7 +61464,7 @@ ld c,":a;image\tachi\ari_t01.jpg",%type_crossfade_fst
 
 `「Yo. Nói chuyện xong xuôi rồi hả?」@
 `「……Ừ, hình như chỉ là nhận nhầm người thôi mà…… cơ mà này, Arihiko.」@
-`「Ừ. Yumizuka với bọn mình học chung cấp hai đấy. Tiện thể nói luôn, hồi năm hai, năm ba cấp hai, rồi cả năm hai cao trung bây giờ, tính ra là chung lớp suốt ba năm trời rồi đấy!」@
+`「Ừ. Yumizuka với bọn mình học chung cấp hai đấy. Tiện thể nói luôn, hồi năm hai, năm ba cấp hai, rồi cả năm hai cấp ba bây giờ, tính ra là chung lớp suốt ba năm trời rồi đấy!」@
 `「――――Cái.」@
 ` Dường như đã đoán trước được câu hỏi của tôi, Arihiko buông lời đáp với vẻ mặt đầy ngán ngẩm.@
 `「S-Sao mày lại biết tỏng điều tao định hỏi thế hả?」\
@@ -61679,7 +61679,7 @@ cl c,%type_lshutter_mid
 ` Lưỡi lê của cô ấy thủ thế, chĩa thẳng mũi nhọn vào tim tôi.@
 br
 ` Nhưng trước lúc đó.@
-` Tôi chỉ thản nhiên chồm người tới, nhắm thẳng vào 『điểm tử』 nơi phổi phải của cô ấy.\
+` Tôi chỉ thản nhiên chồm người tới, nhắm thẳng vào 『Điểm tử』 nơi phổi phải của cô ấy.\
 
 ; 黒画面<左シャッター(中)>
 bg "image\bg\ima_10.jpg",%type_lshutter_mid
@@ -61688,7 +61688,7 @@ bg "image\bg\ima_10.jpg",%type_lshutter_mid
 br
 ` Lẽ thường, lưỡi lê của cô ấy sẽ đâm xuyên tim tôi trước khi tôi kịp bước vào tầm dao của mình.@
 ` Thế nên, tôi mới sửng sốt.@
-` Bởi tôi đã né được lưỡi lê quá đỗi dễ dàng, rồi đâm trúng 『điểm tử』 của cô ấy nhẹ bẫng như không.@
+` Bởi tôi đã né được lưỡi lê quá đỗi dễ dàng, rồi đâm trúng 『Điểm tử』 của cô ấy nhẹ bẫng như không.@
 `「――――Sen, pai.」@
 ` Trông như thể cô ấy đã cố tình đón lấy nhát dao của tôi vậy.\
 
@@ -86854,7 +86854,7 @@ bg "image\bg\bg_03c.jpg",%type_crossfade_fst
 
 `「……Lúc cứu Yumizuka thì chỉ mải cuống cuồng, chứ……」@
 ` Bình tĩnh lại rồi tháo kính ra thế này, tôi lại một lần nữa nhận thức rõ đôi mắt mình dị thường đến mức nào.@
-`「……Giờ thì, cửa sổ nào có đường tử nằm ngay ổ khóa đâu rồi……」@
+`「……Giờ thì, cửa sổ nào có Đường Tử nằm ngay ổ khóa đâu rồi……」@
 ` Dù nói là có thể cắt đứt mọi thứ, nhưng tôi chỉ cắt được ở những nơi nhìn thấy 『Đường Tử』.@
 ` Nếu cắt toạc cả bức tường hay cửa sổ thì ngày mai thể nào cũng to chuyện. Phải hạn chế phạm vi cắt ở mức tối thiểu mới được.\
 
@@ -117262,7 +117262,7 @@ play "*8"
 `「Ưm――, hơi đáng ngại rồi đây ạ. Thân nhiệt của Shiki-san hạ xuống mãi mà chưa ấm lại, để em đi lấy thuốc nhé.」@
 `「Không, tôi không sao đâu. Mấy chuyện thế này quen quá rồi, tôi biết chỉ lát nữa thôi máu sẽ lưu thông lại mà. Lần này tuy có chật vật hơn mọi khi, nhưng sẽ sớm đỡ hơn thôi. ……Nên là, Kohaku-san cứ ở nguyên thế này được không? Như vậy tôi thấy an tâm hơn.」@
 ` Vì vẫn muốn ở lại như thế này thêm chút nữa, nên tôi mới thốt ra những lời đó.@
-` 「Nếu đã vậy thì ạ,」 Kohaku-san nói rồi nán lại với tôi.\
+` 「Nếu đã vậy thì vâng ạ,」 Kohaku-san nói rồi nán lại với tôi.\
 br
 `―――――――――― Cứ thế.@
 br
@@ -121383,7 +121383,7 @@ play "*1"
 `「Vô ích thôi. Cơ thể Nii-san đâu phải bị bệnh. Chừng nào chưa giải quyết được tận gốc nguyên nhân thì anh ấy không thể khỏi được đâu.」\
 
 ` ……Akiha và Hisui đang nói chuyện.@
-` Nơi này là phòng của Shiki.@
+` Nơi này là phòng của SHIKI.@
 ` Có vẻ như tôi đang nằm ngủ trên giường.\
 
 ` Định cất tiếng gọi Akiha rồi ngồi dậy, nhưng cơ thể lại chẳng chịu nghe lời.@
@@ -130275,7 +130275,7 @@ skip 3
 *skip230
 return
 ;gosub *s230
-select	`1. Không, việc xấu hổ thế tôi không làm đâu, từ chối thôi.`, *f231,
+select	`1. Không, xấu hổ thế tôi không làm đâu, từ chối thôi.`, *f231,
 		`2. Mặc kệ tất cả, cứ gật đầu đồng ý.`, *f232
 
 ;-BLOCK-231---------------------------------------------------------------------
@@ -139834,7 +139834,7 @@ skip 3
 *skip244
 return
 ;gosub *s244
-select	`1. Phải rồi, cứ ngoan ngoãn cùng Arihiko xuống nhà ăn thôi.`, *f245,
+select	`1. Phải rồi, cứ ngoan ngoãn xuống nhà ăn với Arihiko.`, *f245,
 		`2. Không, dù bị ghét vẫn sẽ đi gặp Senpai.`, *f246
 
 ;-BLOCK-245---------------------------------------------------------------------
@@ -147174,7 +147174,7 @@ ld c,":a;image\tachi\ark_t02.jpg",%type_crossfade_fst
 ` Mặc cho đầu óc tôi còn chưa theo kịp để tiêu hóa hết, Arcueid vẫn chẳng mảy may bận tâm mà tiếp tục câu chuyện.\
 
 `「Rồi, tiếp theo nhé.@
-` Chuyện chỉ cần trừng mắt nhìn đã khiến đối phương tê liệt chính là một dạng Ma Nhãn đấy. Đôi mắt vốn là mạch ma thuật tiêu biểu sánh ngang với ngôn từ, nên có rất nhiều Huyết Tộc sở hữu Ma Nhãn.@
+` Chuyện chỉ cần trừng mắt nhìn đã khiến đối phương tê liệt chính là một dạng Ma Nhãn đấy. Đôi mắt vốn là Mạch ma thuật tiêu biểu sánh ngang với ngôn từ, nên có rất nhiều Huyết Tộc sở hữu Ma Nhãn.@
 ` Thứ mà chúng tôi sở hữu phần lớn là Ma Nhãn Mị Hoặc.@
 ` Không phải chúng tôi mị hoặc đối phương khi nhìn họ, mà là mị hoặc những kẻ trót nhìn vào mắt chúng tôi. Ma Nhãn của một ma cà rồng hùng mạnh có thể thông qua nhãn cầu mà dội thẳng ý chí của mình vào não bộ đối phương để khống chế hoàn toàn suy nghĩ, nhưng Ma Nhãn của Tử Đồ thì không có được sức mạnh đến mức ấy đâu.」\
 
@@ -148184,7 +148184,7 @@ ld c,":a;image\tachi\ark_t02.jpg",%type_crossfade_fst
 ` Tôi còn chưa kịp tiêu hóa hết mớ kiến thức này, thế mà Arcueid vẫn cứ thao thao bất tuyệt chẳng thèm bận tâm.\
 
 `「Rồi, tiếp nhé.@
-` Chuyện chỉ liếc nhìn là làm đối phương bất động, đó là một loại Ma Nhãn đấy. Mắt cũng là một mạch ma thuật tiêu biểu ngang hàng với lời nói, nên nhiều Huyết Tộc sở hữu Ma Nhãn lắm.@
+` Chuyện chỉ liếc nhìn là làm đối phương bất động, đó là một loại Ma Nhãn đấy. Mắt cũng là một Mạch ma thuật tiêu biểu ngang hàng với lời nói, nên nhiều Huyết Tộc sở hữu Ma Nhãn lắm.@
 ` Thứ bọn tôi sở hữu đa phần là Ma Nhãn Mị Hoặc.@
 ` Không phải bọn tôi mê hoặc kẻ mình nhìn vào, mà là kẻ nào lỡ nhìn vào mắt bọn tôi sẽ bị mê hoặc. Ma Nhãn của ma cà rồng hùng mạnh có thể từ nhãn cầu giáng thẳng ý chí của mình vào não bộ đối phương, thao túng hoàn toàn suy nghĩ của họ, nhưng Ma Nhãn của Tử Đồ thì không đủ sức làm tới mức đó đâu.」\
 
@@ -149917,7 +149917,7 @@ br
 `「Hà―――――a」@
 br
 ` Chó đen lao thẳng về phía tôi.@
-` Trên thân thể chúng hiện rõ vô số đường tử, và ngay vầng trán là một điểm tử.@
+` Trên thân thể chúng hiện rõ vô số Đường Tử, và ngay vầng trán là một điểm tử.@
 br
 `――――Vậy mà.@
 br
@@ -149969,7 +149969,7 @@ br
 
 ` Đến chính tôi cũng phải thán phục bản thân.@
 ` Tựa như một cỗ máy sinh ra chỉ để cắt chém, tôi cắm lưỡi dao vào giữa trán con chó ngay trước mắt mà không một động tác thừa.@
-` Bởi đó chính là 『điểm tử』 của con chó đầu tiên.@
+` Bởi đó chính là 『Điểm tử』 của con chó đầu tiên.@
 ` Thông thường, dù não bộ bị phá hủy thì cơ bắp vẫn sẽ cố thực hiện mệnh lệnh mà não đã phát ra.@
 ` Dù có đâm xuyên đầu, hàm răng của con chó đen vẫn sẽ cắn đứt cổ tôi.@
 br
@@ -150242,7 +150242,7 @@ br
 ` Vậy thì việc cần làm chỉ có một.@
 ` Tôi vươn cánh tay còn lại ra.@
 ` Gỡ con dao khỏi những ngón tay đẫm máu, tôi dùng cánh tay còn cử động được nắm chặt lại.@
-` Cứ thế, tôi đâm xuyên qua 『điểm tử』 trên ngực con chó đen.\
+` Cứ thế, tôi đâm xuyên qua 『Điểm tử』 trên ngực con chó đen.\
 
 ;S.E."剣「ザシュ」"
 wave se5
