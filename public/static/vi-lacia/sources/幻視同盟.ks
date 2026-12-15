@@ -1544,7 +1544,7 @@ Chắc đó là bằng chứng cho thấy vụ người thứ hai đã diễn ra
 「――――――――――」[l][r]
  Shiki-san…… thoáng lộ vẻ khó xử rồi bảo,[r]
 「Được rồi.[l] Mình đi ăn cơm trước đã nhé.[l] Coi như tiền bịt miệng, anh khao em.」[l][r]
- Anh nói ra một câu khiến tôi nghe mà mừng rơn cả người.
+ Anh ấy nói ra một câu khiến tôi nghe mà mừng rơn cả người.
 @pg
 *page168|幻視同盟
 「À…… khoan đã nào.[l] Trước hết thì――」[l][r]
@@ -1553,8 +1553,8 @@ Chắc đó là bằng chứng cho thấy vụ người thứ hai đã diễn ra
 ……Thời buổi này mà vẫn dùng ví khóa kẹp kiểu cũ thì đúng là đáng nể thật đấy, cơ mà bên trong chỉ nằm trơ trọi đúng một đồng xu năm trăm yên thì sức công phá còn khủng khiếp hơn gấp bội.
 @pg
 *page169|幻視同盟
-「………Mì soba đứng ăn ấy, em có thích không?」[l][r]
- Anh khẽ lẩm bẩm bằng chất giọng nhỏ xíu như sắp tan biến đi mất.[l][r]
+「………Mì soba ăn đứng ấy, em có thích không?」[l][r]
+ Anh ấy khẽ lẩm bẩm bằng chất giọng nhỏ xíu như sắp tan biến đi mất.[l][r]
 「――――――Phải rồi nhỉ.[l] Nói gì thì nói, con gái làm sao mà chịu đi ăn mì soba đứng cho nổi cơ chứ.」[l][r]
 「À――ơ, chuyện đó――」[l][r]
  Tôi cuống cuồng vắt óc nghĩ xem nên nói gì cho phải.[l][r]
@@ -1571,7 +1571,7 @@ Chắc đó là bằng chứng cho thấy vụ người thứ hai đã diễn ra
 @r
 「Thế à.[l] Vậy thì, đi theo anh nào.」[l][r]
 @r
- Anh nói nghe thật vui vẻ như thế, rồi cất bước đi trước.[l][r]
+ Anh ấy nói nghe thật vui vẻ như thế, rồi cất bước đi trước.[l][r]
 @textoff
 @blackout vague=16 rule=シャッター左から time=400
 @fadein file=ima_22 vague=16 rule=シャッター左から time=400

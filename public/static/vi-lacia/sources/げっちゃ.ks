@@ -127,7 +127,7 @@ Mà vốn dĩ nguồn gốc của tụi mình cũng giống nhau cả thôi mà.
 「Hừ, làm gì có chuyện đó.[l][r]
  Tôi chỉ thưởng thức máu như một phần trong bữa ăn hằng ngày thôi.[l][r]
  Akiha đây chỉ là một thực khách sành ăn tinh nghịch, có gu hơi khác người chút nhưng biết thưởng thức ngon dở thôi nhé.[l][r]
- Tôi khác hẳn về căn bản với cái kẻ căn bản đã chẳng phải con người kia, nên xin đừng có tự nhận là đồng loại với tôi.」[l][r]
+ Tôi khác hẳn từ trong gốc rễ với cái kẻ vốn dĩ đã chẳng phải con người kia, nên xin đừng có tự nhận là đồng loại với tôi.」[l][r]
 @ld pos=l file=ark_t05d time=0
 「―――Ồ.[l][r]
 Nói hay lắm, cơ mà hồi đó trông Em gái có vẻ khoái chí lắm kia mà.[l][r]
@@ -194,7 +194,7 @@ Lại còn là việc thời vụ chỉ làm đúng hôm nay, vỏn vẹn chừn
 @texton
 「……Đáng nể thật.[l][r]
  Chính những hoạt động cần mẫn thế này mới kéo thêm fan về cho mình, hay nói đúng hơn là vì không để lộ sơ hở nên bất khả chiến bại.[l][r]
- Kiểu như bắn Tia Biiim Mê Hoặc――![l][r]
+ Kiểu như bắn Tia Bi――m Mê Hoặc――![l][r]
 ……kiểu kiểu vậy ấy.」[l][r]
 @ld pos=r file=ark_t06 time=0
 「…………Đồng cảm sâu sắc.[l][r]
@@ -491,9 +491,9 @@ Lúc đó trông em vui ra mặt vì được chăm bẵm cho Shiki-san cơ mà 
 @ld pos=r file=cel_t01a time=0
 「Tôi nhớ chứ ạ.[l][r]
  Hình như là thế này nè,[r]
- Vầng Trăng Thủy Tinh / Glass Moon[r]
- Hắc Thú I / Six Six Six[r]
- Hồng Nguyệt Đỏ Thắm / Crimson Air[r]
+ Vầng Trăng Pha Lê / Glass Moon[r]
+ Quái Thú Đen I / Six Six Six[r]
+ Vầng Trăng Đỏ Thẫm / Crimson Air[r]
  Tĩnh Mộng / cizumu[r]
  Trầm Mộng / cizumu[r]
  kiểu kiểu như vậy đấy.」
@@ -611,7 +611,7 @@ Hình như vừa nghe thấy giọng của kẻ ít tư cách nói câu đó nh�
 「Á, ư――――― Akiha-sama, chẳng lẽ…… đã xem mất rồi sao ạ?」[l][r]
 @ld pos=l file=aki_t04b time=0
 「Cứ yên tâm đi.[l][r]
-Arc-and-Ciel-san vẫn chưa xem đâu.[l][r]
+L'Arc-en-Ciel-san vẫn chưa xem đâu.[l][r]
 Chà, tùy vào thái độ của Kohaku mà tôi có thể giữ kín chuyện này với Arcueid-san và Senpai giùm cho đấy?」[l][r]
 @ld pos=r file=koha_t12 time=0
 「Hự―――― xem luôn tới tận phần đó rồi sao ạ…… Hu hu, từ nay em xin thề sẽ càng trung thành tận tụy hơn nữa ạ!」[l][r]
@@ -624,7 +624,7 @@ Vai phụ thì cứ an phận vai phụ, ra khu vườn ngoài cửa sổ kia m�
 *page36|げっちゃ
 @ld pos=r file=koha_t03b time=0
 「Vâng.[l][r]
- Chẳng phải lúc Arcueid-san và Shiki-san đang tình tứ bên nhau thì tự dưng có năm vị xác sống kéo tới hay sao ạ?[l][r]
+ Chẳng phải lúc Arcueid-san và Shiki-san đang tình tứ bên nhau thì tự dưng có năm vị Tử Giả kéo tới hay sao ạ?[l][r]
  Rốt cuộc chuyện đó là thế nào vậy ạ?[l][r]
  Chuyện xảy ra vào ngày thứ mười trong route của Arcueid-san ấy ạ.」[l][r]
 @ld pos=l file=ark_t03 time=0
@@ -647,7 +647,7 @@ Vâng, giờ có bị mắng là lòng dạ đen tối thâm độc thì tôi c�
  Ủa, chuyện đó là do Ciel-san làm sao ạ?」[l][r]
 @ld pos=l file=ark_t01a time=0
 「Phải đấy.[l][r]
- Cô ta bảo quản cơ thể đám xác sống mà tôi tiện đà nghiền nát hồi ngày thứ chín, rồi đứng trên đèn đường giật dây điều khiển chúng thôi.[l][r]
+ Cô ta bảo quản cơ thể đám Tử Giả mà tôi tiện đà nghiền nát hồi ngày thứ chín, rồi đứng trên đèn đường giật dây điều khiển chúng thôi.[l][r]
  Dù sao thuật chiêu hồn ấy mà, với đứa con gái của Roa như cô thì dễ ợt còn gì nữa.」[l][r]
 @ld pos=r file=cel_t12 time=0
 「……Chẳng dễ dàng chút nào đâu, nhưng mà thôi, tầm bảy phần đúng như lời cô nói đấy.」[l][r]
@@ -1096,7 +1096,7 @@ Có vẻ nãy giờ cũng ngồi nán lại hơi lâu rồi thì phải.」[l][r
 À, không khéo tối nay lại chạm mặt Hisui nữa cũng nên nhỉ?」[l][r]
 @ld pos=l file=his_t17 time=0
 「……Arcueid-sama.[l][r]
-Xin hãy ngừng việc cứ thường xuyên lẻn vào phòng Shiki-sama như thế đi ạ.」
+Xin đừng cứ thường xuyên lẻn vào phòng Shiki-sama như thế nữa ạ.」
 @pg
 *page60|げっちゃ
 「Rồi rồi, đùa thôi mà.[l][r]

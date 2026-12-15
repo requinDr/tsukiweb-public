@@ -57,7 +57,7 @@
         "09a": "[b][i]9 / Vầng trăng đỏ thẫm I",
         "10a": "[b][i]10 / Vầng trăng đỏ thẫm II",
         "11a": "[b][i]11 / Đêm hung sát",
-        "11b": "[b][i]Kem",
+        "11b": "[b][i]11 / Kem",
         "12a": "[b][i]12 / Thế giới của Mặt Trăng",
         "13a": "[b][i]Nguyệt Cơ",
         "13b": "[b][i]Vầng trăng lúc bình minh"
@@ -83,9 +83,9 @@
         "07a": "[b][i]7 / Vết cào trong suốt",
         "07b": "[b][i]7 / Sát nhân quý",
         "08a": "[b][i]8 / 「Chết」.",
-        "09a": "[b][i]9 / Thể xác lưu ly I",
-        "10a": "[b][i]10 / Thể xác lưu ly II",
-        "11a": "[b][i]11 / Thể xác lưu ly III",
+        "09a": "[b][i]9 / Thân xác rực cháy I",
+        "10a": "[b][i]10 / Thân xác rực cháy II",
+        "11a": "[b][i]11 / Thân xác rực cháy III",
         "12a": "[b][i]12 / Giấc mộng ban ngày",
         "13a": "[b][i]13 / Kén tơ vàng",
         "14a": "[b][i]Vầng trăng giữa trưa",
@@ -224,7 +224,7 @@
       "center": "[center][font=serif][left=5/]Sản xuất / [left=3/]TYPE-MOON"
     },
     {
-      "center": "[center][font=serif][left=5/]Bản dịch tiếng Việt / [left=3/]Lacia1803",
+      "center": "[center][font=serif][left=5/]Bản dịch tiếng Việt / [left=3/]lacioris",
       "delay": 4300
     },
     {
@@ -641,7 +641,7 @@
       "2. ……Không, tránh gặp mặt lúc này thì tốt hơn."
     ],
     "f358": [
-      "1. Bàn với Ciel về chuyện đêm qua.",
+      "1. Bàn với Ciel-senpai về chuyện đêm qua.",
       "2. ……Tôi sẽ không làm chuyện vô ích đó."
     ],
     "f399": [
