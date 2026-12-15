@@ -11,6 +11,9 @@
       "pd_one_b": "#000000$c`[center][noline][font=serif]Ngày thứ nhất / 2`",
       "pd_two": "#000000$c`[center][noline][font=serif]Ngày thứ hai`",
       "pd_three": "#000000$c`[center][noline][font=serif]Ngày thứ ba`"
+    },
+    "dir": {
+      "tachi/osiete": "./"
     }
   },
   "scenario": {
@@ -41,7 +44,7 @@
         "09a": "[b][i]9 / Quỷ hút máu",
         "10a": "[b][i]10 / Đêm nhiệt đới",
         "11a": "[b][i]11 / Kính viễn vọng",
-        "12a": "[b][i]12 / Một màn hạ màn",
+        "12a": "[b][i]12 / Một hồi hạ màn",
         "13a": "[b][i]Giấc ngủ trưa êm ấm",
         "13b": "[b][i]Tiếng chim chích lau phương xa"
       },
@@ -81,7 +84,7 @@
         "05a": "[b][i]5 / Sát nhân quỷ I",
         "06a": "[b][i]6 / Sát nhân quỷ II",
         "07a": "[b][i]7 / Vết cào trong suốt",
-        "07b": "[b][i]7 / Sát nhân quý",
+        "07b": "[b][i]7 / Sát Nhân Quý",
         "08a": "[b][i]8 / 「Chết」.",
         "09a": "[b][i]9 / Thân xác rực cháy I",
         "10a": "[b][i]10 / Thân xác rực cháy II",
@@ -97,7 +100,7 @@
         "06b": "[b][i]VI / Tương Lai Thị, Tương Lai Tử",
         "07a": "[b][i]7 / Ngã tư Phùng Ma I",
         "08a": "[b][i]8 / Ngã tư Phùng Ma II",
-        "09a": "[b][i]9 / Giấy gấp",
+        "09a": "[b][i]9 / Giấy gấp (Origami)",
         "10a": "[b][i]10 / Lung Phát",
         "11a": "[b][i]11 / Thất Dạ (Nanaya)",
         "12a": "[b][i]GIẤC MƠ DƯỚI NẮNG"
@@ -239,8 +242,8 @@
   ],
   "plus_disc_scenario": {
     "pd_alliance": "Đồng Minh Ảo Thị",
-    "pd_geccha": "Geccha",
-    "pd_geccha2": "Geccha 2",
+    "pd_geccha": "Geccha (Nguyệt Trà)",
+    "pd_geccha2": "Geccha 2 (Chân · Yumizuka Mộng Tưởng 3)",
     "pd_experiment": "Phòng Thí Nghiệm Kiệt Tác Của Kinoko"
   },
   "choices": {

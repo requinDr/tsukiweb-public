@@ -44,7 +44,7 @@
 @pg
 *page9|真・弓塚夢想3
 @ld pos=right file=ark_t30 index=2000 time=200
- Hửm hửm?[l] Bắt nhầm sóng rồi sao meo?[l] Rõ ràng nghe đồn ở đây có một kẻ bại khuyển đáng thương đến cả Melty cũng chẳng được góp mặt cơ mà nhỉ meo?
+ Hửm hửm?[l] Bắt nhầm sóng rồi sao meo?[l] Rõ ràng nghe đồn ở đây có một kẻ bại khuyển (Rose Dog) đáng thương đến cả Melty cũng chẳng được góp mặt cơ mà nhỉ meo?
 @pg
 *page10|真・弓塚夢想3
 @ld pos=left file=stk_t11 index=1000 time=200
@@ -143,7 +143,7 @@ Từ giờ trở đi, ngươi sẽ phải đối mặt với kịch bản quá k
 @r
 @r
 @r
- 1. Phim mở màn ~ Live show trực tiếp của Neco-Arc[r]
+ 1. Phim mở màn ―― Live show trực tiếp của Neco-Arc[r]
  2. Trao tặng hoa tươi[r]
  3. Phần sáng: Công bố thiết lập Melty Blood[r]
  4. Ăn trưa[r]

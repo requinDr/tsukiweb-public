@@ -16192,7 +16192,7 @@ ld c,":a;image\tachi\ark_t01b.jpg",%type_crossfade_fst
 `「Hả―――? À, nhắc mới nhớ đúng là vậy thật. Trên các tòa nhà tôi chỉ thấy mỗi 『đường』 thôi.」@
 ` ……Hồi ở khách sạn thì thấy được, nhưng đó là kết quả của cơn đau đầu đến suýt ngất đi cơ mà.@
 `「Đoán không sai mà. Cậu là sinh vật, nên đâu thể hiểu được cái chết của khoáng vật.@
-` Cho nên muốn 『nhìn』 thấy cái chết của khoáng vật, trước hết phải kết nối vào mạch để có cùng định hướng với chúng. Bởi muốn 『nhìn』 thì buộc phải 『thấu hiểu』 mà.」\
+` Cho nên muốn 『nhìn』 thấy cái chết của khoáng vật, trước hết phải kết nối vào mạch dẫn để có cùng định hướng với chúng. Bởi muốn 『nhìn』 thì buộc phải 『thấu hiểu』 mà.」\
 
 ; 中央<夜>=アルクェイド:特殊立ち絵（後ろ姿）<クロスフェード(速)>
 ld c,":a;image\tachi\ark_t06.jpg",%type_crossfade_fst
@@ -24625,7 +24625,7 @@ cl c,%type_lshutter_mid
 
 ` Arcueid không hề ngoái lại, cô rời khỏi con hẻm bằng những bước chân có phần yếu ớt.@
 `「………………」@
-` Bản thân tôi lúc này chẳng thể nào giữ cô ấy lại được.@
+` Tôi lúc này chẳng thể nào giữ cô ấy lại được.@
 ` Cảm giác chạm vào Arcueid dường như vẫn còn vương trên đôi tay tôi.\
 
 `「―――Ngu ngốc. Mày đúng là thằng đại ngu ngốc mà, Shiki.」@
@@ -29110,7 +29110,7 @@ bg "image\bg\bg_11d.jpg",%type_crossfade_slw
 ` Bóng người đang tiến tới.@
 ` Dưới ánh trăng, bóng người kia có vẻ là một gã đàn ông.@
 ` 『Điểm tử』 đang phập phồng như một trái tim ngay giữa cơ thể gã.@
-` Bên trong cơ thể gã, vô số 『Đường tử』 chằng chịt giăng khắp tựa như dây cáp máy móc.\
+` Bên trong cơ thể gã, vô số 『Đường Tử』 chằng chịt giăng khắp tựa như dây cáp máy móc.\
  
 `「―――――――――――――――――――」@
 br
@@ -45016,7 +45016,7 @@ monocro #ff00ff
 ` Tôi tháo kính ra.@
 `「………Ư.」@
 ` Thái dương nhói lên một cơn đau đầu nhẹ.@
-` Đổi lại cơn đau ấy, tôi lờ mờ nhìn thấy những 『đường tử』 hiện lên trên mặt đất và tường nhà.\
+` Đổi lại cơn đau ấy, tôi lờ mờ nhìn thấy những 『Đường Tử』 hiện lên trên mặt đất và tường nhà.\
 
 
 ; 街・繁華街（死の線あり）<左シャッター(遅)>
@@ -45050,15 +45050,15 @@ ld c,":a;image\tachi\man_t03.jpg",%type_lshutter_mid
 ` Chân tôi bất giác lùi lại một bước.\
 
 ` ……Cái gì thế kia, thứ đó.@
-` Đúng là bất kỳ con người nào cũng có 『đường tử』.@
+` Đúng là bất kỳ con người nào cũng có 『Đường Tử』.@
 ` Nhưng số lượng chỉ đếm xuể trên đầu ngón tay, theo nghĩa nào đó thì tựa như họa tiết hình học vậy.@
 br
 ` Vậy mà―――thứ đó, là cái gì chứ.@
-` Khắp cơ thể gã chằng chịt những 『đường tử』. Những 『đường tử』 nổi cộm lên hệt như tĩnh mạch và động mạch, che kín đến mức tôi thậm chí không còn nhận ra diện mạo của người đàn ông ấy nữa.\
+` Khắp cơ thể gã chằng chịt những 『Đường Tử』. Những 『Đường Tử』 nổi cộm lên hệt như tĩnh mạch và động mạch, che kín đến mức tôi thậm chí không còn nhận ra diện mạo của người đàn ông ấy nữa.\
 
 `「――――Hự.」@
 ` Cơn buồn nôn chực trào.@
-` Trên cái thứ mang hình người phủ kín những 『đường tử』 đen ngòm như nét vẽ nguệch ngoạc kia, khắp nơi đều hiện ra những 『điểm tử đen』 như đang rỉ máu ――――@
+` Trên cái thứ mang hình người phủ kín những 『Đường Tử』 đen ngòm như nét vẽ nguệch ngoạc kia, khắp nơi đều hiện ra những 『điểm tử đen』 như đang rỉ máu ――――@
 ; 中央を消去<左シャッター(遅)>
 cl c,%type_lshutter_slw
 ; 中央<夜>=アルクェイド:特殊立ち絵（後ろ姿）<クロスフェード(速)>
@@ -52789,7 +52789,7 @@ br
 br
 br
 br
-` Bởi tôi vẫn còn nhìn thấy những 『đường tử』,
+` Bởi tôi vẫn còn nhìn thấy những 『Đường Tử』,
 br
 `――――Thịch.\
 
@@ -52906,7 +52906,7 @@ wavestop
 bg "image\bg\bg_11c.jpg",%type_crossfade_mid
 
 `「A……」@
-` Những đường chết đã biến mất.@
+` Những Đường Tử đã biến mất.@
 ` Cơn đau đầu đã dứt kể từ lúc tôi nhắm mắt, nên đến giờ―――tôi mới có thể nhìn rõ mặt Senpai.\
 
 `「Cảm ơn Senpai. Giờ thì em trở lại bình thường rồi.」@
@@ -54922,7 +54922,7 @@ br
 ` Tiếng thở hổn hển như dã thú tràn ngập khắp phòng.@
 ` Đầu tôi đau buốt.@
 ` Hình như tôi đã đánh rơi cặp kính ở đâu đó mất rồi.@
-` Khắp căn phòng giăng đầy những 『đường tử』, buồn nôn không chịu nổi.\
+` Khắp căn phòng giăng đầy những 『Đường Tử』, buồn nôn không chịu nổi.\
 
 ` Hộc, hộc, hộc.@
 br
@@ -56214,7 +56214,7 @@ wave se11
 ` Két, ké-ét.@
 ` Nhưng thế này cũng đã tới giới hạn.@
 ` Ngay từ đầu―――tôi đã biết mình chẳng đời nào thắng nổi Arcueid.@
-` Huống chi, vũ khí duy nhất của tôi là 『đường tử』 lại chẳng hề nhìn thấy.@
+` Huống chi, vũ khí duy nhất của tôi là 『Đường Tử』 lại chẳng hề nhìn thấy.@
 br
 ` Tôi chẳng có cách nào làm tổn thương cô ấy.@
 ` Trước đây Arcueid từng nói.@
@@ -56229,7 +56229,7 @@ bg "image\bg\ima_10.jpg",%type_lshutter_fst
 
 `「Khự――――!」@
 ` Tôi gắng gượng tiếp đất rồi lại giương dao lên.@
-` Dù có dán mắt nhìn cỡ nào, trên thân thể Arcueid vẫn chẳng thấy lấy một 『đường tử』.@
+` Dù có dán mắt nhìn cỡ nào, trên thân thể Arcueid vẫn chẳng thấy lấy một 『Đường Tử』.@
 `「Khốn khiếp, cô ấy vô lý đến mức nào vậy chứ……!」@
 `――――Chẳng sai một chút nào.@
 ` Trong màn đêm thiếu vắng ân huệ của mặt trời này.@
@@ -58864,7 +58864,7 @@ bg "image\bg\bg_27b.jpg",%type_nowaitdisp
 
 `「……Ra vậy…… Vậy thì, cơn đau đầu lúc ấy là……」@
 ` Cơn đau đầu khi tôi chém giết với Roa.@
-` Cái đêm tôi chẳng nhớ mình tháo kính ra khi nào mà 『đường tử』 vẫn hiện lên, rồi được Ciel-senpai tìm kính giúp.@
+` Cái đêm tôi chẳng nhớ mình tháo kính ra khi nào mà 『Đường Tử』 vẫn hiện lên, rồi được Ciel-senpai tìm kính giúp.@
 br
 ` Kể từ lúc đó, tôi―――dù có đeo kính, bất kể ý muốn của bản thân thì 『đường lằn』 vẫn cứ hiện ra rồi sao.\
 
@@ -61464,7 +61464,7 @@ ld c,":a;image\tachi\ari_t01.jpg",%type_crossfade_fst
 
 `「Yo. Nói chuyện xong xuôi rồi hả?」@
 `「……Ừ, hình như chỉ là nhận nhầm người thôi mà…… cơ mà này, Arihiko.」@
-`「Ừ. Yumizuka với bọn mình học chung cấp hai đấy. Tiện thể nói luôn, hồi năm hai, năm ba sơ trung, rồi cả năm hai cao trung bây giờ, tính ra là chung lớp suốt ba năm trời rồi đấy!」@
+`「Ừ. Yumizuka với bọn mình học chung cấp hai đấy. Tiện thể nói luôn, hồi năm hai, năm ba cấp hai, rồi cả năm hai cao trung bây giờ, tính ra là chung lớp suốt ba năm trời rồi đấy!」@
 `「――――Cái.」@
 ` Dường như đã đoán trước được câu hỏi của tôi, Arihiko buông lời đáp với vẻ mặt đầy ngán ngẩm.@
 `「S-Sao mày lại biết tỏng điều tao định hỏi thế hả?」\
@@ -78428,7 +78428,7 @@ br
 br
 `―――Chỉ nhìn thôi cũng đủ khiến đầu óc tôi trắng xóa.\
 
-` Một sự Lược Đoạt tột cùng.@
+` Một sự cướp đoạt tột cùng.@
 ` Sự bại đức ngự nơi đỉnh điểm.@
 ` Thứ đó, khiến ngay cả kẻ đứng nhìn cũng phải sục sôi.@
 ` Dẫu cho đó là thứ khoái lạc mang dấu trừ, thì cảm giác sục sôi bốc cháy dường như chẳng hề đổi thay.\
@@ -78936,7 +78936,7 @@ br
 br
 `―――Chỉ nhìn thôi cũng đủ khiến đầu óc tôi trắng xóa.\
 
-` Một sự Lược Đoạt tột cùng.@
+` Một sự cướp đoạt tột cùng.@
 ` Sự bại đức ngự nơi đỉnh điểm.@
 ` Điều đó làm sôi sục cả kẻ đứng nhìn.@
 ` Dẫu cho đó là thứ khoái lạc mang dấu trừ, thì cảm giác sục sôi bốc cháy dường như chẳng hề đổi thay.\
@@ -79160,7 +79160,7 @@ br
 ` Phải chăng hành vi ấy kích thích đến mức nhường này sao.@
 ` Những ngón tay cắm phập vào ngực cái xác.@
 ` Tiếng máu thịt bị nghiền nát, tiếng xương cốt vỡ vụn.@
-` Tiếng trái tim bị móc phui ra bằng tay không.\
+` Tiếng trái tim bị moi ra bằng tay không.\
 
 ;S.E."心音"
 wave se0
@@ -79174,7 +79174,7 @@ br
 br
 `―――Chỉ nhìn thôi, mà đầu óc tôi đã trắng xóa.\
 
-` Một sự Lược Đoạt tột cùng.@
+` Một sự cướp đoạt tột cùng.@
 ` Một sự bại đức chạm tới đỉnh điểm.@
 ` Thứ đó, đến cả kẻ đứng nhìn cũng phải nóng rực lên.@
 ` Dẫu cho đó là thứ khoái lạc mang dấu âm, thì việc làm người ta nóng rực lên dường như cũng chẳng có gì khác biệt.\
@@ -79507,7 +79507,7 @@ waveloop se1
 ` Cảm giác khi cắn xé da thịt.@
 ` Khoái cảm như muốn thiêu rụi cả não tủy khi giết chết một con người.@
 ` ……Tại sao những từ ngữ đó lại chân thực đến thế này?@
-` Thậm chí tôi còn nhớ rõ mồn một cảm giác khi móc phui quả tim ra thành tiếng.\
+` Thậm chí tôi còn nhớ rõ mồn một cảm giác khi moi quả tim ra thành tiếng.\
 
 `「Ha, a――――――」@
 ` Tôi chịu, chẳng thể nào biết nổi thứ đó có phải là 『khoái cảm』 hay không.@
@@ -84402,8 +84402,8 @@ bg "image\bg\ima_17.jpg",%type_crossfade_mid
 
 ` Trở thành người thừa kế nhà Tohno đồng nghĩa với việc phải chịu một nền giáo dục gò bó đến ngột ngạt.@
 ` Tôi ghét điều đó nên chỉ thích sống tự do, chẳng nhớ nổi đã bị cha cằn nhằn bao nhiêu lần.@
-` Đúng lúc ấy, tôi gặp tai nạn khiến cơ thể trở nên ốm yếu bệnh tật, và cha coi đó là cơ hội trời cho để ruồng bỏ tôi. Ông ta bảo rằng 『Dù có là trưởng nam đi nữa, ta cũng không thể giao quyền thừa kế cho một kẻ chẳng biết sẽ chết lúc nào』 hay đại loại vậy.@
-` Tiếc là trái với dự liệu của cha, tôi lại bình phục trở lại, nhưng khi ấy vị trí thừa kế nhà Tohno đã được ấn định cho Akiha rồi.\
+` Đúng lúc ấy, tôi gặp tai nạn khiến cơ thể suy nhược bệnh tật, và cha coi đó là cơ hội trời cho để ruồng bỏ tôi. Ông ta bảo rằng 『Dù có là trưởng nam đi nữa, ta cũng không thể giao quyền thừa kế cho một kẻ chẳng biết sẽ chết lúc nào』 hay đại loại vậy.@
+` Tiếc là trái với dự liệu của cha, tôi lại bình phục, nhưng khi ấy vị trí thừa kế nhà Tohno đã được ấn định cho Akiha rồi.\
 
 ` Akiha vốn đã được nuôi dạy nghiêm khắc để xứng đáng là tiểu thư nhà Tohno, kể từ lúc đó dường như càng bị rèn giũa khắt khe hơn.@
 ` Ngày trước――trước khi gặp tai nạn, tôi vẫn cùng Akiha chơi đùa ngoài sân vườn dinh thự, nhưng từ dạo ấy đến giờ tôi chưa từng gặp lại em ấy một lần nào nữa.\
@@ -84725,7 +84725,7 @@ bg "image\bg\bg_31b.jpg",%type_crossfade_fst
 
 
 ` Hộc, hộc, hộc, hộc.@
-` Hơi thở tôi trở nên dồn dập.@
+` Hơi thở tôi dồn dập.@
 ` Trước mắt là một xác chết.@
 ` Trên tay tôi, là con dao đẫm máu.\
 
@@ -86848,14 +86848,14 @@ monocro #0000ff
 bg "image\bg\bg_03c.jpg",%type_crossfade_fst
 
 `「……Ư.」@
-` Kèm theo một cơn đau đầu nhẹ, những 『đường tử』 nổi rõ trong tầm nhìn.@
-` Những 『đường tử』 nơi vạn vật dễ bề sụp đổ.@
+` Kèm theo một cơn đau đầu nhẹ, những 『Đường Tử』 nổi rõ trong tầm nhìn.@
+` Những 『Đường Tử』 nơi vạn vật dễ bề sụp đổ.@
 ` Thứ chỉ cần rạch qua là đồ vật sẽ đứt lìa.\
 
 `「……Lúc cứu Yumizuka thì chỉ mải cuống cuồng, chứ……」@
 ` Bình tĩnh lại rồi tháo kính ra thế này, tôi lại một lần nữa nhận thức rõ đôi mắt mình dị thường đến mức nào.@
 `「……Giờ thì, cửa sổ nào có đường tử nằm ngay ổ khóa đâu rồi……」@
-` Dù nói là có thể cắt đứt mọi thứ, nhưng tôi chỉ cắt được ở những nơi nhìn thấy 『đường tử』.@
+` Dù nói là có thể cắt đứt mọi thứ, nhưng tôi chỉ cắt được ở những nơi nhìn thấy 『Đường Tử』.@
 ` Nếu cắt toạc cả bức tường hay cửa sổ thì ngày mai thể nào cũng to chuyện. Phải hạn chế phạm vi cắt ở mức tối thiểu mới được.\
 
 `「A, vừa hay có một cái. Thế này là…… được rồi.」@
@@ -86968,7 +86968,7 @@ cl c,%type_crossfade_fst
 
 `「Ư………!」@
 ` Cảm giác buồn nôn ập đến, tôi vội lấy tay bịt miệng.@
-` Người đàn ông…… Khắp cơ thể của gã đàn ông xa lạ đó chằng chịt những 『đường tử』.@
+` Người đàn ông…… Khắp cơ thể của gã đàn ông xa lạ đó chằng chịt những 『Đường Tử』.@
 ` Quái dị tựa như toàn bộ mạch máu trên người gã đang nổi phồng lên.@
 `「―――――Gi.」@
 ` Gã đàn ông chậm rãi, hệt như một thước phim quay chậm, từng bước tiến về phía tôi.\
@@ -86976,7 +86976,7 @@ cl c,%type_crossfade_fst
 `「Này――――xin hỏi ai đó?」@
 ` Tôi lấy hết can đảm cất tiếng gọi.@
 ` ……Đúng là kỳ quái thật đấy, nhưng đôi mắt của tôi còn kỳ quái hơn nhiều.@
-` Dù là lần đầu thấy một kẻ có 『đường tử』 chằng chịt khắp người như vậy, nhưng chỉ cần không có những đường ấy thì gã vẫn là một con người bình thường.@
+` Dù là lần đầu thấy một kẻ có 『Đường Tử』 chằng chịt khắp người như vậy, nhưng chỉ cần không có những đường ấy thì gã vẫn là một con người bình thường.@
 `「―――Gi―――gigi.」@
 ` Gã đàn ông đang lầm bầm gì đó.@
 ` Nhưng thứ đó chẳng thành tiếng cũng chẳng ra âm, tôi không tài nào nghe rõ được.\
@@ -87752,7 +87752,7 @@ br
 br
 ` Vậy thì chỉ có một câu trả lời duy nhất.@
 ` Giết.@
-` Dùng con dao đó cắt đứt 『đường tử』 hiện trên cổ Ciel, rồi giết.@
+` Dùng con dao đó cắt đứt 『Đường Tử』 hiện trên cổ Ciel, rồi giết.@
 ` Nếu muốn sống thì giết đi.@
 ` Giết. Giết. Giết. Giết. Giết. Giết―――@
 
@@ -93781,7 +93781,7 @@ ld c,":a;image\tachi\hal_t03.jpg",%type_crossfade_fst
 `「…………………」@
 ` Không cần phải trả lời.@
 ` Tôi nheo mắt lại.@
-` Chỉ việc trực tử 『đường tử』 của gã――――\
+` Chỉ việc trực tử 『Đường Tử』 của gã――――\
 
 bg "image\bg\bg_45d.jpg",%type_crossfade_fst
 
@@ -113393,7 +113393,7 @@ play "*2"
 
 `「Đúng không nào? Shiki-sama cứ việc vui vẻ, phấn chấn lên chứ ạ.@
 ` ……Này Shiki-sama. Có lẽ Shiki-sama không nhận ra, nhưng trên người Shiki-sama có mùi hương của nắng ấm đấy ạ.@
-` Em rất thích một Shiki-sama như thế, và em tin từ nay về sau mình vẫn sẽ mãi yêu thương Shiki-sama.」@
+` Em rất thích một Shiki-sama như thế, và em tin từ nay về sau em vẫn sẽ mãi yêu thương Shiki-sama.」@
 ` Đôi mắt cô nhìn tôi thẳng thắn.@
 ` Đó là ánh mắt thực sự dịu dàng, luôn hướng về phía trước.@
 ` Chính Hisui mới là người mang hương nắng ấm.@
@@ -119091,8 +119091,8 @@ bg "image\bg\bg_41.jpg",%type_lshutter_fst
 
 
 ` Giờ chẳng phải lúc để câu nệ hình thức nữa.@
-` Tôi tháo kính ra để nhìn 『đường tử』.@
-` Dùng dao, tôi cắt đứt 『đường tử』 trên ổ khóa ngăn kéo.@
+` Tôi tháo kính ra để nhìn 『Đường Tử』.@
+` Dùng dao, tôi cắt đứt 『Đường Tử』 trên ổ khóa ngăn kéo.@
 ` Trong ngăn bàn là một tập tài liệu cũ được buộc bằng dây, cùng một cuốn sổ tay ghi chép.\
 
 ` Trước hết tôi lướt qua tập tài liệu cũ.@
@@ -125575,7 +125575,7 @@ bg "image\bg\bg_03c.jpg",%type_crossfade_fst
 
 
 ` Tháo kính ra, tôi siết chặt con dao trong tay.@
-` ……Đã bao nhiêu năm rồi tôi mới lại đối mặt với những 『đường tử』 này thế này nhỉ.@
+` ……Đã bao nhiêu năm rồi tôi mới lại đối mặt với những 『Đường Tử』 này thế này nhỉ.@
 ` Chưa từng một lần tôi nghĩ sẽ có ngày bản thân tự mình tháo chiếc kính Sensei trao cho.@
 ` Càng không bao giờ mơ đến việc―――nó lại là để đối đầu với chính em gái mình.\
 
@@ -125794,7 +125794,7 @@ bg "image\bg\bg_06c.jpg",%type_lshutter_fst
 ` Cơ thể Kohaku-san rơi xuống.@
 `「―――――――!」@
 ` Đỡ lấy cô ấy, tôi chạm vào gò má.@
-` Thân nhiệt vẫn còn đó. Hơi thở tuy yếu ớt nhưng chưa dứt. ……Trên người cô ấy, những 『đường tử』 đáng nguyền rủa chỉ hiện ra đếm trên đầu ngón tay.@
+` Thân nhiệt vẫn còn đó. Hơi thở tuy yếu ớt nhưng chưa dứt. ……Trên người cô ấy, những 『Đường Tử』 đáng nguyền rủa chỉ hiện ra đếm trên đầu ngón tay.@
 `「Hà――――――」@
 ` Nhẹ nhõm cả người, tôi đặt Kohaku-san xuống sàn.@
 `―――May quá. Thật sự…… Kohaku-san không gặp phải bất trắc gì, may quá rồi.\
@@ -127028,7 +127028,7 @@ waveloop se1
 ` Tôi hít một hơi thật sâu.@
 ` Dù vậy thì bất lợi vẫn nghiêng về phía tôi.@
 ` Akiha chỉ cần nhìn là đủ.@
-` Nhưng tôi thì phải nhìn thấy 『đường tử』 trên cơ thể Akiha, rồi vung dao rạch vào đó.@
+` Nhưng tôi thì phải nhìn thấy 『Đường Tử』 trên cơ thể Akiha, rồi vung dao rạch vào đó.@
 ` Thêm một động tác, nên dù đối phương đã vào tầm của mình cũng chưa chắc tôi đã nắm phần――――\
 
 ;S.E."足音「カツン、カツン」"
@@ -131048,7 +131048,7 @@ bg "image\bg\ima_12b.jpg",%type_nowaitdisp
 
 
 ` Đòn ấy, bên phía tôi đã nhanh hơn một bước.@
-` Trước khi lưỡi đoản đao của Senpai đâm sâu vào, con dao của tôi đã lướt qua 『đường tử』 hiện rõ trên cổ chị ấy.@
+` Trước khi lưỡi đoản đao của Senpai đâm sâu vào, con dao của tôi đã lướt qua 『Đường Tử』 hiện rõ trên cổ chị ấy.@
 br
 `「A―――――――」@
 br
@@ -131359,7 +131359,7 @@ br
 ` Yumizuka khẽ thì thầm.@
 `「――――?」@
 ` Tôi nghiêng đầu thắc mắc.@
-` Nhắc đến kỳ nghỉ đông năm hai sơ trung, đó là khoảng thời gian tôi thấy ngột ngạt ở nhà Arima nên toàn cố tình đăng ký học phụ đạo rồi nán lại trường.@
+` Nhắc đến kỳ nghỉ đông năm hai cấp hai, đó là khoảng thời gian tôi thấy ngột ngạt ở nhà Arima nên toàn cố tình đăng ký học phụ đạo rồi nán lại trường.@
 ` Bảo có nhớ không thì đúng là vẫn nhớ, nhưng tôi chẳng tài nào hiểu nổi vì sao cô ấy lại hỏi chuyện đó.\
 
 `「Biết ngay mà. Cậu là Tohno-kun cơ mà, mình chắc mẩm là cậu đời nào nhớ nổi rồi.」@
@@ -135394,7 +135394,7 @@ cl c,%type_lcartain_mid
 
 ; 翡翠 : 01～10 : 01_楽01（無表情な楽）<上シャッター(中)>
 ld c,":a;image\tachi\his_t16.jpg",%type_tshutter_mid
-`「Vô cùng xin lỗi mọi người. Hiện đang là giờ ăn trưa nên Sensei Chiteru đang nghỉ giải lao. Xin vui lòng chờ một lát cho đến khi cô ấy quay lại.」@
+`「Vô cùng xin lỗi mọi người. Hiện đang là giờ ăn trưa nên Chiteru-sensei đang nghỉ giải lao. Xin vui lòng chờ một lát cho đến khi cô ấy quay lại.」@
 
 ; アルクェイド : 01～10 : 01_楽01（基本的楽）<左シャッター(速)>
 ld l,":a;image\tachi\ark_t31a.jpg",%type_lshutter_fst
@@ -136730,7 +136730,7 @@ br
 ; アルクェイド : 01～10 : 01_楽01（基本的楽）<左シャッター(速)>
 ld l,":a;image\tachi\ark_t31a.jpg",%type_lshutter_fst
 
-`「Ể――. Nhưng vài năm nữa Shiki sẽ có biệt danh là Sát Nhân Quý cơ mà. Lúc ấy cậu còn hợp tác với Phục Thù Kị quét sạch Tử Đồ lia lịa luôn đấy――」@
+`「Ể――. Nhưng vài năm nữa Shiki sẽ có biệt danh là Sát Nhân Quý cơ mà. Lúc ấy cậu còn hợp tác với Phục Thù Kỵ quét sạch Tử Đồ lia lịa luôn đấy――」@
 br
 ` Arc-san này. Đó chỉ là mong muốn của cô thôi, chứ chưa có quyết định chính thức đâu.@
 ` Vậy thì Tohno-kun, em cứ mặc kệ kẻ ngoài rìa không có chút đất diễn nào ở tuyến này đi, và tiếp tục thưởng thức mạch truyện chính nhé.\
@@ -137592,7 +137592,7 @@ br
 ; アルクェイド : 01～10 : 01_楽01（基本的楽）<左シャッター(速)>
 ld l,":a;image\tachi\ark_t31a.jpg",%type_lshutter_fst
 
-`「Ể――. Nhưng vài năm nữa Shiki sẽ có biệt danh là Sát Nhân Quý cơ mà. Lúc ấy cậu còn hợp tác với Phục Thù Kị quét sạch Tử Đồ lia lịa luôn đấy――」@
+`「Ể――. Nhưng vài năm nữa Shiki sẽ có biệt danh là Sát Nhân Quý cơ mà. Lúc ấy cậu còn hợp tác với Phục Thù Kỵ quét sạch Tử Đồ lia lịa luôn đấy――」@
 br
 ` Arcueid-san à. Đó chẳng qua là mong muốn của cô thôi, chứ đâu phải chuyện đã định sẵn.@
 ` Vậy thì Tohno-kun, em cứ mặc kệ kẻ ngoài rìa không có chút đất diễn nào ở tuyến này đi, và tiếp tục thưởng thức mạch truyện chính nhé.\
@@ -149820,7 +149820,7 @@ br
 bg "image\bg\ima_10.jpg",%type_crossfade_fst
 
 `「―――――」@
-` Tôi nhìn thấy những 『đường tử』 trên cánh cửa thang máy.@
+` Tôi nhìn thấy những 『Đường Tử』 trên cánh cửa thang máy.@
 ` Không, thứ đó.@
 ` Dày đặc đến mức ngỡ như một màu đen kịt.\
 
@@ -150056,7 +150056,7 @@ br
 ` Chẳng phải mày vẫn luôn giữ trọn bài học ấy suốt bấy lâu sao?@
 br
 ` Vậy thì――――chắc chắn sẽ có cách.@
-` Chẳng hạn như, phía sau gáy nó hiện rõ thừa thãi những 『đường tử』.@
+` Chẳng hạn như, phía sau gáy nó hiện rõ thừa thãi những 『Đường Tử』.@
 ` 『Điểm tử』 đen ngòm kia thì hiện rõ ngay trước ngực nó.@
 ` Cách để sống sót thật quá đỗi đơn giản.\
 
