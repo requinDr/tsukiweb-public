@@ -44,7 +44,7 @@
 @pg
 *page9|真・弓塚夢想3
 @ld pos=right file=ark_t30 index=2000 time=200
- Hửm hửm?[l] Bắt nhầm sóng rồi sao meo?[l] Rõ ràng nghe đồn ở đây có một kẻ bại khuyển đáng thương đến cả Melty cũng chẳng được góp mặt cơ mà nhỉ meo?
+ Hửm hửm?[l] Bắt nhầm sóng rồi sao meo?[l] Rõ ràng nghe đồn ở đây có một kẻ bại khuyển (Rose Dog) đáng thương đến cả Melty cũng chẳng được góp mặt cơ mà nhỉ meo?
 @pg
 *page10|真・弓塚夢想3
 @ld pos=left file=stk_t11 index=1000 time=200
@@ -143,7 +143,7 @@ Từ giờ trở đi, ngươi sẽ phải đối mặt với kịch bản quá k
 @r
 @r
 @r
- 1. Phim mở màn ~ Live show trực tiếp của Neco-Arc[r]
+ 1. Phim mở màn ―― Live show trực tiếp của Neco-Arc[r]
  2. Trao tặng hoa tươi[r]
  3. Phần sáng: Công bố thiết lập Melty Blood[r]
  4. Ăn trưa[r]
@@ -505,7 +505,7 @@ Hừm hừm, xem chừng cũng đã tới khoảng giữa kịch bản rồi th�
 @fadein file=white time=200
 @fadein file=bg_59 time=200
 @cl pos=all index=2000 time=0
- Đau quá, đau quá![l] Sacchin chơi chiêu mơ muối là phạm luật đấy![l][r]
+ Đau quá, đau quá![l] Sacchin chơi chiêu day thái dương là phạm luật đấy![l][r]
  Đập sàn![l] Đập sàn xin hàng rồi trọng tài ơi meo, ối giời ơi, hộp sọ trúng đòn Franken――――!?
 @pg
 *page93|真・弓塚夢想3
@@ -687,7 +687,7 @@ Có cả bản thiết kế rồi đấy nhé. Mỗi tội tay họa sĩ chính 
  Tuyệt chiêu tủ của ả ta là High-Angle Guillotine Flag đấy.
 @pg
 *page131|真・弓塚夢想3
- Đầu của ma cà rồng Sacchin bị mũi Pile Bunker xiên thủng, treo lủng lẳng giữa bầu trời phất phơ như ngọn cờ nên mới có tên gọi đó, trích Dân Diện Thư Phòng Quán.
+ Đầu của ma cà rồng Sacchin bị mũi Pile Bunker xiên thủng, treo lủng lẳng giữa bầu trời phất phơ như ngọn cờ nên mới có tên gọi đó, trích Dân Minh Thư Phòng.
 @pg
 *page132|真・弓塚夢想3
 @ld pos=left file=stk_t08 index=1000 time=200
@@ -936,7 +936,7 @@ Chắc là tranh phác thảo hồi xưa của mình, không liên quan gì tớ
 @pg
 *page182|真・弓塚夢想3
 @ld pos=left file=stk_t09 index=1000 time=200
- ――――――――――――. (ngẩn người)
+ ―――――――――――― (ngẩn người)
 @pg
 *page183|真・弓塚夢想3
 @textoff time=200

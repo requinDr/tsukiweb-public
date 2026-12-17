@@ -1,14 +1,14 @@
 {
   "translation": {
-    "name": "Lacia1803",
-    "desc": "Bản Việt hóa Tsukihime (2000) dịch trực tiếp 1:1 từ nguyên tác tiếng Nhật bởi Lacia1803 (biên dịch thủ công có hỗ trợ AI, thống nhất bộ thuật ngữ Nasuverse và hệ thống xưng hô toàn game). [url='https://github.com/requinDr/tsukiweb-public/issues/135']Báo lỗi dịch thuật tại đây[/url].",
-    "url": "",
+    "name": "lacioris",
+    "desc": "Bản Việt hóa dịch trực tiếp từ tiếng Nhật (có hỗ trợ AI và hiệu đính). [url='https://github.com/requinDr/tsukiweb-public/issues/135']Báo lỗi dịch thuật tại đây[/url].",
+    "url": "https://github.com/lacioris/tsukiweb-public",
     "vndb": ""
   },
   "translation-pd": {
-    "name": "Lacia1803",
-    "desc": "Bản dịch tiếng Việt trực tiếp từ nguyên tác tiếng Nhật bởi Lacia1803 (với sự hỗ trợ của AI theo bộ thuật ngữ và ma trận xưng hô thống nhất). [url='https://github.com/requinDr/tsukiweb-public/issues/135']Báo lỗi dịch thuật tại đây[/url].",
-    "url": "",
+    "name": "lacioris",
+    "desc": "Bản Việt hóa PLUS-DISC dịch trực tiếp từ tiếng Nhật (có hỗ trợ AI và hiệu đính). [url='https://github.com/requinDr/tsukiweb-public/issues/135']Báo lỗi dịch thuật tại đây[/url].",
+    "url": "https://github.com/lacioris/tsukiweb-public",
     "vndb": ""
   },
 
@@ -29,7 +29,7 @@
       "data": "Không thu thập dữ liệu, mọi thứ được lưu trên trình duyệt của bạn. Quản lý dữ liệu tại %0đây%1.",
       "remake": "Hãy ủng hộ tác giả bằng cách mua bản làm lại %0Tsukihime - A piece of blue glass moon%1."
     },
-    "install": "Cài đặt",
+    "install": "Cài ứng dụng",
     "share": "Chia sẻ",
     "copied": "Đã sao chép vào bảng nhớ tạm"
   },
@@ -130,7 +130,7 @@
     "normal": "Normal",
     "good": "Good",
     "true": "True",
-    "osiete": "Chỉ dạy em đi, Ciel-sensei!"
+    "osiete": "Dạy em đi, Ciel-sensei!"
   },
   "saves": {
     "title-load": "Tải tiến trình",
@@ -197,7 +197,7 @@
   "ok": "Đồng ý",
   "back": "Quay lại",
   "close": "Đóng",
-  "hint-confirm": "Confirm",
-  "hint-navigate": "Navigate",
+  "hint-confirm": "Xác nhận",
+  "hint-navigate": "Di chuyển",
   "later": "Để sau"
 }

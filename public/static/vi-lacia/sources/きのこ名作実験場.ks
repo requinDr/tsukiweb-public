@@ -92,7 +92,7 @@
  Không biết có phải do cảm giác không mà cơ thể cũng hơi hâm hấp sốt, tới mức sắp hoa mắt chóng mặt vì thiếu máu đến nơi rồi.[l][r]
 「……Cơ mà, buổi sáng ở căn phòng này vẫn chẳng thay đổi gì nhỉ.」[l][r]
  Tôi thử thốt ra điều tuyệt đối không được phép nói.[l][r]
- Về phía tôi cũng thấy áy náy với mọi người lắm khi lần nào cũng lặp đi lặp lại đúng một bài thế này, nhưng ngoài tấm này ra chẳng còn phông nền buổi sáng nào khác nữa nên mong mọi người xí xóa cho cái sự rập khuôn này nhé.
+ Tôi cũng thấy áy náy với mọi người lắm khi lần nào cũng lặp đi lặp lại đúng một bài thế này, nhưng ngoài tấm này ra chẳng còn phông nền buổi sáng nào khác nữa nên mong mọi người xí xóa cho cái sự rập khuôn này nhé.
 @pg
 *page7|きのこ名作実験場
 「……Đành chịu thôi mà.[l] Vốn dĩ phông nền đã nhiều sẵn rồi, chẳng thể đòi hỏi xa xỉ tới mức làm riêng hẳn một tấm nền cho nắng sớm được.[l][r]
@@ -148,7 +148,7 @@
 @r
 @quake hmax=0 vmax=24 time=150
 @wq
- Ch-chuyện gì đang xảy ra vậy ạ―――――!?
+ Ch-chuyện gì đang xảy ra thế này―――――!?
 @pg
 *page12|きのこ名作実験場
 @ld pos=c file=koha_t06 vague=0 rule=シャッター左から time=400

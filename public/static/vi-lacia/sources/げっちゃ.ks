@@ -84,7 +84,7 @@ Lạ nhỉ, rõ ràng bảo hôm nay cho tụi mình bao trọn quán rồi mà�
 @ld pos=l file=ark_t16 time=0
 「Này.[l][r]
  Đừng có tỉnh bơ như chưa từng có chuyện gì xảy ra rồi ngồi vào ghế thế chứ.[l][r]
- Cất công vác theo cả ghế sô-pha tới đây, Em gái định giở trò gì hả?」
+ Cất công vác theo cả ghế sô-pha tới đây, 『em gái』 định giở trò gì hả?」
 @pg
 *page6|げっちゃ
 @ld pos=r file=aki_t01b time=0
@@ -108,7 +108,7 @@ Cô bỏ giùm cái kiểu gọi người ta là 『em gái』 ấy đi được
 Tôi là em gái của Tohno Shiki, chứ đối với cô thì chỉ là người dưng nước lã chẳng có chút quan hệ nào hết.[l][r]
 Sau này chuyện có ra sao đi nữa, tôi cũng tuyệt đối không bao giờ thành họ hàng thân thích với cô đâu.」[l][r]
 「Thế à?[l][r]
-Nhưng nếu tôi với Shiki kết hôn, chẳng phải Em gái cũng thành em gái tôi luôn còn gì.」
+Nhưng nếu tôi với Shiki kết hôn, chẳng phải 『em gái』 cũng thành em gái tôi luôn còn gì.」
 @pg
 *page8|げっちゃ
 @ld pos=r file=aki_t15b time=0
@@ -119,7 +119,7 @@ Nhưng nếu tôi với Shiki kết hôn, chẳng phải Em gái cũng thành em
 @ld pos=l file=ark_t06 time=0
 「Hứ.[l][r]
 Nói trước cho mà biết, tôi chẳng thèm hút máu đâu nhé.[l][r]
-Người cần máu định kỳ mới là Em gái đấy, đằng ấy mới chẳng sống nổi như người bình thường chứ sao?[l][r]
+Người cần máu định kỳ mới là 『em gái』 đấy, đằng ấy mới chẳng sống nổi như người bình thường chứ sao?[l][r]
 Mà vốn dĩ nguồn gốc của tụi mình cũng giống nhau cả thôi mà.」
 @pg
 *page9|げっちゃ
@@ -127,11 +127,11 @@ Mà vốn dĩ nguồn gốc của tụi mình cũng giống nhau cả thôi mà.
 「Hừ, làm gì có chuyện đó.[l][r]
  Tôi chỉ thưởng thức máu như một phần trong bữa ăn hằng ngày thôi.[l][r]
  Akiha đây chỉ là một thực khách sành ăn tinh nghịch, có gu hơi khác người chút nhưng biết thưởng thức ngon dở thôi nhé.[l][r]
- Tôi khác hẳn về căn bản với cái kẻ căn bản đã chẳng phải con người kia, nên xin đừng có tự nhận là đồng loại với tôi.」[l][r]
+ Tôi khác hẳn từ trong gốc rễ với cái kẻ vốn dĩ đã chẳng phải con người kia, nên xin đừng có tự nhận là đồng loại với tôi.」[l][r]
 @ld pos=l file=ark_t05d time=0
 「―――Ồ.[l][r]
-Nói hay lắm, cơ mà hồi đó trông Em gái có vẻ khoái chí lắm kia mà.[l][r]
-Cái lúc tóc hóa đỏ rực rồi đi hút máu khắp nơi ấy, trông Em gái còn ra dáng hơn cả mấy tên Tử Đồ xoàng xĩnh nữa cơ đấy.」[l][r]
+Nói hay lắm, cơ mà hồi đó trông 『em gái』 có vẻ khoái chí lắm kia mà.[l][r]
+Cái lúc tóc hóa đỏ rực rồi đi hút máu khắp nơi ấy, trông 『em gái』 còn ra dáng hơn cả mấy tên Tử Đồ xoàng xĩnh nữa cơ đấy.」[l][r]
 @ld pos=r file=aki_t07b time=0
 「Ch-Chuyện đó là…… ừm, nhầm lẫn gì thôi![l][r]
  Ngay từ đầu cũng tại cô cứ bám đuổi cái vong hồn mang tên Roa kia nên tôi với Nii-san mới suýt nữa thì mất mạng đấy.[l][r]
@@ -139,7 +139,7 @@ Cái lúc tóc hóa đỏ rực rồi đi hút máu khắp nơi ấy, trông Em 
 @pg
 *page10|げっちゃ
 「Hừm, thế à?[l][r]
-Thôi được, nếu Em gái đã nói thế thì tôi cũng tạm tin là vậy đi.」[l][r]
+Thôi được, nếu 『em gái』 đã nói thế thì tôi cũng tạm tin là vậy đi.」[l][r]
 @ld pos=r file=aki_t29 time=0
 「Khự…………![l][r]
 Cái cô này, cười cái gì mà cười hả đồ ma cà rồng ăn trộm kia?!」[l][r]
@@ -153,7 +153,7 @@ Không cần Senpai phải nhắc.」[l][r]
 「Phải không nào?[l][r]
 ――――Thiệt tình, cả hai đều kẻ tám lạng người nửa cân cả thôi nên phải hòa thuận với nhau chứ.[l][r]
  Luật hôm nay là tụi mình tạm quên chuyện đối địch để làm bạn bè với nhau đấy.[l][r]
-Thế nên cũng đến lúc gọi bánh ngọt rồi nhỉ. Xin lỗi~ Cho tụi mình gọi món với ạ~」
+Thế nên cũng đến lúc gọi bánh ngọt rồi nhỉ. Xin lỗi, cho tụi mình gọi món với ạ!」
 @pg
 *page11|げっちゃ
 @textoff
@@ -163,7 +163,7 @@ Thế nên cũng đến lúc gọi bánh ngọt rồi nhỉ. Xin lỗi~ Cho tụ
 @texton
 「Xin lỗi đã để quý khách đợi lâu.」[l][r]
 @ld pos=r file=koha_t03b rule=シャッター左から time=400
-「Nào, xin cứ tự nhiên gọi món đi ạ~!」[l][r]
+「Nào, xin cứ tự nhiên gọi món đi ạ!」[l][r]
 @textoff
 @cl_auto pos=all time=0
 @ld_auto pos=l file=ark_t13 time=0
@@ -183,7 +183,7 @@ Hai người đang làm cái gì ở chỗ này thế hả?」[l][r]
 @ld pos=r file=koha_t03b time=0
 「E he he.[l][r]
 Em đi làm thêm kiếm chút tiền tiêu vặt ấy mà.[l][r]
-Lại còn là việc thời vụ chỉ làm đúng hôm nay, vỏn vẹn chừng một tiếng đồng hồ thôi đấy ạ~」[l][r]
+Lại còn là việc thời vụ chỉ làm đúng hôm nay, vỏn vẹn chừng một tiếng đồng hồ thôi đấy ạ!」[l][r]
 @ld pos=r file=his_t05 time=0
 「――――――――」
 @pg
@@ -194,7 +194,7 @@ Lại còn là việc thời vụ chỉ làm đúng hôm nay, vỏn vẹn chừn
 @texton
 「……Đáng nể thật.[l][r]
  Chính những hoạt động cần mẫn thế này mới kéo thêm fan về cho mình, hay nói đúng hơn là vì không để lộ sơ hở nên bất khả chiến bại.[l][r]
- Kiểu như bắn Tia Biiim Mê Hoặc――![l][r]
+ Kiểu như bắn Tia Bi――m Mê Hoặc――![l][r]
 ……kiểu kiểu vậy ấy.」[l][r]
 @ld pos=r file=ark_t06 time=0
 「…………Đồng cảm sâu sắc.[l][r]
@@ -220,7 +220,7 @@ Tôi vượt qua cả mức tức giận mà thấy hơi cảm động luôn r�
 @cl pos=l rule=シャッター上から time=400
 「Áu―――――?!」[l][r]
 @ld pos=r file=koha_t03b time=0
-「Vâng, vậy xin mời mọi người gọi món đi ạ~![l][r]
+「Vâng, vậy xin mời mọi người gọi món đi ạ![l][r]
 Trước mắt thì nghe bảo món đặc sản gợi ý hôm nay là bánh pie dâu tây cỡ đại đấy ạ.」
 @pg
 *page14|げっちゃ
@@ -264,7 +264,7 @@ Chính Senpai mới là người từng tới đây cùng Nii-san rồi chứ g�
 @cl_auto pos=all time=400
 @ld_auto pos=c file=koha_t03b time=0
 @texton
-「Vâng, xin lỗi đã để mọi người đợi lâu~![l][r]
+「Vâng, xin lỗi đã để mọi người đợi lâu![l][r]
 ……Ủa, có chuyện gì thế ạ?[l][r]
  Sao trông mặt ai nấy đều đăm chiêu căng thẳng thế kia ạ.」[l][r]
 @textoff
@@ -360,7 +360,7 @@ Nhưng ngoài chuyện ăn uống ra, chắc cậu ấy cũng còn đủ thứ m
  Cô có thấy thế không, Kohaku?」[l][r]
 @ld pos=l file=koha_t15 time=0
 「Vâng ạ.[l][r]
-Ấy thế mà lúc nào cũng cứ đòi đi làm thêm, chắc hẳn Shiki-san thích lao động lắm đấy nhỉ~」[l][r]
+Ấy thế mà lúc nào cũng cứ đòi đi làm thêm, chắc hẳn Shiki-san thích lao động lắm đấy nhỉ.」[l][r]
 @ld pos=r file=his_t17 time=0
 「……Nee-san, em không nghĩ là vậy đâu……」
 @pg
@@ -400,7 +400,7 @@ Hisui-chan hoàn toàn không dính dáng gì hết đâu ạ.[l][r]
 @ld pos=l file=cel_t08 time=0
 「Ra tay hạ độc thủ với cả em gái ruột của mình luôn cơ đấy, Kohaku-san.」[l][r]
 @ld pos=r file=koha_t02b time=0
-「Kỳ quá đi mất~, nói thế nghe ghê chết đi được.[l][r]
+「Kỳ quá đi mất, nói thế nghe ghê chết đi được.[l][r]
  Mấy bạn nhỏ ngoan chưa đi hết tuyến của Hisui-chan mà thấy thì hiểu nhầm hết còn gì ạ.」[l][r]
 @ld pos=l file=aki_t18b time=0
 「Hiểu nhầm với ma giới gì chứ, rành rành là sự thật hiển nhiên còn gì.」
@@ -412,10 +412,10 @@ Em có để lại gợi ý đàng hoàng cho Shiki-san rồi cơ mà.[l][r]
 @ld pos=r file=koha_t02b time=0
  Chắc cũng có người nhận ra rồi đấy, tóm lại là ở cách gọi 『Nee-san』 với 『Ane』 (chị) đấy ạ.[l][r]
  Các bạn nhỏ ngoan đã hiểu ra chưa nào?[l][r]
- Lần chơi thứ hai thử để ý chỗ đó một chút xem, coi chừng lộ tẩy rành rành ra đấy nhé~」[l][r]
+ Lần chơi thứ hai thử để ý chỗ đó một chút xem, coi chừng lộ tẩy rành rành ra đấy nhé!」[l][r]
 @ld pos=l file=ark_t03 time=0
 「Ủa, đâu nào xem thử…… ơ, thật kìa.[l][r]
-Ra thế à~, tôi cứ đinh ninh đó là lỗi chính tả quen thuộc mọi khi nên chẳng thèm để ý luôn đấy.」[l][r]
+Ra thế à, tôi cứ đinh ninh đó là lỗi chính tả quen thuộc mọi khi nên chẳng thèm để ý luôn đấy.」[l][r]
 @ld pos=r file=his_t04 time=0
 「……Vâng.[l][r]
 Dù sao đến cả họa sĩ vẽ chính còn phải thốt lên rằng 『Gọi là Nee-san chẳng phải hay hơn sao?』[l][r]
@@ -476,7 +476,7 @@ Nghe bảo tác giả mặc kệ nghĩa gốc trong từ điển, cứ thấy h�
 Đã chơi trò nửa vời thế thì chi bằng đổi thành 『Thân Xác Moe』 (Moeru Karada, kiểu đáng yêu ngây ngất) luôn cho rồi.[l][r]
 Tại đó là câu chuyện được Hisui-chan tận tâm săn sóc khi ốm mà, đổi thành vậy chẳng hay hơn khối sao.[l][r]
 Phải không nào, Hisui-chan?[l][r]
-Lúc đó trông em vui ra mặt vì được chăm bẵm cho Shiki-san cơ mà nhỉ~」[l][r]
+Lúc đó trông em vui ra mặt vì được chăm bẵm cho Shiki-san cơ mà nhỉ.」[l][r]
 @ld pos=l file=his_t02 time=0
 「……………………」
 @pg
@@ -491,9 +491,9 @@ Lúc đó trông em vui ra mặt vì được chăm bẵm cho Shiki-san cơ mà 
 @ld pos=r file=cel_t01a time=0
 「Tôi nhớ chứ ạ.[l][r]
  Hình như là thế này nè,[r]
- Vầng Trăng Thủy Tinh / Glass Moon[r]
- Hắc Thú I / Six Six Six[r]
- Hồng Nguyệt Đỏ Thắm / Crimson Air[r]
+ Vầng Trăng Pha Lê / Glass Moon[r]
+ Quái Thú Đen I / Six Six Six[r]
+ Vầng Trăng Đỏ Thẫm / Crimson Air[r]
  Tĩnh Mộng / cizumu[r]
  Trầm Mộng / cizumu[r]
  kiểu kiểu như vậy đấy.」
@@ -506,14 +506,14 @@ Thì ra hai từ Tĩnh Mộng và Trầm Mộng đều đọc là 『Shizumu』 
 「……Ơ…… tôi cứ tưởng đọc là 『Chi……』 chứ……」[l][r]
 @ld pos=l file=koha_t03b time=0
 「Hử?[l][r]
- Hisui-chan vừa nghĩ gì thế nhỉ~?[l][r]
- Em cứ tưởng chữ Trầm Mộng đọc là gì cơ~?」[l][r]
+ Hisui-chan vừa nghĩ gì thế nhỉ?[l][r]
+ Em cứ tưởng chữ Trầm Mộng đọc là gì cơ?」[l][r]
 @ld pos=r file=his_t21 time=0
 「………À thì…… đọc theo âm Hán là 『Chin, mu』…… ạ.」[l][r]
 @ld pos=r file=aki_t03b time=0
 「Kohaku, đừng có bắt nạt Hisui quá đáng đấy.」[r]
 @ld pos=l file=koha_t12 time=0
-「Vâng ạ~[l][r]
+「Vâng ạ―――[l][r]
  Cơ mà Arcueid-san với Ciel-san rành mấy chuyện hậu trường ghê nhỉ.[l][r]
  Sao hai người biết rõ thế ạ?」[l][r]
 @ld pos=r file=ark_t01a time=0
@@ -522,16 +522,16 @@ Thì ra hai từ Tĩnh Mộng và Trầm Mộng đều đọc là 『Shizumu』 
 @pg
 *page30|げっちゃ
 @ld pos=l file=cel_t12 time=0
-「Đúng đấy ạ~[l][r]
+「Đúng đấy ạ―――[l][r]
  Bọn tôi nếm trải đủ mọi ngọt bùi đắng cay của Tsukihime cả rồi.[l][r]
  Chẳng hạn như cái kết của tôi bị viết lại tới hai lần, cái kết của Akiha-san thì bị viết lại tận ba lần, rồi cái kết ở bản chơi thử với bản hoàn chỉnh lại là hai thứ khác hẳn nhau nữa.[l][r]
- Đặc biệt là cái kết của Akiha-san trong bản chơi thử bây giờ quý hiếm lắm đấy~[l][r]
+ Đặc biệt là cái kết của Akiha-san trong bản chơi thử bây giờ quý hiếm lắm đấy.[l][r]
  Vì sao Tohno-kun lại ○○○○, dù là chuyện đơn giản thôi nhưng cũng được chính miệng tôi giải thích tường tận trong đó cả đấy.[l][r]
  Vậy nên những ai đang giữ bản chơi thử chỉ có vỏn vẹn mười đĩa trên toàn thế giới thì mau gỡ cài đặt ngay lập tức, rồi đập nát đĩa CD đi giùm nhé.」[l][r]
 @ld pos=r file=his_t01 time=0
 「……Nói ngắn gọn là tiêu hủy chứng cứ đấy ạ.」[l][r]
 @ld pos=l file=koha_t15 time=0
-「Chà, lỡ nhìn thấy bộ mặt dơ bẩn của thế giới người lớn mất rồi nhỉ~」
+「Chà, lỡ nhìn thấy bộ mặt dơ bẩn của thế giới người lớn mất rồi nhỉ.」
 @pg
 *page31|げっちゃ
 @textoff
@@ -611,7 +611,7 @@ Hình như vừa nghe thấy giọng của kẻ ít tư cách nói câu đó nh�
 「Á, ư――――― Akiha-sama, chẳng lẽ…… đã xem mất rồi sao ạ?」[l][r]
 @ld pos=l file=aki_t04b time=0
 「Cứ yên tâm đi.[l][r]
-Arc-and-Ciel-san vẫn chưa xem đâu.[l][r]
+L'Arc-en-Ciel-san vẫn chưa xem đâu.[l][r]
 Chà, tùy vào thái độ của Kohaku mà tôi có thể giữ kín chuyện này với Arcueid-san và Senpai giùm cho đấy?」[l][r]
 @ld pos=r file=koha_t12 time=0
 「Hự―――― xem luôn tới tận phần đó rồi sao ạ…… Hu hu, từ nay em xin thề sẽ càng trung thành tận tụy hơn nữa ạ!」[l][r]
@@ -624,7 +624,7 @@ Vai phụ thì cứ an phận vai phụ, ra khu vườn ngoài cửa sổ kia m�
 *page36|げっちゃ
 @ld pos=r file=koha_t03b time=0
 「Vâng.[l][r]
- Chẳng phải lúc Arcueid-san và Shiki-san đang tình tứ bên nhau thì tự dưng có năm vị xác sống kéo tới hay sao ạ?[l][r]
+ Chẳng phải lúc Arcueid-san và Shiki-san đang tình tứ bên nhau thì tự dưng có năm vị Tử Giả kéo tới hay sao ạ?[l][r]
  Rốt cuộc chuyện đó là thế nào vậy ạ?[l][r]
  Chuyện xảy ra vào ngày thứ mười trong route của Arcueid-san ấy ạ.」[l][r]
 @ld pos=l file=ark_t03 time=0
@@ -647,7 +647,7 @@ Vâng, giờ có bị mắng là lòng dạ đen tối thâm độc thì tôi c�
  Ủa, chuyện đó là do Ciel-san làm sao ạ?」[l][r]
 @ld pos=l file=ark_t01a time=0
 「Phải đấy.[l][r]
- Cô ta bảo quản cơ thể đám xác sống mà tôi tiện đà nghiền nát hồi ngày thứ chín, rồi đứng trên đèn đường giật dây điều khiển chúng thôi.[l][r]
+ Cô ta bảo quản cơ thể đám Tử Giả mà tôi tiện đà nghiền nát hồi ngày thứ chín, rồi đứng trên đèn đường giật dây điều khiển chúng thôi.[l][r]
  Dù sao thuật chiêu hồn ấy mà, với đứa con gái của Roa như cô thì dễ ợt còn gì nữa.」[l][r]
 @ld pos=r file=cel_t12 time=0
 「……Chẳng dễ dàng chút nào đâu, nhưng mà thôi, tầm bảy phần đúng như lời cô nói đấy.」[l][r]
@@ -688,7 +688,7 @@ Arcueid-san, cô vẫn còn chuyện gì khác muốn nói không?」[l][r]
 @ld pos=r file=ark_t01a time=0
 「Xem nào, ví dụ như tình cảnh hiện tại này chẳng hạn.[l][r]
  Bây giờ đang là mốc thời gian sau khi câu chuyện khép lại, nhưng rốt cuộc đó là câu chuyện của ai nhỉ.[l][r]
- Có tôi, có Ciel, có cả Em gái lẫn hai người họ nữa, nên tôi đoán chắc là cái kết nghiêng về phía tôi hoặc Ciel đây.」[l][r]
+ Có tôi, có Ciel, có cả 『em gái』 lẫn hai người họ nữa, nên tôi đoán chắc là cái kết nghiêng về phía tôi hoặc Ciel đây.」[l][r]
 @ld pos=l file=aki_t01b time=0
 「……Đúng thế.[l][r]
 Dù chẳng cam lòng chút nào, nhưng trong cái kết của tôi hay chị em Hisui thì không thể có được khung cảnh 『sau đó』 lý tưởng như thế này đâu.」
@@ -1096,7 +1096,7 @@ Có vẻ nãy giờ cũng ngồi nán lại hơi lâu rồi thì phải.」[l][r
 À, không khéo tối nay lại chạm mặt Hisui nữa cũng nên nhỉ?」[l][r]
 @ld pos=l file=his_t17 time=0
 「……Arcueid-sama.[l][r]
-Xin hãy ngừng việc cứ thường xuyên lẻn vào phòng Shiki-sama như thế đi ạ.」
+Xin đừng cứ thường xuyên lẻn vào phòng Shiki-sama như thế nữa ạ.」
 @pg
 *page60|げっちゃ
 「Rồi rồi, đùa thôi mà.[l][r]
