@@ -1,3 +1,19 @@
+@use "sass:color";
+
+$char-colors: (
+	ark: #e2df17,
+	cel: #043492,
+	aki: #b35a1f,
+	his: #ea1c1c,
+	koha: #ff00ff,
+	eclipse: #a50404,
+);
+
+@function mix-oklch($color, $other) {
+	$mixed: color.mix($color, $other, 80%, $method: oklch);
+	@return color.to-gamut(color.to-space($mixed, rgb), $method: clip);
+}
+
 :root {	
 	--safe-area-max-inset-bottom: env(safe-area-max-inset-bottom, 0px);
 
@@ -7,12 +23,11 @@
 	--toastify-color-progress-dark: #0087ff;
 	--flag-background: #0a2f85;
 
-	--route-ark: #e2df17;
-	--route-cel: #043492;
-	--route-aki: #b35a1f;
-	--route-his: #ea1c1c;
-	--route-koha: #ff00ff;
-	--route-eclipse: #a50404;
+	@each $char, $color in $char-colors {
+		--route-#{$char}: #{$color};
+		--route-#{$char}-light: #{mix-oklch($color, white)};
+		--route-#{$char}-dark: #{mix-oklch($color, black)};
+	}
 }
 
 .page {

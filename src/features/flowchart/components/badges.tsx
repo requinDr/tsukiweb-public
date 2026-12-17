@@ -36,8 +36,8 @@ export const RouteBadge = ({char, ...props}: {char: CharId | null} & BadgeBasePr
 
 function characterGradient(char: CharId) {
   return <linearGradient id={`${char}_grad`} x1="0" x2="1" y1="1" y2="0">
-    <stop offset="0" stopColor={`color-mix(in oklch, var(--route-${char}) 80%, white)`} />
-    <stop offset="1" stopColor={`color-mix(in oklch, var(--route-${char}) 80%, black)`} />
+    <stop offset="0" stopColor={`var(--route-${char}-light)`} />
+    <stop offset="1" stopColor={`var(--route-${char}-dark)`} />
   </linearGradient>
 }
 
