@@ -69,7 +69,7 @@ async function originalScriptCheck(nscript: string): Promise<CheckDetail> {
 
   const text = await decodeNscript(nscript)
   const hiragana = text.match(/[ぁ-ん]/g)?.length ?? 0
-  return check(hiragana > text.length / 10, `${label} is not from the Japanese game`)
+  return check(hiragana > text.length / 10, `${label} is not from the original game`)
 }
 
 async function imageConversionPaths(paths: Paths): Promise<ImageConversionPaths[]> {
