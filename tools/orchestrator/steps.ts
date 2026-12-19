@@ -2,7 +2,7 @@ import fs from 'fs/promises'
 import path from 'path'
 
 import { extractSar } from '@tsukiweb/common/tools/extract-sar/extractor.ts'
-import { extractNscript } from '@tsukiweb/common/tools/extract-dat/extractor.ts'
+import { decodeNscript, extractNscript } from '@tsukiweb/common/tools/extract-dat/extractor.ts'
 import { processImages as applySpriteTransparency } from '@tsukiweb/common/tools/transform-sprites/processor.ts'
 import { processImages as convertImages } from '@tsukiweb/common/tools/convert-images/processor.ts'
 import { mergeVertical } from '@tsukiweb/common/tools/convert-images/editor.ts'
@@ -40,6 +40,7 @@ import {
   fileExistsCheck,
   listScriptLangs as listLangsIn,
   nonEmptyDirectoryCheck,
+  stateFailure,
   type Check,
   type CheckDetail,
   type OrchestratorStep,
@@ -61,6 +62,15 @@ const listScriptLangs = (paths: Paths) => listLangsIn(path.dirname(paths.staticJ
 const arcDir = (paths: Paths) => path.join(paths.workspace, path.basename(paths.arcArchive))
 const nonEmptyDirCheck = (directory: string) => nonEmptyDirectoryCheck(directory, displayPath(directory))
 const fileCheck = (file: string) => fileExistsCheck(file, displayPath(file))
+
+async function originalScriptCheck(nscript: string): Promise<CheckDetail> {
+  const label = displayPath(nscript)
+  if (!(await pathExists(nscript))) return check(false, stateFailure(label, 'missing'))
+
+  const text = await decodeNscript(nscript)
+  const hiragana = text.match(/[ぁ-ん]/g)?.length ?? 0
+  return check(hiragana > text.length / 10, `${label} is not from the Japanese game`)
+}
 
 async function imageConversionPaths(paths: Paths): Promise<ImageConversionPaths[]> {
   const images: ImageConversionPaths[] = [paths]
@@ -151,9 +161,7 @@ async function copySourceImages(paths: Paths, source: string, img: string): Prom
 
 async function extractAssetsAndPrepareImages(paths: Paths): Promise<void> {
   await extractSar(paths.arcArchive, arcDir(paths), ARC_DIRS)
-  if (await pathExists(paths.nscript)) {
-    await extractNscript(paths.nscript, path.join(paths.staticJp, 'sources', 'fullscript_jp.txt'))
-  }
+  await extractNscript(paths.nscript, path.join(paths.staticJp, 'sources', 'fullscript_jp.txt'))
   await prepareImgFolder(paths)
   await copySourceImages(paths, path.join(paths.staticJp, 'sources'), paths.img)
   for (const lang of (await listScriptLangs(paths)).slice(1)) {
@@ -237,6 +245,7 @@ export function createSteps(context: StepContext): OrchestratorStep[] {
       title: 'Extract arc.sar/nscript.dat and prepare images',
       canRun: async () => combine([
         await fileCheck(paths.arcArchive),
+        await originalScriptCheck(paths.nscript),
       ]),
       isDone: async () => extractedAssetsAndImagesCheck(paths),
       run: async () => extractAssetsAndPrepareImages(paths),

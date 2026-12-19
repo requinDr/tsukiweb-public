@@ -5,8 +5,13 @@
  * `text.replace`, but throws when the searched text is missing
  * @returns {string|null} the changed script, or null if no change was made
  */
-export function fullscript_fixes(text, helpers) {
-    return null
+export function fullscript_fixes(text, { replaceOnce }) {
+    text = text.replaceAll('|', '…')
+    text = replaceOnce(text, "\n\t`2. Trust Arcueid.`, *f272", "\n;\t`2. Trust Arcueid.`, *f272")
+    text = replaceOnce(text, "cut through through me", "cut through me")
+    text = replaceOnce(text, "Far Side of the Moon route.@", "Far Side of the Moon routes.@")
+    text = replaceOnce(text, '"Tohno Family" route,', '"Tohno Family" routes,')
+    return replaceOnce(text, "to choose that route, so", "to choose this path, so")
 }
 
 /**

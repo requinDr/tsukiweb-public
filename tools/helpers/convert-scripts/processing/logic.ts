@@ -12,7 +12,7 @@ import { logger } from '@tsukiweb/common/tools/utils/logger.ts';
 import { updateGameJsonWithChoices } from '../utils/choices_extractor.ts';
 import { isLogicLabel, processVarName } from './common.ts';
 import { processCondition } from '@tsukiweb/common/tools/convert-scripts/utils.ts';
-import { fullscripts, loadLangPreprocess, outputPathPrefix } from './fullscripts.ts';
+import { listFullscripts, loadLangPreprocess, outputPathPrefix } from './fullscripts.ts';
 import { rawFixHelpers } from '@tsukiweb/common/tools/convert-scripts/raw_fixes.ts';
 
 const LOGIC_FILE = "logic"
@@ -507,6 +507,7 @@ function processSingleScript(folder: string, filename: string): [string, Record<
 }
 
 export function main() {
+	const fullscripts = listFullscripts()
 	const totalScripts = fullscripts.length
 	let logicScript = null
 	let blocksTree = null

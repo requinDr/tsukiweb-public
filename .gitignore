@@ -26,7 +26,8 @@ release
 public/.htaccess
 public/static/*/*/
 !public/static/**/sources
-public/static/jp/sources
+public/static/jp/sources/*
+!public/static/jp/sources/.gitkeep
 public/res/flowchart-spritesheets
 logic_tree.txt
 

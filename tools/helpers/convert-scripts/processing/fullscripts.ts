@@ -3,9 +3,18 @@ import path from 'path'
 import { createRequire } from 'module'
 
 export const outputPathPrefix = path.resolve(import.meta.dirname, '../../../../public/static')
-export const fullscripts = fs.readdirSync(outputPathPrefix, { withFileTypes: true })
+
+function listSources(folder: string): string[] {
+	try {
+		return fs.readdirSync(path.join(outputPathPrefix, folder, 'sources'))
+	} catch {
+		return []
+	}
+}
+
+export const listFullscripts = () => fs.readdirSync(outputPathPrefix, { withFileTypes: true })
 	.filter(entry => entry.isDirectory())
-	.flatMap(({ name: folder }) => fs.readdirSync(path.join(outputPathPrefix, folder, 'sources'))
+	.flatMap(({ name: folder }) => listSources(folder)
 		.filter(filename => filename.startsWith('fullscript_') && filename.endsWith('.txt'))
 		.map(filename => [folder, filename]))
 
