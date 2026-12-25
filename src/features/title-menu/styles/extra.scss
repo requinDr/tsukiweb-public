@@ -71,6 +71,17 @@
 			background-image: linear-gradient(90deg, hsl(222 100% 4% / 55%), transparent);
 			border-right: 1px solid var(--separator);
 		}
+		&::after {
+			content: "";
+			position: absolute;
+			bottom: 100%;
+			height: 50vh;
+			left: calc((100cqw - 100vw) / 2);
+			right: 0;
+			z-index: -1;
+			background-image: linear-gradient(90deg, hsl(222 100% 4% / 55%), transparent);
+			pointer-events: none;
+		}
 
 		.menus {
 			flex: 1;

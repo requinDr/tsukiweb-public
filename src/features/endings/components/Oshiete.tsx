@@ -44,7 +44,7 @@ const Oshiete = ({unlocked, ending, number}: Props) => {
 			}
 
 			<div className='label'>
-				{number}
+				{String(number).padStart(2, '0')}
 			</div>
 		</div>
 	)

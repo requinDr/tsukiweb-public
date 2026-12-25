@@ -80,7 +80,7 @@ const GalleryScreen = () => {
 						className="gallery-container">
 						{tabImages.map(({image, alts, shownAlts}) => {
 							const total = alts.length > 1 &&
-								<GalleryTotal nbUnlocked={shownAlts.length} nbTotal={alts.length} />
+								<GalleryTotal unlocked={alts.map(alt => shownAlts.includes(alt))} />
 
 							if (shownAlts.length > 0) {
 								const mainImage = shownAlts[0]

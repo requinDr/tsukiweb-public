@@ -1,4 +1,5 @@
 import '@features/endings/styles/endings.scss'
+import moon from "@assets/images/moon.webp"
 import { settings } from 'engine/settings'
 import MainEnding from 'features/endings/components/MainEnding'
 import Oshiete from 'features/endings/components/Oshiete'
@@ -19,7 +20,7 @@ const EndingsScreen = () => {
 
 	return (
 		<div id="endings">
-			<section className="endings-list">
+			<section className="endings-list" style={{ "--locked-image": `url(${moon})` } as React.CSSProperties}>
 				{Object.values(endings).map((ending, index) =>
 					<MainEnding
 						key={index}

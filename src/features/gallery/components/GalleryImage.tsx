@@ -25,11 +25,12 @@ const GalleryImage = ({image, children, ...props}: GalleryImageProps) => {
 export default GalleryImage
 
 type GalleryTotalProps = {
-	nbUnlocked: number
-	nbTotal: number
+	unlocked: boolean[]
 }
-export const GalleryTotal = ({nbUnlocked, nbTotal}: GalleryTotalProps) => (
-	<div className="alternative">
-		{nbUnlocked}/{nbTotal}
+export const GalleryTotal = ({unlocked}: GalleryTotalProps) => (
+	<div className="alternative" role="img" aria-label={`${unlocked.filter(Boolean).length}/${unlocked.length}`}>
+		{unlocked.map((isUnlocked, i) =>
+			<span key={i} className={classNames("pip", { unlocked: isUnlocked })} />
+		)}
 	</div>
 )

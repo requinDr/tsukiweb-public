@@ -47,36 +47,38 @@ const PlusDiscScreen = () => {
 					</p>
 				</div>
 			</div>
-			<TabsBar
-				tabs={[
-					{
-						label: strings.plus_disc.scenes,
-						value: "scenes"
-					},
-					{
-						label: strings.plus_disc.gallery,
-						value: "gallery"
-					}
-				]}
-				selected={selectedTab}
-				setSelected={setSelectedTab}
-			/>
+			<div className="content">
+				<TabsBar
+					tabs={[
+						{
+							label: strings.plus_disc.scenes,
+							value: "scenes"
+						},
+						{
+							label: strings.plus_disc.gallery,
+							value: "gallery"
+						}
+					]}
+					selected={selectedTab}
+					setSelected={setSelectedTab}
+				/>
 
-			<AnimatePresence mode="popLayout">
-				<m.div
-					key={selectedTab}
-					variants={container}
-					initial="hidden"
-					animate="show"
-					exit="hidden"
-				>
-					{selectedTab === "scenes" ? (
-						<ScenesTab />
-					) : (
-						<GalleryTab />
-					)}
-				</m.div>
-			</AnimatePresence>
+				<AnimatePresence mode="popLayout">
+					<m.div
+						key={selectedTab}
+						variants={container}
+						initial="hidden"
+						animate="show"
+						exit="hidden"
+					>
+						{selectedTab === "scenes" ? (
+							<ScenesTab />
+						) : (
+							<GalleryTab />
+						)}
+					</m.div>
+				</AnimatePresence>
+			</div>
 		</div>
 	)
 }
