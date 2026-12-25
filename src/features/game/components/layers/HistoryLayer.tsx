@@ -1,6 +1,6 @@
 import { memo, useCallback, useLayoutEffect, useRef } from 'react';
 import classNames from 'classnames';
-import { Button, HintsBar } from '@tsukiweb/common/ui-core';
+import { HintsBar, TitleMenuButton } from '@tsukiweb/common/ui-core';
 import { audio } from 'engine/audio';
 import Flowchart from 'features/flowchart/components/Flowchart';
 import { playScene } from 'engine/savestates';
@@ -77,22 +77,24 @@ const HistoryLayer = ({ display, history, onRewind, layers, singleScene = false,
 			{(layers.history || layers.flowchart) &&
 				<HintsBar className="history-footer" audio={audio} onBack={handleClose}>
 					{show?.flowchart && <>
-						<Button
-							variant={null}
+						<TitleMenuButton
+							audio={audio}
+							active={layers.history}
 							className={classNames("history-tab", { active: layers.history })}
 							onClick={() => setLayer('history')}
 							nav-x={-1} nav-y={10000}
 						>
 							{strings.menu.history}
-						</Button>
-						<Button
-							variant={null}
+						</TitleMenuButton>
+						<TitleMenuButton
+							audio={audio}
+							active={layers.flowchart}
 							className={classNames("history-tab", { active: layers.flowchart })}
 							onClick={() => setLayer('flowchart')}
 							nav-x={0} nav-y={10000}
 						>
 							{strings.extra.scenes}
-						</Button>
+						</TitleMenuButton>
 					</>}
 				</HintsBar>
 			}

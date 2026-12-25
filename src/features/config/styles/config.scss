@@ -49,7 +49,7 @@
 			border-bottom: 0 !important;
 
 			&:not(:last-of-type) {
-				border-bottom: 1px dashed var(--separator) !important;
+				border-bottom: 1px solid var(--separator) !important;
 			}
 		}
 	}
@@ -79,7 +79,8 @@
 		gap: .4rem;
 		padding: .8rem;
 		min-height: calc(3.7rem + 1px);
-		border-bottom: 1px dashed var(--separator);
+		border-bottom: 1px solid;
+		border-image: linear-gradient(90deg, transparent, hsl(205 100% 75% / 22%) 12%, hsl(205 100% 75% / 22%) 88%, transparent) 1;
 
 		&:last-of-type {
 			border-bottom: 0;
@@ -90,8 +91,13 @@
 			letter-spacing: 1px;
 		}
 
-		&:hover {
-			background: linear-gradient(90deg, hsl(198 100% 50% / 10%), transparent 70%);
+		&:hover, &:focus-within {
+			background: linear-gradient(90deg, transparent, hsl(198 100% 55% / 13%) 18%, hsl(198 100% 55% / 13%) 82%, transparent);
+
+			.config-name {
+				color: var(--choice-text-active);
+				text-shadow: 0 0 10px var(--choice-glow);
+			}
 		}
 	}
 	.config {

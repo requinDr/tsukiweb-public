@@ -88,15 +88,18 @@ const PageElement = ({history, content, onLoad, navY=0, ...props}: Props)=> {
 	}
 
 	const onFocus = useCallback((e: FocusEvent)=> {
-		(e.target! as HTMLElement).parentElement!.scrollIntoView({behavior: 'smooth', block: 'nearest'})
+		const separator = (e.target! as HTMLElement).parentElement!
+		const page = separator.nextElementSibling ?? separator
+		page.scrollIntoView({behavior: 'smooth', block: 'nearest'})
 	}, [])
 
 	return (
 		<>
-			<hr page-type={content.type} />
-			<div {...props} className="history-page">
+			<div className="history-separator">
+				<hr page-type={content.type} />
 				{content &&
 					<Button
+						variant={null}
 						audio={audio} hoverSound='tick' clickSound='glass'
 						onClick={onLoad.bind(null,content)} className='load'
 						nav-scroll='none' nav-x={0} nav-y={navY}
@@ -104,6 +107,8 @@ const PageElement = ({history, content, onLoad, navY=0, ...props}: Props)=> {
 						<MdHistory aria-hidden /> {strings.history.load}
 					</Button>
 				}
+			</div>
+			<div {...props} className="history-page">
 				{displayContent}
 			</div>
 		</>

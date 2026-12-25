@@ -31,23 +31,40 @@
 		user-select: text;
 		transform: translateZ(0);
 
-		.load {
+		.history-separator {
+			--history-line: hsl(208 40% 42%);
 			display: flex;
-			margin-left: auto;
-			padding: 0 .8em;
-			font-size: 1rem;
-			margin-top: -1em;
-			margin-bottom: 2em;
+			align-items: center;
+			gap: .35em;
+			margin: 3.2em 0 1.2em;
+			user-select: none;
+		}
+
+		.load {
+			flex: none;
+			gap: .35em;
+			padding: .1em .2em;
+			font-size: .85rem;
+			line-height: 1.5;
 			text-shadow: none;
-			gap: 8px;
-			color: var(--color-link);
+			color: hsl(208 45% 62%);
+			transition: color .2s, text-shadow .2s;
+
+			svg {
+				font-size: 1.15em;
+			}
+			&:hover, &:focus-visible, .keyboard-navigating &:focus {
+				color: var(--theme-cyan);
+				text-shadow: var(--theme-glow);
+			}
 		}
 
 		hr {
+			flex: 1;
 			border: 0;
 			height: 1px;
-			background-image: var(--history-separator);
-			margin: 4em 0 1em;
+			background: linear-gradient(90deg, transparent, var(--history-line) 14%, var(--history-line));
+			margin: 0;
 			position: relative;
 			overflow: visible;
 
@@ -134,44 +151,44 @@
 	}
 
 	.history-tab {
-		display: inline-flex;
-		align-items: center;
-		gap: .55em;
-		padding: .2rem .4rem;
+		padding-left: 1.05em;
 		font-size: 1rem;
 		font-weight: 500;
 		letter-spacing: 1px;
-		color: var(--text-color);
-		background: none;
-		border: 0;
-		cursor: pointer;
-		transition: color .2s;
 
+		&:hover, &:focus-visible, .keyboard-navigating &:focus {
+			transform: none;
+		}
 		&::before {
 			content: "";
-			flex: none;
+			position: absolute;
+			left: 0;
+			top: 50%;
+			right: auto;
+			bottom: auto;
 			width: .45em;
 			height: .45em;
+			margin: 0;
 			rotate: 45deg;
+			translate: 0 -50%;
 			border: 1px solid var(--theme-cyan);
+			background: transparent;
 			opacity: .5;
+			letter-spacing: 0;
 			transition: .2s;
+			-webkit-text-fill-color: initial;
 		}
 		&:hover::before, &:focus-visible::before, .keyboard-navigating &:focus::before {
 			opacity: 1;
 			box-shadow: var(--theme-glow);
 		}
-		&.active {
-			color: var(--color-link);
-
-			&::before {
-				opacity: 1;
-				background: var(--theme-cyan);
-				box-shadow: var(--theme-glow);
-			}
+		&.active::before {
+			opacity: 1;
+			background: var(--theme-cyan);
+			box-shadow: var(--theme-glow);
 		}
 	}
 	.history-tab + .history-tab {
-		margin-left: .8rem;
+		margin-left: 1.6rem;
 	}
 }

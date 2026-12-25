@@ -154,12 +154,28 @@
 			display: none;
 		}
 
-		.extra-footer > :has(> .extra-switcher) {
-			flex: 1;
-			min-width: 0;
-			height: auto;
+		.extra-footer {
+			display: grid;
+			grid-template-columns: 1fr minmax(0, 11.5rem) 1fr;
+			gap: .5rem;
+
+			> :first-child {
+				justify-self: start;
+			}
+			> :has(> .extra-switcher) {
+				grid-column: 2;
+				margin: 0;
+				min-width: 0;
+				height: auto;
+			}
 		}
 		.extra-switcher {
+			> button {
+				width: 1.8rem;
+			}
+			> div > span {
+				max-width: calc(100% + 1.2rem);
+			}
 			display: flex;
 			flex: 1;
 		}
