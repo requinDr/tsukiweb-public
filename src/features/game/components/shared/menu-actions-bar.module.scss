@@ -1,6 +1,6 @@
 @use '@tsukiweb/common/ui-core/styles/_mixins.scss' as *;
 
-.footer {
+.bar {
 	min-height: 60px;
 	width: 100%;
 	background: var(--surface-dark);
@@ -18,34 +18,32 @@
 		font-size: .9em;
 	}
 }
-.footerContent {
+.content {
 	width: var(--page-width);
 	margin: 2px auto;
 }
 
+// sit on the bar's top edge, the branch running along the separator
 .rightOrnament, .leftOrnament {
 	position: absolute;
+	bottom: 100%;
 	pointer-events: none;
 	opacity: 0.8;
-	width: clamp(150px, 20vw, 250px);
-	-webkit-mask-image: linear-gradient(to right, transparent, black 8em);
-	mask-image: linear-gradient(to right, transparent, black 8em);
-	z-index: -1;
+	width: clamp(150px, 26vw, 340px);
 }
 .rightOrnament {
-	bottom: 0;
 	right: 0;
-	z-index: 1;
-	transform: rotate(180deg) scale(-1, 1);
-}
-.leftOrnament {
-	bottom: 0;
-	left: 0;
-	z-index: 0;
-	rotate: 180deg;
-}
-@media (width < 400px) {
-	.leftOrnament {
+	transform: scale(1, -1);
+
+	// would cover the menu entries
+	@include mobile-portrait {
 		display: none;
 	}
+	@include mobile-landscape {
+		display: none;
+	}
+}
+.leftOrnament {
+	left: 0;
+	transform: scale(-1, -1);
 }

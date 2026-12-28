@@ -23,9 +23,7 @@
 		position: absolute;
 		pointer-events: none;
 		opacity: 0.8;
-		width: clamp(150px, 20vw, 250px);
-		-webkit-mask-image: linear-gradient(to right, transparent, black 8em);
-		mask-image: linear-gradient(to right, transparent, black 8em);
+		width: clamp(150px, 26vw, 340px);
 		z-index: -1;
 	}
 	.rightOrnament {
@@ -35,7 +33,12 @@
 	.leftOrnament {
 		top: 0;
 		left: 0;
-		transform: rotate(0deg) scale(-1, 1);
+		transform: scale(-1, 1);
+		opacity: 0.4;
+
+		@include mobile-portrait {
+			opacity: 0.8;
+		}
 	}
 
 	.extra-menu .page-title {

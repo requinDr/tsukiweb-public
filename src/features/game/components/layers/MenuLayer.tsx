@@ -9,7 +9,7 @@ import { audio } from "engine/audio"
 import { Button } from "@tsukiweb/common/ui-core"
 import AnimatedHideActivityDiv from "@tsukiweb/common/ui-core/components/AnimatedHideActivityDiv"
 import { isScene } from "engine/utils"
-import FixedFooterOrnaments from "features/game/components/shared/FixedFooterOrnament"
+import MenuActionsBar from "features/game/components/shared/MenuActionsBar"
 import { useEventState, useIsFullscreen } from "@tsukiweb/common/hooks"
 import { useStrings } from "translation/lang";
 import { settings, viewedScene } from "engine/settings";
@@ -139,10 +139,10 @@ const MenuLayer = ({display, script, show, layers, qSave, qLoad}: Props) => {
 				</menu>
 			</nav>
 
-			<FixedFooterOrnaments className="footer" ref={actionsRef}>
+			<MenuActionsBar className="actions-bar" ref={actionsRef}>
 				<ActionsButtons script={script} show={show}
 					close={closeMenu} qSave={qSave} qLoad={qLoad}/>
-			</FixedFooterOrnaments>
+			</MenuActionsBar>
 		</AnimatedHideActivityDiv>
 	)
 }

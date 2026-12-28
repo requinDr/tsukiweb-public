@@ -28,7 +28,7 @@
 		}
 	}
 
-	$width: clamp(260px, 25vw, 360px);
+	$width: clamp(260px, 22vw, 360px);
 	.menu-container {
 		will-change: transform;
 		transform: translateX(calc($width));
@@ -71,12 +71,48 @@
 			flex-direction: column;
 			row-gap: min(4vh, 1.6em);
 			button {
+				// same treatment as the Extra menu: the text itself lights up (lily
+				// petal colours), the line under it stays a soft accent
+				--menu-bg-opacity: 0;
+				--hover-glow: 0 0 6px rgb(69 210 242 / 85%), 0 0 18px rgb(47 150 255 / 55%);
+				--underline: linear-gradient(to right, #a6f4fc, #45d2f2 50%, rgb(69 210 242 / 0));
 				font-size: clamp(1.2em, 3.2vmin, 1.4em);
+				background:
+					linear-gradient(
+						rgb(232 232 232 / calc(1 - var(--menu-bg-opacity))),
+						rgb(232 232 232 / calc(1 - var(--menu-bg-opacity)))
+					),
+					linear-gradient(180deg, #fff 15%, #a6f4fc 50%, #45d2f2 90%);
+				-webkit-background-clip: text;
+				background-clip: text;
+				-webkit-text-fill-color: transparent;
+				transition: text-shadow .2s ease-out, --menu-bg-opacity .2s ease-out;
+
+				&::after {
+					left: 6px; // aligned with the text (button padding)
+					bottom: -5px;
+					height: 1.5px;
+					width: 85%;
+					opacity: 0;
+					background-image: var(--underline);
+					transition: opacity .2s ease-out .1s;
+				}
+
+				&:hover, &:focus-visible, .keyboard-navigating &:focus {
+					--menu-bg-opacity: 1;
+					text-shadow: var(--hover-glow);
+					filter: none;
+
+					&::after {
+						width: 85%;
+						opacity: .75;
+					}
+				}
 			}
 		}
 	}
 
-	.footer {
+	.actions-bar {
 		position: fixed;
 		bottom: 0px;
 		background: var(--transparent-layer);

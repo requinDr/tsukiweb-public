@@ -9,7 +9,7 @@ import { audio } from "engine/audio"
 import { useEclipseUnlocked } from "features/endings/hooks/useEclipseUnlocked";
 import { SCREEN, displayMode } from "app/utils/display";
 import { useDefaultNavBack, useNavBackRef } from "@tsukiweb/common/hooks"
-import Ornament from "@assets/images/ornament.webp"
+import Ornament from "@assets/images/ornament-corner.svg"
 
 type ExtraPage = {
 	screen: SCREEN
