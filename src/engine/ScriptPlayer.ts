@@ -24,6 +24,7 @@ export type Phase = {
 type PageBaseContent = {
     phase: Phase,
     textBox: 'nvl'|'adv'
+    s429Pages?: number
 }
 
 //#endregion ###################################################################
@@ -181,8 +182,11 @@ export class ScriptPlayer extends ScriptPlayerBase<LabelName, CharId, PageBaseCo
         return false
     }
 
-    override pageContent() {
-        return { phase: this.phase, textBox: this.textBox }
+    override pageContent(): PageBaseContent {
+        const content: PageBaseContent = { phase: this.phase, textBox: this.textBox }
+        if (this.currentLabel === 's429' && this.currentBlock)
+            content.s429Pages = this.currentBlock.pages.length
+        return content
     }
     
     override blockContent() { return {} }

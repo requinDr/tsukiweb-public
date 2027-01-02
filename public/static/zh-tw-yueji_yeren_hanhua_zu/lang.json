@@ -1,13 +1,13 @@
 {
   "translation": {
-    "name": "月姬野人漢化組 & Hawkwin & SHIROU神父 & Berunkasuteru",
-    "desc": "《月姬》繁體中文校訂版 V0.99，發布日期：2026/11/22。以 Hawkwin 的漢化補丁最終版 v0.97（2026/4/19）為底本，保留原譯骨架，對照日文原文全文校訂。校訂規範與關鍵取捨由人工確定，藉助腳本與 LLM 查錯、提供潤色建議和交叉複核，並經人工抽查。Hawkwin 在 SHIROU神父個人漢化補丁 v1.6（https://vndb.org/r71804）的基礎上重新校對和翻譯了大部分文字，恢復了部分月姬野人漢化組的原有譯文，並刪除了 SHIROU神父新增的括號註釋。本繁體版由簡體版以 OpenCC 轉換，並依官方重製版繁體中文用詞校正。若發現問題，歡迎[url='https://github.com/requinDr/tsukiweb-public/issues/142']在這裡回報[/url]。",
+    "name": "月姬野人漢化組 & Hawkwin & SHIROU神父",
+    "desc": "《月姬》繁體中文校訂版 V1.0\n校訂　Berunkasuteru\n[url='https://vndb.org/r71804']SHIROU神父漢化補丁[/url]　[url='https://github.com/requinDr/tsukiweb-public/issues/142']回報問題[/url]",
     "url": "https://2dfan.com/downloads/42255",
     "vndb": "https://vndb.org/r151407"
   },
   "translation-pd": {
-    "name": "朱月臨時漢化組 & Berunkasuteru",
-    "desc": "月姬PLUS+DISC完整漢化V1.1版，發布日期：2012/8/19，【朱月臨時漢化組】，翻譯：零色ノ夢、soulshooter，程式：仌⊙魔，校對：Nero·Chaos，潤色：迷失花園之窗，組織者：酒池墨林。V0.99 由 Berunkasuteru 對照日文原文校訂四份 PLUS-DISC 腳本。本繁體版由簡體版以 OpenCC 轉換，並依官方重製版繁體中文用詞校正。若發現問題，歡迎[url='https://github.com/requinDr/tsukiweb-public/issues/142']在這裡回報[/url]。",
+    "name": "朱月臨時漢化組",
+    "desc": "《月姬 PLUS-DISC》繁體中文校訂版 V1.0\n校訂　Berunkasuteru　[url='https://github.com/requinDr/tsukiweb-public/issues/142']回報問題[/url]\n翻譯　零色ノ夢、soulshooter　程式　仌⊙魔\n校對　Nero·Chaos　潤色　迷失花園之窗　組織　酒池墨林",
     "url": "http://bbs.sumisora.org/read.php?tid=11033776&page=1&toread=1",
     "vndb": "https://vndb.org/r22655"
   },
@@ -69,7 +69,7 @@
     "ratio-4-3": "4:3",
     "ratio-16-9": "16:9",
     "text-speed": "每字顯示間隔：%0毫秒",
-    "text-speed-test": "忽然地，從夢中醒來。",
+    "text-speed-test": "忽然，醒了過來。",
     "auto-play-delay-text": "自動播放文字停留時間：%0秒",
     "auto-play-delay-page": "自動播放翻頁間隔：%0秒",
     "adult-title": "成人內容設定",
